@@ -25,3 +25,6 @@ results/llm_cache.sqlite-*
 
 # 本机安全扫描的状态目录，不属于项目
 .mimosa/
+
+# 本机双击启动演示系统的脚本，不上传
+start_demo.bat
