@@ -172,12 +172,17 @@ class DeepSeekClient:
         }
 
     def peek(self, messages: list[dict[str, str]], max_tokens: int) -> str | None:
-        """只查内容缓存，不发请求。缓存里有同样内容的响应就返回，否则返回 None。"""
+        """只查内容缓存，不发请求。缓存里有同样内容的请求，就返回当时响应里模型的正文，否则返回 None。"""
         row = self._cache_conn().execute(
             "SELECT response_raw FROM llm_cache WHERE fp = ?",
             (request_fingerprint(self.model, self._body(messages, max_tokens)),),
         ).fetchone()
-        return row[0] if row else None
+        if row is None:
+            return None
+        try:
+            return json.loads(row[0])["choices"][0]["message"].get("content") or ""
+        except (ValueError, KeyError, IndexError, TypeError):
+            return None
 
     def chat(self, messages: list[dict[str, str]], max_tokens: int = 32) -> LLMResult:
         """发一次对话请求。内容相同的请求命中缓存时不再发送。"""

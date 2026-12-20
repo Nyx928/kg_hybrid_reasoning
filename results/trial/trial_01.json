@@ -1,0 +1,2660 @@
+{
+ "run_name": "trial_01",
+ "started_at_bjt": "2026-12-20T21:35:04+08:00",
+ "dry_run": false,
+ "theta": {
+  "rel_sim": 0.8,
+  "dist": -1.0,
+  "mention": 0.6,
+  "hub": 0.4,
+  "reverse": -0.4,
+  "repeat": -0.9,
+  "llm": 1.5,
+  "contrast": 0.0
+ },
+ "systems": [
+  "A*+LLM",
+  "MCTS+LLM",
+  "A*+LLM-soft"
+ ],
+ "max_expanded": 600,
+ "mcts_iters": 100,
+ "datasets": {
+  "medical": {
+   "summary": {
+    "n": 10,
+    "A*+LLM": {
+     "accuracy": 1.0,
+     "avg_expanded": 6.1,
+     "judge": {
+      "llm_groups": 201,
+      "llm_groups_raw": 201,
+      "raw_approve_gold": 27,
+      "raw_approve_nongold": 10,
+      "raw_deny_gold": 1,
+      "raw_deny_nongold": 163,
+      "final_deny_gold": 1,
+      "final_approve_nongold": 10,
+      "raw_deny_gold_rate": 0.004975124378109453,
+      "raw_approve_nongold_rate": 0.04975124378109453
+     },
+     "api_calls": 42,
+     "cache_hits": 0,
+     "peek_hits": 0,
+     "requests_issued": 42,
+     "api_calls_per_question": 4.2,
+     "tokens_prompt": 16836,
+     "tokens_cache_hit": 7424,
+     "tokens_completion": 1529,
+     "parse_fail_groups": 0,
+     "calls_capped": 0,
+     "parse_fail_requests": 0
+    },
+    "MCTS+LLM": {
+     "accuracy": 1.0,
+     "avg_expanded": 21.3,
+     "judge": {
+      "llm_groups": 225,
+      "llm_groups_raw": 225,
+      "raw_approve_gold": 21,
+      "raw_approve_nongold": 16,
+      "raw_deny_gold": 2,
+      "raw_deny_nongold": 186,
+      "final_deny_gold": 2,
+      "final_approve_nongold": 16,
+      "raw_deny_gold_rate": 0.008888888888888889,
+      "raw_approve_nongold_rate": 0.07111111111111111
+     },
+     "api_calls": 20,
+     "cache_hits": 26,
+     "peek_hits": 16,
+     "requests_issued": 46,
+     "api_calls_per_question": 2.0,
+     "tokens_prompt": 8321,
+     "tokens_cache_hit": 3840,
+     "tokens_completion": 714,
+     "parse_fail_groups": 69,
+     "calls_capped": 0,
+     "parse_fail_requests": 16
+    },
+    "A*+LLM-soft": {
+     "accuracy": 1.0,
+     "avg_expanded": 11.7,
+     "judge": {
+      "llm_groups": 314,
+      "llm_groups_raw": 314,
+      "raw_approve_gold": 30,
+      "raw_approve_nongold": 21,
+      "raw_deny_gold": 1,
+      "raw_deny_nongold": 262,
+      "final_approve_nongold": 283,
+      "raw_deny_gold_rate": 0.0031847133757961785,
+      "raw_approve_nongold_rate": 0.06687898089171974
+     },
+     "api_calls": 35,
+     "cache_hits": 42,
+     "peek_hits": 0,
+     "requests_issued": 77,
+     "api_calls_per_question": 3.5,
+     "tokens_prompt": 13632,
+     "tokens_cache_hit": 6016,
+     "tokens_completion": 853,
+     "parse_fail_groups": 13,
+     "calls_capped": 11,
+     "parse_fail_requests": 2
+    }
+   },
+   "rows": [
+    {
+     "A*+LLM": {
+      "qid": "medical:T2a_带状疱疹",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "恶心呕吐",
+      "expanded": 4,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "阿昔洛韦"
+       ],
+       [
+        "副作用",
+        "+",
+        "恶心呕吐"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 5,
+       "llm_groups_raw": 5,
+       "raw_approve_gold": 1,
+       "raw_deny_nongold": 3,
+       "raw_approve_nongold": 1,
+       "final_approve_nongold": 1
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 372,
+       "tokens_completion_tokens": 37,
+       "tokens_cache_hit": 0,
+       "latency_s": 2.0487653999589384,
+       "groups_judged": 7,
+       "groups_skipped_single": 2
+      },
+      "time_s": 2.1319
+     },
+     "MCTS+LLM": {
+      "qid": "medical:T2a_带状疱疹",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "恶心呕吐",
+      "expanded": 5,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "阿昔洛韦"
+       ],
+       [
+        "副作用",
+        "+",
+        "恶心呕吐"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 5,
+       "llm_groups_raw": 5,
+       "raw_approve_gold": 1,
+       "raw_deny_nongold": 3,
+       "raw_approve_nongold": 1,
+       "final_approve_nongold": 1
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "cache_hits": 1,
+       "groups_judged": 7,
+       "groups_skipped_single": 2,
+       "memo_hits": 2
+      },
+      "time_s": 0.001
+     },
+     "A*+LLM-soft": {
+      "qid": "medical:T2a_带状疱疹",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "恶心呕吐",
+      "expanded": 4,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "阿昔洛韦"
+       ],
+       [
+        "副作用",
+        "+",
+        "恶心呕吐"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 5,
+       "llm_groups_raw": 5,
+       "raw_approve_gold": 1,
+       "raw_deny_nongold": 3,
+       "final_approve_nongold": 4,
+       "raw_approve_nongold": 1
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "cache_hits": 1,
+       "groups_judged": 7,
+       "groups_skipped_single": 2
+      },
+      "time_s": 0.0002
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "medical:T2d_胃溃疡",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "胃食管反流病",
+      "expanded": 4,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "奥美拉唑"
+       ],
+       [
+        "可用于治疗",
+        "+",
+        "胃食管反流病"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 13,
+       "llm_groups_raw": 13,
+       "raw_approve_gold": 3,
+       "raw_deny_nongold": 10
+      },
+      "llm_usage": {
+       "api_requests": 3,
+       "api_calls": 3,
+       "tokens_prompt_tokens": 1143,
+       "tokens_completion_tokens": 98,
+       "tokens_cache_hit": 256,
+       "latency_s": 5.262960999971256,
+       "groups_judged": 13
+      },
+      "time_s": 5.3591
+     },
+     "MCTS+LLM": {
+      "qid": "medical:T2d_胃溃疡",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "胃炎",
+      "expanded": 6,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "枸橼酸铋钾"
+       ],
+       [
+        "可用于治疗",
+        "+",
+        "胃炎"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 13,
+       "llm_groups_raw": 13,
+       "raw_approve_gold": 3,
+       "raw_deny_nongold": 10
+      },
+      "llm_usage": {
+       "api_requests": 3,
+       "cache_hits": 3,
+       "groups_judged": 13,
+       "memo_hits": 2
+      },
+      "time_s": 0.0012
+     },
+     "A*+LLM-soft": {
+      "qid": "medical:T2d_胃溃疡",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "胃食管反流病",
+      "expanded": 4,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "奥美拉唑"
+       ],
+       [
+        "可用于治疗",
+        "+",
+        "胃食管反流病"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 13,
+       "llm_groups_raw": 13,
+       "raw_approve_gold": 3,
+       "raw_deny_nongold": 10,
+       "final_approve_nongold": 10
+      },
+      "llm_usage": {
+       "api_requests": 3,
+       "cache_hits": 3,
+       "groups_judged": 13
+      },
+      "time_s": 0.0004
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "medical:T2f_腰痛",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "别嘌醇",
+      "expanded": 3,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "肾结石"
+       ],
+       [
+        "一线药物",
+        "+",
+        "别嘌醇"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 6,
+       "llm_groups_raw": 6,
+       "raw_approve_gold": 1,
+       "raw_deny_nongold": 5
+      },
+      "llm_usage": {
+       "groups_skipped_single": 1,
+       "groups_judged": 7,
+       "api_requests": 1,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 404,
+       "tokens_completion_tokens": 46,
+       "tokens_cache_hit": 0,
+       "latency_s": 2.19158299989067
+      },
+      "time_s": 2.2476
+     },
+     "MCTS+LLM": {
+      "qid": "medical:T2f_腰痛",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "别嘌醇",
+      "expanded": 4,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "肾结石"
+       ],
+       [
+        "一线药物",
+        "+",
+        "别嘌醇"
+       ]
+      ],
+      "redundant": 0.25,
+      "judge_stats": {
+       "llm_groups": 10,
+       "llm_groups_raw": 10,
+       "raw_deny_nongold": 9,
+       "raw_approve_gold": 1
+      },
+      "llm_usage": {
+       "groups_skipped_single": 1,
+       "groups_judged": 11,
+       "api_requests": 2,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 369,
+       "tokens_completion_tokens": 31,
+       "tokens_cache_hit": 128,
+       "latency_s": 2.086007999954745,
+       "memo_hits": 32,
+       "cache_hits": 1
+      },
+      "time_s": 2.124
+     },
+     "A*+LLM-soft": {
+      "qid": "medical:T2f_腰痛",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "别嘌醇",
+      "expanded": 3,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "肾结石"
+       ],
+       [
+        "一线药物",
+        "+",
+        "别嘌醇"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 6,
+       "llm_groups_raw": 6,
+       "raw_approve_gold": 1,
+       "raw_deny_nongold": 5,
+       "final_approve_nongold": 5
+      },
+      "llm_usage": {
+       "groups_skipped_single": 1,
+       "groups_judged": 7,
+       "api_requests": 1,
+       "cache_hits": 1
+      },
+      "time_s": 0.0002
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "medical:T2a_肾结石",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "皮疹",
+      "expanded": 3,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "别嘌醇"
+       ],
+       [
+        "副作用",
+        "+",
+        "皮疹"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 9,
+       "llm_groups_raw": 9,
+       "raw_approve_gold": 2,
+       "raw_deny_nongold": 7
+      },
+      "llm_usage": {
+       "api_requests": 2,
+       "api_calls": 2,
+       "tokens_prompt_tokens": 745,
+       "tokens_completion_tokens": 68,
+       "tokens_cache_hit": 128,
+       "latency_s": 3.670153900049627,
+       "groups_judged": 9
+      },
+      "time_s": 3.7942
+     },
+     "MCTS+LLM": {
+      "qid": "medical:T2a_肾结石",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "皮疹",
+      "expanded": 3,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "别嘌醇"
+       ],
+       [
+        "副作用",
+        "+",
+        "皮疹"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 9,
+       "llm_groups_raw": 9,
+       "raw_approve_gold": 2,
+       "raw_deny_nongold": 7
+      },
+      "llm_usage": {
+       "api_requests": 2,
+       "cache_hits": 2,
+       "groups_judged": 9,
+       "memo_hits": 1
+      },
+      "time_s": 0.0008
+     },
+     "A*+LLM-soft": {
+      "qid": "medical:T2a_肾结石",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "皮疹",
+      "expanded": 3,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "别嘌醇"
+       ],
+       [
+        "副作用",
+        "+",
+        "皮疹"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 9,
+       "llm_groups_raw": 9,
+       "raw_approve_gold": 2,
+       "raw_deny_nongold": 7,
+       "final_approve_nongold": 7
+      },
+      "llm_usage": {
+       "api_requests": 2,
+       "cache_hits": 2,
+       "groups_judged": 9
+      },
+      "time_s": 0.0004
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "medical:T3f_心房颤动",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "胃镜",
+      "expanded": 4,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "华法林"
+       ],
+       [
+        "用药禁忌",
+        "+",
+        "胃溃疡"
+       ],
+       [
+        "典型检查",
+        "+",
+        "胃镜"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 20,
+       "llm_groups_raw": 20,
+       "raw_approve_gold": 3,
+       "raw_deny_nongold": 17
+      },
+      "llm_usage": {
+       "api_requests": 3,
+       "api_calls": 3,
+       "tokens_prompt_tokens": 1251,
+       "tokens_completion_tokens": 154,
+       "tokens_cache_hit": 640,
+       "latency_s": 4.341662799939513,
+       "groups_judged": 20
+      },
+      "time_s": 4.4199
+     },
+     "MCTS+LLM": {
+      "qid": "medical:T3f_心房颤动",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "胃镜",
+      "expanded": 16,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "华法林"
+       ],
+       [
+        "用药禁忌",
+        "+",
+        "胃溃疡"
+       ],
+       [
+        "典型检查",
+        "+",
+        "胃镜"
+       ]
+      ],
+      "redundant": 0.75,
+      "judge_stats": {
+       "llm_groups": 12,
+       "llm_groups_raw": 12,
+       "raw_approve_gold": 2,
+       "raw_deny_nongold": 10
+      },
+      "llm_usage": {
+       "api_requests": 2,
+       "cache_hits": 2,
+       "groups_judged": 20,
+       "memo_hits": 3,
+       "peek_hits": 1,
+       "parse_fail_requests": 1,
+       "parse_fail_groups": 8
+      },
+      "time_s": 0.0017
+     },
+     "A*+LLM-soft": {
+      "qid": "medical:T3f_心房颤动",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "胃镜",
+      "expanded": 6,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "华法林"
+       ],
+       [
+        "用药禁忌",
+        "+",
+        "胃溃疡"
+       ],
+       [
+        "典型检查",
+        "+",
+        "胃镜"
+       ]
+      ],
+      "redundant": 0.33333333333333337,
+      "judge_stats": {
+       "llm_groups": 24,
+       "llm_groups_raw": 24,
+       "raw_approve_gold": 3,
+       "raw_deny_nongold": 21,
+       "final_approve_nongold": 21
+      },
+      "llm_usage": {
+       "api_requests": 5,
+       "cache_hits": 3,
+       "groups_judged": 24,
+       "api_calls": 2,
+       "tokens_prompt_tokens": 700,
+       "tokens_completion_tokens": 30,
+       "tokens_cache_hit": 256,
+       "latency_s": 2.203208100050688
+      },
+      "time_s": 2.2805
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "medical:T3c_腰痛",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "肾内科",
+      "expanded": 6,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "肾结石"
+       ],
+       [
+        "并发",
+        "+",
+        "尿路感染"
+       ],
+       [
+        "所属科室",
+        "+",
+        "肾内科"
+       ]
+      ],
+      "redundant": 0.33333333333333337,
+      "judge_stats": {
+       "llm_groups": 18,
+       "llm_groups_raw": 18,
+       "raw_deny_nongold": 15,
+       "raw_approve_nongold": 1,
+       "final_approve_nongold": 1,
+       "raw_approve_gold": 2
+      },
+      "llm_usage": {
+       "groups_skipped_single": 1,
+       "groups_judged": 19,
+       "api_requests": 4,
+       "api_calls": 4,
+       "tokens_prompt_tokens": 1569,
+       "tokens_completion_tokens": 137,
+       "tokens_cache_hit": 768,
+       "latency_s": 5.147630700143054
+      },
+      "time_s": 5.1554
+     },
+     "MCTS+LLM": {
+      "qid": "medical:T3c_腰痛",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "肾内科",
+      "expanded": 20,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "肾结石"
+       ],
+       [
+        "并发",
+        "+",
+        "尿路感染"
+       ],
+       [
+        "所属科室",
+        "+",
+        "肾内科"
+       ]
+      ],
+      "redundant": 0.8,
+      "judge_stats": {
+       "llm_groups": 10,
+       "llm_groups_raw": 10,
+       "raw_deny_nongold": 8,
+       "raw_approve_gold": 1,
+       "raw_approve_nongold": 1,
+       "final_approve_nongold": 1
+      },
+      "llm_usage": {
+       "groups_skipped_single": 1,
+       "groups_judged": 19,
+       "api_requests": 2,
+       "cache_hits": 2,
+       "memo_hits": 6,
+       "peek_hits": 2,
+       "parse_fail_requests": 2,
+       "parse_fail_groups": 8
+      },
+      "time_s": 0.0014
+     },
+     "A*+LLM-soft": {
+      "qid": "medical:T3c_腰痛",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "肾内科",
+      "expanded": 6,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "肾结石"
+       ],
+       [
+        "并发",
+        "+",
+        "尿路感染"
+       ],
+       [
+        "所属科室",
+        "+",
+        "肾内科"
+       ]
+      ],
+      "redundant": 0.33333333333333337,
+      "judge_stats": {
+       "llm_groups": 18,
+       "llm_groups_raw": 18,
+       "raw_deny_nongold": 15,
+       "final_approve_nongold": 16,
+       "raw_approve_nongold": 1,
+       "raw_approve_gold": 2
+      },
+      "llm_usage": {
+       "groups_skipped_single": 1,
+       "groups_judged": 19,
+       "api_requests": 4,
+       "cache_hits": 4
+      },
+      "time_s": 0.0006
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "medical:T3f_冠心病",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "眼压测量",
+      "expanded": 6,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "硝酸甘油"
+       ],
+       [
+        "用药禁忌",
+        "+",
+        "青光眼"
+       ],
+       [
+        "典型检查",
+        "+",
+        "眼压测量"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 28,
+       "llm_groups_raw": 28,
+       "raw_approve_gold": 5,
+       "raw_deny_nongold": 23
+      },
+      "llm_usage": {
+       "api_requests": 5,
+       "api_calls": 5,
+       "tokens_prompt_tokens": 2020,
+       "tokens_completion_tokens": 214,
+       "tokens_cache_hit": 1024,
+       "latency_s": 6.942385599948466,
+       "groups_judged": 28
+      },
+      "time_s": 7.0587
+     },
+     "MCTS+LLM": {
+      "qid": "medical:T3f_冠心病",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "眼压测量",
+      "expanded": 27,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "硝酸甘油"
+       ],
+       [
+        "用药禁忌",
+        "+",
+        "青光眼"
+       ],
+       [
+        "典型检查",
+        "+",
+        "眼压测量"
+       ]
+      ],
+      "redundant": 0.7037037037037037,
+      "judge_stats": {
+       "llm_groups": 14,
+       "llm_groups_raw": 14,
+       "raw_approve_gold": 3,
+       "raw_deny_nongold": 11
+      },
+      "llm_usage": {
+       "api_requests": 3,
+       "cache_hits": 3,
+       "groups_judged": 28,
+       "memo_hits": 6,
+       "peek_hits": 2,
+       "parse_fail_requests": 2,
+       "parse_fail_groups": 14
+      },
+      "time_s": 0.0019
+     },
+     "A*+LLM-soft": {
+      "qid": "medical:T3f_冠心病",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "眼压测量",
+      "expanded": 8,
+      "path": [
+       [
+        "一线药物",
+        "+",
+        "硝酸甘油"
+       ],
+       [
+        "用药禁忌",
+        "+",
+        "青光眼"
+       ],
+       [
+        "典型检查",
+        "+",
+        "眼压测量"
+       ]
+      ],
+      "redundant": 0.25,
+      "judge_stats": {
+       "llm_groups": 30,
+       "llm_groups_raw": 30,
+       "raw_approve_gold": 5,
+       "raw_deny_nongold": 25,
+       "final_approve_nongold": 25
+      },
+      "llm_usage": {
+       "api_requests": 6,
+       "cache_hits": 5,
+       "groups_judged": 31,
+       "groups_skipped_single": 1,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 354,
+       "tokens_completion_tokens": 15,
+       "tokens_cache_hit": 128,
+       "latency_s": 1.0340653001330793
+      },
+      "time_s": 1.0728
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "medical:T4a_关节肿痛",
+      "hops": 4,
+      "found": true,
+      "correct": true,
+      "answer": "咳嗽",
+      "expanded": 14,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "痛风"
+       ],
+       [
+        "并发",
+        "+",
+        "慢性肾炎"
+       ],
+       [
+        "一线药物",
+        "+",
+        "卡托普利"
+       ],
+       [
+        "副作用",
+        "+",
+        "咳嗽"
+       ]
+      ],
+      "redundant": 0.6428571428571428,
+      "judge_stats": {
+       "llm_groups": 37,
+       "llm_groups_raw": 37,
+       "raw_approve_nongold": 5,
+       "final_approve_nongold": 5,
+       "raw_deny_nongold": 29,
+       "raw_approve_gold": 3
+      },
+      "llm_usage": {
+       "groups_skipped_single": 3,
+       "groups_judged": 40,
+       "api_requests": 10,
+       "api_calls": 10,
+       "tokens_prompt_tokens": 3961,
+       "tokens_completion_tokens": 278,
+       "tokens_cache_hit": 1920,
+       "latency_s": 13.651252499548718
+      },
+      "time_s": 13.7756
+     },
+     "MCTS+LLM": {
+      "qid": "medical:T4a_关节肿痛",
+      "hops": 4,
+      "found": true,
+      "correct": true,
+      "answer": "咳嗽",
+      "expanded": 43,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "痛风"
+       ],
+       [
+        "并发",
+        "+",
+        "慢性肾炎"
+       ],
+       [
+        "一线药物",
+        "+",
+        "卡托普利"
+       ],
+       [
+        "副作用",
+        "+",
+        "咳嗽"
+       ]
+      ],
+      "redundant": 0.8604651162790697,
+      "judge_stats": {
+       "llm_groups": 34,
+       "llm_groups_raw": 34,
+       "raw_approve_nongold": 4,
+       "final_approve_nongold": 4,
+       "raw_deny_nongold": 27,
+       "raw_approve_gold": 2,
+       "raw_deny_gold": 1,
+       "final_deny_gold": 1
+      },
+      "llm_usage": {
+       "groups_skipped_single": 3,
+       "groups_judged": 48,
+       "api_requests": 7,
+       "cache_hits": 6,
+       "memo_hits": 58,
+       "peek_hits": 4,
+       "parse_fail_requests": 4,
+       "parse_fail_groups": 9,
+       "groups_unasked": 2,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 437,
+       "tokens_completion_tokens": 47,
+       "tokens_cache_hit": 256,
+       "latency_s": 0.5084389999974519
+      },
+      "time_s": 0.5135
+     },
+     "A*+LLM-soft": {
+      "qid": "medical:T4a_关节肿痛",
+      "hops": 4,
+      "found": true,
+      "correct": true,
+      "answer": "咳嗽",
+      "expanded": 15,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "痛风"
+       ],
+       [
+        "并发",
+        "+",
+        "慢性肾炎"
+       ],
+       [
+        "一线药物",
+        "+",
+        "卡托普利"
+       ],
+       [
+        "副作用",
+        "+",
+        "咳嗽"
+       ]
+      ],
+      "redundant": 0.6666666666666667,
+      "judge_stats": {
+       "llm_groups": 37,
+       "llm_groups_raw": 37,
+       "raw_approve_nongold": 5,
+       "final_approve_nongold": 34,
+       "raw_deny_nongold": 29,
+       "raw_approve_gold": 3
+      },
+      "llm_usage": {
+       "groups_skipped_single": 3,
+       "groups_judged": 40,
+       "api_requests": 10,
+       "cache_hits": 10
+      },
+      "time_s": 0.0016
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "medical:T4a_腹胀",
+      "hops": 4,
+      "found": true,
+      "correct": true,
+      "answer": "腹泻",
+      "expanded": 6,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "胃炎"
+       ],
+       [
+        "并发",
+        "+",
+        "胃溃疡"
+       ],
+       [
+        "一线药物",
+        "+",
+        "奥美拉唑"
+       ],
+       [
+        "副作用",
+        "+",
+        "腹泻"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 17,
+       "llm_groups_raw": 17,
+       "raw_deny_nongold": 14,
+       "raw_approve_gold": 3
+      },
+      "llm_usage": {
+       "groups_skipped_single": 2,
+       "groups_judged": 19,
+       "api_requests": 3,
+       "api_calls": 3,
+       "tokens_prompt_tokens": 1279,
+       "tokens_completion_tokens": 130,
+       "tokens_cache_hit": 640,
+       "latency_s": 3.0778504002373666
+      },
+      "time_s": 3.1543
+     },
+     "MCTS+LLM": {
+      "qid": "medical:T4a_腹胀",
+      "hops": 4,
+      "found": true,
+      "correct": true,
+      "answer": "便秘",
+      "expanded": 32,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "胃炎"
+       ],
+       [
+        "并发",
+        "+",
+        "胃溃疡"
+       ],
+       [
+        "一线药物",
+        "+",
+        "枸橼酸铋钾"
+       ],
+       [
+        "副作用",
+        "+",
+        "便秘"
+       ]
+      ],
+      "redundant": 0.59375,
+      "judge_stats": {
+       "llm_groups": 22,
+       "llm_groups_raw": 22,
+       "raw_deny_nongold": 18,
+       "raw_approve_gold": 2,
+       "raw_approve_nongold": 2,
+       "final_approve_nongold": 2
+      },
+      "llm_usage": {
+       "groups_skipped_single": 6,
+       "groups_judged": 38,
+       "api_requests": 7,
+       "cache_hits": 1,
+       "memo_hits": 31,
+       "peek_hits": 2,
+       "parse_fail_requests": 2,
+       "parse_fail_groups": 10,
+       "api_calls": 6,
+       "tokens_prompt_tokens": 2285,
+       "tokens_completion_tokens": 111,
+       "tokens_cache_hit": 768,
+       "latency_s": 7.317329499637708
+      },
+      "time_s": 7.4026
+     },
+     "A*+LLM-soft": {
+      "qid": "medical:T4a_腹胀",
+      "hops": 4,
+      "found": true,
+      "correct": true,
+      "answer": "腹泻",
+      "expanded": 9,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "胃炎"
+       ],
+       [
+        "并发",
+        "+",
+        "胃溃疡"
+       ],
+       [
+        "一线药物",
+        "+",
+        "奥美拉唑"
+       ],
+       [
+        "副作用",
+        "+",
+        "腹泻"
+       ]
+      ],
+      "redundant": 0.33333333333333337,
+      "judge_stats": {
+       "llm_groups": 22,
+       "llm_groups_raw": 22,
+       "raw_deny_nongold": 18,
+       "final_approve_nongold": 18,
+       "raw_approve_gold": 4
+      },
+      "llm_usage": {
+       "groups_skipped_single": 3,
+       "groups_judged": 25,
+       "api_requests": 5,
+       "cache_hits": 3,
+       "api_calls": 2,
+       "tokens_prompt_tokens": 764,
+       "tokens_completion_tokens": 37,
+       "tokens_cache_hit": 256,
+       "latency_s": 0.7208416000939906
+      },
+      "time_s": 0.7617
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "medical:T4c_恶心呕吐",
+      "hops": 4,
+      "found": true,
+      "correct": true,
+      "answer": "消化内科",
+      "expanded": 11,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "偏头痛"
+       ],
+       [
+        "一线药物",
+        "+",
+        "阿司匹林"
+       ],
+       [
+        "用药禁忌",
+        "+",
+        "胃溃疡"
+       ],
+       [
+        "所属科室",
+        "+",
+        "消化内科"
+       ]
+      ],
+      "redundant": 0.5454545454545454,
+      "judge_stats": {
+       "llm_groups": 48,
+       "llm_groups_raw": 48,
+       "raw_approve_gold": 4,
+       "raw_deny_nongold": 40,
+       "raw_approve_nongold": 3,
+       "final_approve_nongold": 3,
+       "raw_deny_gold": 1,
+       "final_deny_gold": 1
+      },
+      "llm_usage": {
+       "api_requests": 10,
+       "api_calls": 10,
+       "tokens_prompt_tokens": 4092,
+       "tokens_completion_tokens": 367,
+       "tokens_cache_hit": 2048,
+       "latency_s": 12.556857699528337,
+       "groups_judged": 48
+      },
+      "time_s": 12.7192
+     },
+     "MCTS+LLM": {
+      "qid": "medical:T4c_恶心呕吐",
+      "hops": 4,
+      "found": true,
+      "correct": true,
+      "answer": "消化内科",
+      "expanded": 57,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "胃炎"
+       ],
+       [
+        "一线药物",
+        "+",
+        "奥美拉唑"
+       ],
+       [
+        "可用于治疗",
+        "+",
+        "胃溃疡"
+       ],
+       [
+        "所属科室",
+        "+",
+        "消化内科"
+       ]
+      ],
+      "redundant": 0.8421052631578947,
+      "judge_stats": {
+       "llm_groups": 96,
+       "llm_groups_raw": 96,
+       "raw_approve_gold": 4,
+       "raw_deny_nongold": 83,
+       "raw_approve_nongold": 8,
+       "final_approve_nongold": 8,
+       "raw_deny_gold": 1,
+       "final_deny_gold": 1
+      },
+      "llm_usage": {
+       "api_requests": 17,
+       "cache_hits": 5,
+       "groups_judged": 131,
+       "memo_hits": 71,
+       "peek_hits": 5,
+       "parse_fail_requests": 5,
+       "parse_fail_groups": 20,
+       "groups_unasked": 13,
+       "api_calls": 12,
+       "tokens_prompt_tokens": 5230,
+       "tokens_completion_tokens": 525,
+       "tokens_cache_hit": 2688,
+       "latency_s": 5.392224899958819,
+       "groups_skipped_single": 2
+      },
+      "time_s": 5.7101
+     },
+     "A*+LLM-soft": {
+      "qid": "medical:T4c_恶心呕吐",
+      "hops": 4,
+      "found": true,
+      "correct": true,
+      "answer": "消化内科",
+      "expanded": 59,
+      "path": [
+       [
+        "典型症状",
+        "-",
+        "偏头痛"
+       ],
+       [
+        "一线药物",
+        "+",
+        "阿司匹林"
+       ],
+       [
+        "用药禁忌",
+        "+",
+        "胃溃疡"
+       ],
+       [
+        "所属科室",
+        "+",
+        "消化内科"
+       ]
+      ],
+      "redundant": 0.8983050847457628,
+      "judge_stats": {
+       "llm_groups": 150,
+       "llm_groups_raw": 150,
+       "raw_approve_gold": 6,
+       "raw_deny_nongold": 129,
+       "final_approve_nongold": 143,
+       "raw_approve_nongold": 14,
+       "raw_deny_gold": 1
+      },
+      "llm_usage": {
+       "api_requests": 40,
+       "cache_hits": 10,
+       "groups_judged": 205,
+       "groups_skipped_single": 7,
+       "api_calls": 30,
+       "tokens_prompt_tokens": 11814,
+       "tokens_completion_tokens": 771,
+       "tokens_cache_hit": 5376,
+       "latency_s": 12.441945600090548,
+       "parse_fail_requests": 2,
+       "parse_fail_groups": 13,
+       "calls_capped": 11
+      },
+      "time_s": 13.267
+     }
+    }
+   ],
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   }
+  },
+  "metaqa": {
+   "summary": {
+    "n": 10,
+    "A*+LLM": {
+     "accuracy": 1.0,
+     "avg_expanded": 5.6,
+     "judge": {
+      "llm_groups": 194,
+      "llm_groups_raw": 194,
+      "raw_approve_gold": 35,
+      "raw_approve_nongold": 4,
+      "raw_deny_nongold": 155,
+      "final_approve_nongold": 4,
+      "raw_deny_gold_rate": 0.0,
+      "raw_approve_nongold_rate": 0.020618556701030927
+     },
+     "api_calls": 39,
+     "cache_hits": 0,
+     "peek_hits": 0,
+     "requests_issued": 39,
+     "api_calls_per_question": 3.9,
+     "tokens_prompt": 16183,
+     "tokens_cache_hit": 7936,
+     "tokens_completion": 1444,
+     "parse_fail_groups": 0,
+     "calls_capped": 0,
+     "parse_fail_requests": 0
+    },
+    "MCTS+LLM": {
+     "accuracy": 1.0,
+     "avg_expanded": 17.2,
+     "judge": {
+      "llm_groups": 400,
+      "llm_groups_raw": 400,
+      "raw_approve_gold": 67,
+      "raw_approve_nongold": 6,
+      "raw_deny_nongold": 327,
+      "final_approve_nongold": 6,
+      "raw_deny_gold_rate": 0.0,
+      "raw_approve_nongold_rate": 0.015
+     },
+     "api_calls": 39,
+     "cache_hits": 36,
+     "peek_hits": 1,
+     "requests_issued": 75,
+     "api_calls_per_question": 3.9,
+     "tokens_prompt": 17738,
+     "tokens_cache_hit": 9984,
+     "tokens_completion": 1620,
+     "parse_fail_groups": 6,
+     "calls_capped": 1,
+     "parse_fail_requests": 1
+    },
+    "A*+LLM-soft": {
+     "accuracy": 0.9,
+     "avg_expanded": 7.6,
+     "judge": {
+      "llm_groups": 194,
+      "llm_groups_raw": 194,
+      "raw_approve_gold": 37,
+      "raw_approve_nongold": 5,
+      "raw_deny_nongold": 152,
+      "final_approve_nongold": 157,
+      "raw_deny_gold_rate": 0.0,
+      "raw_approve_nongold_rate": 0.02577319587628866
+     },
+     "api_calls": 5,
+     "cache_hits": 36,
+     "peek_hits": 0,
+     "requests_issued": 41,
+     "api_calls_per_question": 0.5,
+     "tokens_prompt": 1892,
+     "tokens_cache_hit": 768,
+     "tokens_completion": 71,
+     "parse_fail_groups": 0,
+     "calls_capped": 0,
+     "parse_fail_requests": 0
+    }
+   },
+   "rows": [
+    {
+     "A*+LLM": {
+      "qid": "metaqa:1-hop:train:32976",
+      "hops": 1,
+      "found": true,
+      "correct": true,
+      "answer": "1941",
+      "expanded": 2,
+      "path": [
+       [
+        "release_year",
+        "+",
+        "1941"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 6,
+       "llm_groups_raw": 6,
+       "raw_deny_nongold": 5,
+       "raw_approve_gold": 1
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 396,
+       "tokens_completion_tokens": 46,
+       "tokens_cache_hit": 0,
+       "latency_s": 0.3912752000615001,
+       "groups_judged": 6
+      },
+      "time_s": 0.4084
+     },
+     "MCTS+LLM": {
+      "qid": "metaqa:1-hop:train:32976",
+      "hops": 1,
+      "found": true,
+      "correct": true,
+      "answer": "1941",
+      "expanded": 2,
+      "path": [
+       [
+        "release_year",
+        "+",
+        "1941"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 6,
+       "llm_groups_raw": 6,
+       "raw_deny_nongold": 5,
+       "raw_approve_gold": 1
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "cache_hits": 1,
+       "groups_judged": 6
+      },
+      "time_s": 0.0006
+     },
+     "A*+LLM-soft": {
+      "qid": "metaqa:1-hop:train:32976",
+      "hops": 1,
+      "found": true,
+      "correct": true,
+      "answer": "1941",
+      "expanded": 2,
+      "path": [
+       [
+        "release_year",
+        "+",
+        "1941"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 6,
+       "llm_groups_raw": 6,
+       "raw_deny_nongold": 5,
+       "final_approve_nongold": 5,
+       "raw_approve_gold": 1
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "cache_hits": 1,
+       "groups_judged": 6
+      },
+      "time_s": 0.0002
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "metaqa:1-hop:train:17657",
+      "hops": 1,
+      "found": true,
+      "correct": true,
+      "answer": "betrayal",
+      "expanded": 2,
+      "path": [
+       [
+        "has_tags",
+        "+",
+        "betrayal"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 6,
+       "llm_groups_raw": 6,
+       "raw_deny_nongold": 4,
+       "raw_approve_nongold": 1,
+       "final_approve_nongold": 1,
+       "raw_approve_gold": 1
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 415,
+       "tokens_completion_tokens": 45,
+       "tokens_cache_hit": 0,
+       "latency_s": 0.334648999851197,
+       "groups_judged": 6
+      },
+      "time_s": 0.3384
+     },
+     "MCTS+LLM": {
+      "qid": "metaqa:1-hop:train:17657",
+      "hops": 1,
+      "found": true,
+      "correct": true,
+      "answer": "betrayal",
+      "expanded": 14,
+      "path": [
+       [
+        "has_tags",
+        "+",
+        "betrayal"
+       ]
+      ],
+      "redundant": 0.0714285714285714,
+      "judge_stats": {
+       "llm_groups": 6,
+       "llm_groups_raw": 6,
+       "raw_deny_nongold": 4,
+       "raw_approve_nongold": 1,
+       "final_approve_nongold": 1,
+       "raw_approve_gold": 1
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "cache_hits": 1,
+       "groups_judged": 6
+      },
+      "time_s": 0.0007
+     },
+     "A*+LLM-soft": {
+      "qid": "metaqa:1-hop:train:17657",
+      "hops": 1,
+      "found": true,
+      "correct": true,
+      "answer": "betrayal",
+      "expanded": 2,
+      "path": [
+       [
+        "has_tags",
+        "+",
+        "betrayal"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 6,
+       "llm_groups_raw": 6,
+       "raw_deny_nongold": 4,
+       "final_approve_nongold": 5,
+       "raw_approve_nongold": 1,
+       "raw_approve_gold": 1
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "cache_hits": 1,
+       "groups_judged": 6
+      },
+      "time_s": 0.0002
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "metaqa:1-hop:train:60237",
+      "hops": 1,
+      "found": true,
+      "correct": true,
+      "answer": "The Stoning of Soraya M.",
+      "expanded": 2,
+      "path": [
+       [
+        "directed_by",
+        "-",
+        "The Stoning of Soraya M."
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 2,
+       "llm_groups_raw": 2,
+       "raw_approve_gold": 1,
+       "raw_deny_nongold": 1
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 348,
+       "tokens_completion_tokens": 14,
+       "tokens_cache_hit": 0,
+       "latency_s": 0.3537544999271631,
+       "groups_judged": 2
+      },
+      "time_s": 0.3695
+     },
+     "MCTS+LLM": {
+      "qid": "metaqa:1-hop:train:60237",
+      "hops": 1,
+      "found": true,
+      "correct": true,
+      "answer": "The Stoning of Soraya M.",
+      "expanded": 2,
+      "path": [
+       [
+        "directed_by",
+        "-",
+        "The Stoning of Soraya M."
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 2,
+       "llm_groups_raw": 2,
+       "raw_approve_gold": 1,
+       "raw_deny_nongold": 1
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "cache_hits": 1,
+       "groups_judged": 2
+      },
+      "time_s": 0.0005
+     },
+     "A*+LLM-soft": {
+      "qid": "metaqa:1-hop:train:60237",
+      "hops": 1,
+      "found": true,
+      "correct": true,
+      "answer": "The Stoning of Soraya M.",
+      "expanded": 2,
+      "path": [
+       [
+        "directed_by",
+        "-",
+        "The Stoning of Soraya M."
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 2,
+       "llm_groups_raw": 2,
+       "raw_approve_gold": 1,
+       "raw_deny_nongold": 1,
+       "final_approve_nongold": 1
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "cache_hits": 1,
+       "groups_judged": 2
+      },
+      "time_s": 0.0002
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "metaqa:1-hop:train:86814",
+      "hops": 1,
+      "found": true,
+      "correct": true,
+      "answer": "Aki Kaurismäki",
+      "expanded": 2,
+      "path": [
+       [
+        "directed_by",
+        "+",
+        "Aki Kaurismäki"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 7,
+       "llm_groups_raw": 7,
+       "raw_approve_gold": 1,
+       "raw_deny_nongold": 6
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 436,
+       "tokens_completion_tokens": 54,
+       "tokens_cache_hit": 0,
+       "latency_s": 0.4590652999468148,
+       "groups_judged": 7
+      },
+      "time_s": 0.4744
+     },
+     "MCTS+LLM": {
+      "qid": "metaqa:1-hop:train:86814",
+      "hops": 1,
+      "found": true,
+      "correct": true,
+      "answer": "Aki Kaurismäki",
+      "expanded": 2,
+      "path": [
+       [
+        "directed_by",
+        "+",
+        "Aki Kaurismäki"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 7,
+       "llm_groups_raw": 7,
+       "raw_approve_gold": 1,
+       "raw_deny_nongold": 6
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "cache_hits": 1,
+       "groups_judged": 7
+      },
+      "time_s": 0.0006
+     },
+     "A*+LLM-soft": {
+      "qid": "metaqa:1-hop:train:86814",
+      "hops": 1,
+      "found": true,
+      "correct": true,
+      "answer": "Aki Kaurismäki",
+      "expanded": 2,
+      "path": [
+       [
+        "directed_by",
+        "+",
+        "Aki Kaurismäki"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 7,
+       "llm_groups_raw": 7,
+       "raw_approve_gold": 1,
+       "raw_deny_nongold": 6,
+       "final_approve_nongold": 6
+      },
+      "llm_usage": {
+       "api_requests": 1,
+       "cache_hits": 1,
+       "groups_judged": 7
+      },
+      "time_s": 0.0002
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "metaqa:2-hop:train:22726",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "2010",
+      "expanded": 3,
+      "path": [
+       [
+        "starred_actors",
+        "-",
+        "Legendary"
+       ],
+       [
+        "release_year",
+        "+",
+        "2010"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 4,
+       "llm_groups_raw": 4,
+       "raw_deny_nongold": 3,
+       "raw_approve_gold": 1
+      },
+      "llm_usage": {
+       "groups_skipped_single": 1,
+       "groups_judged": 5,
+       "api_requests": 1,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 379,
+       "tokens_completion_tokens": 30,
+       "tokens_cache_hit": 128,
+       "latency_s": 0.4388513001613319
+      },
+      "time_s": 0.4407
+     },
+     "MCTS+LLM": {
+      "qid": "metaqa:2-hop:train:22726",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "2010",
+      "expanded": 3,
+      "path": [
+       [
+        "starred_actors",
+        "-",
+        "Legendary"
+       ],
+       [
+        "release_year",
+        "+",
+        "2010"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 4,
+       "llm_groups_raw": 4,
+       "raw_deny_nongold": 3,
+       "raw_approve_gold": 1
+      },
+      "llm_usage": {
+       "groups_skipped_single": 1,
+       "groups_judged": 5,
+       "api_requests": 1,
+       "cache_hits": 1,
+       "memo_hits": 1
+      },
+      "time_s": 0.0007
+     },
+     "A*+LLM-soft": {
+      "qid": "metaqa:2-hop:train:22726",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "2010",
+      "expanded": 3,
+      "path": [
+       [
+        "starred_actors",
+        "-",
+        "Legendary"
+       ],
+       [
+        "release_year",
+        "+",
+        "2010"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 4,
+       "llm_groups_raw": 4,
+       "raw_deny_nongold": 3,
+       "final_approve_nongold": 3,
+       "raw_approve_gold": 1
+      },
+      "llm_usage": {
+       "groups_skipped_single": 1,
+       "groups_judged": 5,
+       "api_requests": 1,
+       "cache_hits": 1
+      },
+      "time_s": 0.0002
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "metaqa:2-hop:train:29144",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "Shattered Glass",
+      "expanded": 5,
+      "path": [
+       [
+        "written_by",
+        "+",
+        "Billy Ray"
+       ],
+       [
+        "written_by",
+        "-",
+        "Shattered Glass"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 6,
+       "llm_groups_raw": 6,
+       "raw_deny_nongold": 4,
+       "raw_approve_gold": 2
+      },
+      "llm_usage": {
+       "api_requests": 2,
+       "api_calls": 2,
+       "tokens_prompt_tokens": 720,
+       "tokens_completion_tokens": 44,
+       "tokens_cache_hit": 256,
+       "latency_s": 1.161159599898383,
+       "groups_judged": 6
+      },
+      "time_s": 1.163
+     },
+     "MCTS+LLM": {
+      "qid": "metaqa:2-hop:train:29144",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "Shattered Glass",
+      "expanded": 9,
+      "path": [
+       [
+        "written_by",
+        "+",
+        "Billy Ray"
+       ],
+       [
+        "written_by",
+        "-",
+        "Shattered Glass"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 6,
+       "llm_groups_raw": 6,
+       "raw_deny_nongold": 4,
+       "raw_approve_gold": 2
+      },
+      "llm_usage": {
+       "api_requests": 2,
+       "cache_hits": 2,
+       "groups_judged": 6,
+       "memo_hits": 1
+      },
+      "time_s": 0.0013
+     },
+     "A*+LLM-soft": {
+      "qid": "metaqa:2-hop:train:29144",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "Shattered Glass",
+      "expanded": 10,
+      "path": [
+       [
+        "written_by",
+        "+",
+        "Billy Ray"
+       ],
+       [
+        "written_by",
+        "-",
+        "Shattered Glass"
+       ]
+      ],
+      "redundant": 0.4,
+      "judge_stats": {
+       "llm_groups": 8,
+       "llm_groups_raw": 8,
+       "raw_deny_nongold": 5,
+       "final_approve_nongold": 5,
+       "raw_approve_gold": 3
+      },
+      "llm_usage": {
+       "api_requests": 3,
+       "cache_hits": 2,
+       "groups_judged": 11,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 354,
+       "tokens_completion_tokens": 14,
+       "tokens_cache_hit": 128,
+       "latency_s": 0.4037035999353975,
+       "groups_skipped_single": 3
+      },
+      "time_s": 0.408
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "metaqa:2-hop:train:17425",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "James Burke",
+      "expanded": 8,
+      "path": [
+       [
+        "directed_by",
+        "-",
+        "The Trigger Effect"
+       ],
+       [
+        "written_by",
+        "+",
+        "James Burke"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 31,
+       "llm_groups_raw": 31,
+       "raw_approve_gold": 7,
+       "raw_deny_nongold": 24
+      },
+      "llm_usage": {
+       "api_requests": 7,
+       "api_calls": 7,
+       "tokens_prompt_tokens": 2781,
+       "tokens_completion_tokens": 234,
+       "tokens_cache_hit": 1536,
+       "latency_s": 2.757421899586916,
+       "groups_judged": 31
+      },
+      "time_s": 2.805
+     },
+     "MCTS+LLM": {
+      "qid": "metaqa:2-hop:train:17425",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "James Burke",
+      "expanded": 14,
+      "path": [
+       [
+        "directed_by",
+        "-",
+        "The Trigger Effect"
+       ],
+       [
+        "written_by",
+        "+",
+        "James Burke"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 31,
+       "llm_groups_raw": 31,
+       "raw_approve_gold": 7,
+       "raw_deny_nongold": 24
+      },
+      "llm_usage": {
+       "api_requests": 7,
+       "cache_hits": 7,
+       "groups_judged": 31,
+       "memo_hits": 6
+      },
+      "time_s": 0.005
+     },
+     "A*+LLM-soft": {
+      "qid": "metaqa:2-hop:train:17425",
+      "hops": 2,
+      "found": true,
+      "correct": true,
+      "answer": "James Burke",
+      "expanded": 8,
+      "path": [
+       [
+        "directed_by",
+        "-",
+        "The Trigger Effect"
+       ],
+       [
+        "written_by",
+        "+",
+        "James Burke"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 31,
+       "llm_groups_raw": 31,
+       "raw_approve_gold": 7,
+       "raw_deny_nongold": 24,
+       "final_approve_nongold": 24
+      },
+      "llm_usage": {
+       "api_requests": 7,
+       "cache_hits": 7,
+       "groups_judged": 31
+      },
+      "time_s": 0.0018
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "metaqa:3-hop:train:83141",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "Benjamin Mee",
+      "expanded": 19,
+      "path": [
+       [
+        "directed_by",
+        "+",
+        "Cameron Crowe"
+       ],
+       [
+        "written_by",
+        "-",
+        "We Bought a Zoo"
+       ],
+       [
+        "written_by",
+        "+",
+        "Benjamin Mee"
+       ]
+      ],
+      "redundant": 0.10526315789473684,
+      "judge_stats": {
+       "llm_groups": 105,
+       "llm_groups_raw": 105,
+       "raw_approve_gold": 16,
+       "raw_deny_nongold": 86,
+       "raw_approve_nongold": 3,
+       "final_approve_nongold": 3
+      },
+      "llm_usage": {
+       "api_requests": 18,
+       "api_calls": 18,
+       "tokens_prompt_tokens": 7904,
+       "tokens_completion_tokens": 773,
+       "tokens_cache_hit": 4480,
+       "latency_s": 9.121239699656144,
+       "groups_judged": 105
+      },
+      "time_s": 9.3126
+     },
+     "MCTS+LLM": {
+      "qid": "metaqa:3-hop:train:83141",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "Cameron Crowe",
+      "expanded": 41,
+      "path": [
+       [
+        "directed_by",
+        "+",
+        "Cameron Crowe"
+       ],
+       [
+        "written_by",
+        "-",
+        "Singles"
+       ],
+       [
+        "written_by",
+        "+",
+        "Cameron Crowe"
+       ]
+      ],
+      "redundant": 0.12195121951219512,
+      "judge_stats": {
+       "llm_groups": 99,
+       "llm_groups_raw": 99,
+       "raw_approve_gold": 15,
+       "raw_deny_nongold": 81,
+       "raw_approve_nongold": 3,
+       "final_approve_nongold": 3
+      },
+      "llm_usage": {
+       "api_requests": 17,
+       "cache_hits": 17,
+       "groups_judged": 105,
+       "memo_hits": 18,
+       "peek_hits": 1,
+       "parse_fail_requests": 1,
+       "parse_fail_groups": 6
+      },
+      "time_s": 0.0078
+     },
+     "A*+LLM-soft": {
+      "qid": "metaqa:3-hop:train:83141",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "Benjamin Mee",
+      "expanded": 24,
+      "path": [
+       [
+        "directed_by",
+        "+",
+        "Cameron Crowe"
+       ],
+       [
+        "written_by",
+        "-",
+        "We Bought a Zoo"
+       ],
+       [
+        "written_by",
+        "+",
+        "Benjamin Mee"
+       ]
+      ],
+      "redundant": 0.20833333333333337,
+      "judge_stats": {
+       "llm_groups": 109,
+       "llm_groups_raw": 109,
+       "raw_approve_gold": 18,
+       "raw_deny_nongold": 88,
+       "final_approve_nongold": 91,
+       "raw_approve_nongold": 3
+      },
+      "llm_usage": {
+       "api_requests": 20,
+       "cache_hits": 18,
+       "groups_judged": 112,
+       "api_calls": 2,
+       "tokens_prompt_tokens": 779,
+       "tokens_completion_tokens": 28,
+       "tokens_cache_hit": 384,
+       "latency_s": 0.6886752999853343,
+       "groups_skipped_single": 3
+      },
+      "time_s": 0.7147
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "metaqa:3-hop:train:86017",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "2010",
+      "expanded": 4,
+      "path": [
+       [
+        "directed_by",
+        "+",
+        "Hans Petter Moland"
+       ],
+       [
+        "directed_by",
+        "-",
+        "A Somewhat Gentle Man"
+       ],
+       [
+        "release_year",
+        "+",
+        "2010"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 12,
+       "llm_groups_raw": 12,
+       "raw_approve_gold": 3,
+       "raw_deny_nongold": 9
+      },
+      "llm_usage": {
+       "api_requests": 3,
+       "api_calls": 3,
+       "tokens_prompt_tokens": 1156,
+       "tokens_completion_tokens": 90,
+       "tokens_cache_hit": 512,
+       "latency_s": 1.0455567999742925,
+       "groups_judged": 12
+      },
+      "time_s": 1.0863
+     },
+     "MCTS+LLM": {
+      "qid": "metaqa:3-hop:train:86017",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "2010",
+      "expanded": 15,
+      "path": [
+       [
+        "directed_by",
+        "+",
+        "Hans Petter Moland"
+       ],
+       [
+        "directed_by",
+        "-",
+        "A Somewhat Gentle Man"
+       ],
+       [
+        "release_year",
+        "+",
+        "2010"
+       ]
+      ],
+      "redundant": 0.4666666666666667,
+      "judge_stats": {
+       "llm_groups": 18,
+       "llm_groups_raw": 18,
+       "raw_approve_gold": 4,
+       "raw_deny_nongold": 14
+      },
+      "llm_usage": {
+       "api_requests": 4,
+       "cache_hits": 3,
+       "groups_judged": 24,
+       "memo_hits": 5,
+       "groups_unasked": 6,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 433,
+       "tokens_completion_tokens": 46,
+       "tokens_cache_hit": 256,
+       "latency_s": 0.3825084001291543
+      },
+      "time_s": 0.396
+     },
+     "A*+LLM-soft": {
+      "qid": "metaqa:3-hop:train:86017",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "2010",
+      "expanded": 8,
+      "path": [
+       [
+        "directed_by",
+        "+",
+        "Hans Petter Moland"
+       ],
+       [
+        "directed_by",
+        "-",
+        "A Somewhat Gentle Man"
+       ],
+       [
+        "release_year",
+        "+",
+        "2010"
+       ]
+      ],
+      "redundant": 0.5,
+      "judge_stats": {
+       "llm_groups": 14,
+       "llm_groups_raw": 14,
+       "raw_approve_gold": 3,
+       "raw_deny_nongold": 11,
+       "final_approve_nongold": 11
+      },
+      "llm_usage": {
+       "api_requests": 4,
+       "cache_hits": 3,
+       "groups_judged": 17,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 383,
+       "tokens_completion_tokens": 15,
+       "tokens_cache_hit": 128,
+       "latency_s": 0.33208989980630577,
+       "groups_skipped_single": 3
+      },
+      "time_s": 0.3416
+     }
+    },
+    {
+     "A*+LLM": {
+      "qid": "metaqa:3-hop:train:88791",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "Comedy",
+      "expanded": 9,
+      "path": [
+       [
+        "starred_actors",
+        "+",
+        "James Earl Jones"
+       ],
+       [
+        "starred_actors",
+        "-",
+        "The Second Civil War"
+       ],
+       [
+        "has_genre",
+        "+",
+        "Comedy"
+       ]
+      ],
+      "redundant": 0.0,
+      "judge_stats": {
+       "llm_groups": 15,
+       "llm_groups_raw": 15,
+       "raw_deny_nongold": 13,
+       "raw_approve_gold": 2
+      },
+      "llm_usage": {
+       "api_requests": 4,
+       "api_calls": 4,
+       "tokens_prompt_tokens": 1648,
+       "tokens_completion_tokens": 114,
+       "tokens_cache_hit": 1024,
+       "latency_s": 1.39057210017927,
+       "groups_judged": 19,
+       "groups_skipped_single": 4
+      },
+      "time_s": 1.3958
+     },
+     "MCTS+LLM": {
+      "qid": "metaqa:3-hop:train:88791",
+      "hops": 3,
+      "found": true,
+      "correct": true,
+      "answer": "Action",
+      "expanded": 70,
+      "path": [
+       [
+        "starred_actors",
+        "+",
+        "Henry Silva"
+       ],
+       [
+        "starred_actors",
+        "-",
+        "Above the Law"
+       ],
+       [
+        "has_genre",
+        "+",
+        "Action"
+       ]
+      ],
+      "redundant": 0.19999999999999996,
+      "judge_stats": {
+       "llm_groups": 221,
+       "llm_groups_raw": 221,
+       "raw_deny_nongold": 185,
+       "raw_approve_gold": 34,
+       "raw_approve_nongold": 2,
+       "final_approve_nongold": 2
+      },
+      "llm_usage": {
+       "api_requests": 40,
+       "cache_hits": 2,
+       "groups_judged": 246,
+       "groups_skipped_single": 4,
+       "memo_hits": 50,
+       "groups_unasked": 18,
+       "api_calls": 38,
+       "tokens_prompt_tokens": 17305,
+       "tokens_completion_tokens": 1574,
+       "tokens_cache_hit": 9728,
+       "latency_s": 30.847331398865208,
+       "calls_capped": 1
+      },
+      "time_s": 31.756
+     },
+     "A*+LLM-soft": {
+      "qid": "metaqa:3-hop:train:88791",
+      "hops": 3,
+      "found": true,
+      "correct": false,
+      "answer": "Dean Cameron",
+      "expanded": 15,
+      "path": [
+       [
+        "has_genre",
+        "+",
+        "Comedy"
+       ],
+       [
+        "has_genre",
+        "-",
+        "Ski School"
+       ],
+       [
+        "starred_actors",
+        "+",
+        "Dean Cameron"
+       ]
+      ],
+      "redundant": 0.6666666666666667,
+      "judge_stats": {
+       "llm_groups": 7,
+       "llm_groups_raw": 7,
+       "raw_deny_nongold": 5,
+       "final_approve_nongold": 6,
+       "raw_approve_gold": 1,
+       "raw_approve_nongold": 1
+      },
+      "llm_usage": {
+       "api_requests": 2,
+       "cache_hits": 1,
+       "groups_judged": 19,
+       "groups_skipped_single": 12,
+       "api_calls": 1,
+       "tokens_prompt_tokens": 376,
+       "tokens_completion_tokens": 14,
+       "tokens_cache_hit": 128,
+       "latency_s": 0.3359850998967886
+      },
+      "time_s": 0.4403
+     }
+    }
+   ],
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   }
+  }
+ },
+ "llm": {
+  "run_name": "trial_01",
+  "provider": "DeepSeek 在线 API（OpenAI 兼容格式）",
+  "base_url": "https://api.deepseek.com",
+  "model_requested": "deepseek-flash",
+  "thinking": "disabled",
+  "temperature": 0,
+  "started_at_bjt": "2026-12-20T21:35:04+08:00",
+  "finished_at_bjt": "2026-12-20T21:36:22+08:00",
+  "n_api_calls": 180,
+  "n_cache_hits": 140,
+  "n_errors_archived": 0,
+  "tokens": {
+   "prompt": 74602,
+   "cache_hit": 35968,
+   "completion": 6231
+  },
+  "cost_this_run_by_time_cny": 0.064277,
+  "cost_this_run_all_peak_cny": 0.128555,
+  "spent_before_run_by_time_cny": 0.0,
+  "budget_cap_cny": 1.0
+ },
+ "latency": {
+  "n": 180,
+  "mean_s": 0.784,
+  "p50_s": 0.486,
+  "p95_s": 2.117,
+  "max_s": 2.491,
+  "model_reported": [
+   "deepseek-flash"
+  ]
+ },
+ "stopped_by_error": null
+}

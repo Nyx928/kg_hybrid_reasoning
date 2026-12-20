@@ -1,0 +1,13 @@
+运行名 trial_01；开始前累计已用 0.0000 元；这次试跑最多再用 1.0 元，项目总预算 20.0 元
+==== medical：10 题 ====
+  A*+LLM       acc=1.00 扩展=6.1 实际调用=42 缓存命中=0 解析失败组=0 判断统计={'llm_groups': 201, 'llm_groups_raw': 201, 'raw_approve_gold': 27, 'raw_approve_nongold': 10, 'raw_deny_gold': 1, 'raw_deny_nongold': 163, 'final_deny_gold': 1, 'final_approve_nongold': 10, 'raw_deny_gold_rate': 0.004975124378109453, 'raw_approve_nongold_rate': 0.04975124378109453}
+  MCTS+LLM     acc=1.00 扩展=21.3 实际调用=20 缓存命中=26 解析失败组=69 判断统计={'llm_groups': 225, 'llm_groups_raw': 225, 'raw_approve_gold': 21, 'raw_approve_nongold': 16, 'raw_deny_gold': 2, 'raw_deny_nongold': 186, 'final_deny_gold': 2, 'final_approve_nongold': 16, 'raw_deny_gold_rate': 0.008888888888888889, 'raw_approve_nongold_rate': 0.07111111111111111}
+  A*+LLM-soft  acc=1.00 扩展=11.7 实际调用=35 缓存命中=42 解析失败组=13 判断统计={'llm_groups': 314, 'llm_groups_raw': 314, 'raw_approve_gold': 30, 'raw_approve_nongold': 21, 'raw_deny_gold': 1, 'raw_deny_nongold': 262, 'final_approve_nongold': 283, 'raw_deny_gold_rate': 0.0031847133757961785, 'raw_approve_nongold_rate': 0.06687898089171974}
+==== metaqa：10 题 ====
+  A*+LLM       acc=1.00 扩展=5.6 实际调用=39 缓存命中=0 解析失败组=0 判断统计={'llm_groups': 194, 'llm_groups_raw': 194, 'raw_approve_gold': 35, 'raw_approve_nongold': 4, 'raw_deny_nongold': 155, 'final_approve_nongold': 4, 'raw_deny_gold_rate': 0.0, 'raw_approve_nongold_rate': 0.020618556701030927}
+  MCTS+LLM     acc=1.00 扩展=17.2 实际调用=39 缓存命中=36 解析失败组=6 判断统计={'llm_groups': 400, 'llm_groups_raw': 400, 'raw_approve_gold': 67, 'raw_approve_nongold': 6, 'raw_deny_nongold': 327, 'final_approve_nongold': 6, 'raw_deny_gold_rate': 0.0, 'raw_approve_nongold_rate': 0.015}
+  A*+LLM-soft  acc=0.90 扩展=7.6 实际调用=5 缓存命中=36 解析失败组=0 判断统计={'llm_groups': 194, 'llm_groups_raw': 194, 'raw_approve_gold': 37, 'raw_approve_nongold': 5, 'raw_deny_nongold': 152, 'final_approve_nongold': 157, 'raw_deny_gold_rate': 0.0, 'raw_approve_nongold_rate': 0.02577319587628866}
+实际调用 180 次，内容缓存答掉 140 次，存档的错误响应 0 条；输入 74602 tokens（其中服务商缓存命中 35968），输出 6231 tokens
+耗时与延迟：{'n': 180, 'mean_s': 0.784, 'p50_s': 0.486, 'p95_s': 2.117, 'max_s': 2.491, 'model_reported': ['deepseek-flash']}
+费用：按时段价 0.0643 元（全按高峰价折算是 0.1286 元）；累计 0.0643 / 20.0 元
+试跑结果已写入 D:\人工智能论文\kg_hybrid_reasoning\results\trial\trial_01.json

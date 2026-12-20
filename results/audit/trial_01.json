@@ -1,0 +1,118 @@
+{
+ "audited_at_bjt": "2026-12-20T21:36:55+08:00",
+ "runs": [
+  {
+   "run": "trial_01",
+   "sources": {
+    "api": 180,
+    "cache": 140
+   },
+   "http_errors": {},
+   "finish_reason": {
+    "stop": 180
+   },
+   "non_compliant_requests": {},
+   "bad_cost_records": 0,
+   "tokens": {
+    "prompt": 74602,
+    "cache_hit": 35968,
+    "completion": 6231
+   },
+   "reasoning_tokens_billed": 0,
+   "cost_cny": {
+    "by_time_of_day": 0.064277,
+    "all_peak": 0.128555
+   },
+   "calls_by_period": {
+    "off_peak": 180
+   },
+   "models_requested": {
+    "deepseek-flash": 320
+   },
+   "models_reported": {
+    "deepseek-flash": 180
+   },
+   "first_call_bjt": "2026-12-20T21:35:05.681+08:00",
+   "last_call_bjt": "2026-12-20T21:36:22.305+08:00",
+   "latency_s": {
+    "n": 180,
+    "mean": 0.784,
+    "p50": 0.486,
+    "p95": 2.117,
+    "max": 2.491
+   },
+   "parse": {
+    "groups": 841,
+    "parsed": 828,
+    "legal": 139,
+    "requests_with_fail": 2
+   },
+   "fail_samples": [
+    {
+     "ts_bj": "2026-12-20T21:35:38.914+08:00",
+     "n_groups": 7,
+     "failed_positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6
+     ],
+     "content": "6 合法 95"
+    },
+    {
+     "ts_bj": "2026-12-20T21:35:44.207+08:00",
+     "n_groups": 8,
+     "failed_positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "content": "6 合法 95"
+    }
+   ],
+   "ok_samples": [
+    {
+     "ts_bj": "2026-12-20T21:35:05.681+08:00",
+     "n_groups": 6,
+     "content": "1. 合法 95\n2. 不合法 5\n3. 不合法 5\n4. 不合法 5\n5. 不合法 5\n6. 不合法 5"
+    },
+    {
+     "ts_bj": "2026-12-20T21:35:06.431+08:00",
+     "n_groups": 5,
+     "content": "1. 合法 95\n2. 不合法 5\n3. 合法 85\n4. 不合法 5\n5. 不合法 5"
+    },
+    {
+     "ts_bj": "2026-12-20T21:35:06.547+08:00",
+     "n_groups": 6,
+     "content": "1. 合法 95\n2. 不合法 20\n3. 不合法 10\n4. 不合法 15\n5. 不合法 15\n6. 不合法 15"
+    },
+    {
+     "ts_bj": "2026-12-20T21:35:06.636+08:00",
+     "n_groups": 8,
+     "content": "1. 合法 95\n2. 不合法 5\n3. 不合法 5\n4. 不合法 10\n5. 不合法 5\n6. 不合法 5\n7. 不合法 5\n8. 不合法 5"
+    },
+    {
+     "ts_bj": "2026-12-20T21:35:07.335+08:00",
+     "n_groups": 8,
+     "content": "1. 合法 95\n2. 不合法 10\n3. 不合法 5\n4. 不合法 20\n5. 不合法 10\n6. 不合法 10\n7. 不合法 5\n8. 不合法 5"
+    },
+    {
+     "ts_bj": "2026-12-20T21:35:08.095+08:00",
+     "n_groups": 3,
+     "content": "1. 不合法 10\n2. 合法 95\n3. 不合法 15"
+    }
+   ]
+  }
+ ],
+ "secret_scan": {
+  "files_scanned": 40,
+  "files_containing_key": [],
+  "files_with_key_like_pattern": []
+ }
+}
