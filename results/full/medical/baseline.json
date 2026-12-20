@@ -1,0 +1,292 @@
+{
+ "dataset": "medical",
+ "stage": "baseline",
+ "budget": 3000,
+ "mcts_iters": 100,
+ "mcts_seeds": 5,
+ "n_test": 62,
+ "theta_hand": {
+  "rel_sim": 0.8,
+  "dist": -1.0,
+  "mention": 0.6,
+  "hub": 0.4,
+  "reverse": -0.4,
+  "repeat": -0.9,
+  "llm": 0.0,
+  "contrast": 0.0
+ },
+ "theta_ga": {
+  "rel_sim": 1.6,
+  "dist": -1.7105556849474155,
+  "mention": 0.550480373116322,
+  "hub": 0.0,
+  "reverse": -1.1288980291853956,
+  "repeat": -1.6,
+  "llm": 0.0,
+  "contrast": 0.0
+ },
+ "systems": {
+  "BFS": {
+   "summary": {
+    "n_rows": 62,
+    "accuracy": 0.532258064516129,
+    "avg_expanded": 47.54838709677419,
+    "redundant_ratio": 0.8144401666567194,
+    "not_found": 0,
+    "avg_time_s": 0.00030161290322580647,
+    "by_hop": {
+     "2": {
+      "n": 27,
+      "accuracy": 0.7407407407407407,
+      "avg_expanded": 12.555555555555555
+     },
+     "3": {
+      "n": 21,
+      "accuracy": 0.47619047619047616,
+      "avg_expanded": 48.523809523809526
+     },
+     "4": {
+      "n": 14,
+      "accuracy": 0.21428571428571427,
+      "avg_expanded": 113.57142857142857
+     }
+    }
+   },
+   "n_before": 62,
+   "n_new": 0,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 0.0,
+   "rows_file": "full/medical/rows/baseline__BFS.jsonl",
+   "theta": {
+    "rel_sim": 0.8,
+    "dist": -1.0,
+    "mention": 0.6,
+    "hub": 0.4,
+    "reverse": -0.4,
+    "repeat": -0.9,
+    "llm": 0.0,
+    "contrast": 0.0
+   }
+  },
+  "A*-hand": {
+   "summary": {
+    "n_rows": 62,
+    "accuracy": 0.7258064516129032,
+    "avg_expanded": 31.241935483870968,
+    "redundant_ratio": 0.6966754958948098,
+    "not_found": 0,
+    "avg_time_s": 0.000861290322580645,
+    "by_hop": {
+     "2": {
+      "n": 27,
+      "accuracy": 0.9259259259259259,
+      "avg_expanded": 8.074074074074074
+     },
+     "3": {
+      "n": 21,
+      "accuracy": 0.6666666666666666,
+      "avg_expanded": 30.142857142857142
+     },
+     "4": {
+      "n": 14,
+      "accuracy": 0.42857142857142855,
+      "avg_expanded": 77.57142857142857
+     }
+    }
+   },
+   "n_before": 0,
+   "n_new": 62,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 0.1,
+   "rows_file": "full/medical/rows/baseline__Astar-hand.jsonl",
+   "theta": {
+    "rel_sim": 0.8,
+    "dist": -1.0,
+    "mention": 0.6,
+    "hub": 0.4,
+    "reverse": -0.4,
+    "repeat": -0.9,
+    "llm": 0.0,
+    "contrast": 0.0
+   }
+  },
+  "A*-GA": {
+   "summary": {
+    "n_rows": 62,
+    "accuracy": 0.9516129032258065,
+    "avg_expanded": 14.14516129032258,
+    "redundant_ratio": 0.44081787497349734,
+    "not_found": 0,
+    "avg_time_s": 0.00031935483870967744,
+    "by_hop": {
+     "2": {
+      "n": 27,
+      "accuracy": 1.0,
+      "avg_expanded": 3.962962962962963
+     },
+     "3": {
+      "n": 21,
+      "accuracy": 1.0,
+      "avg_expanded": 13.428571428571429
+     },
+     "4": {
+      "n": 14,
+      "accuracy": 0.7857142857142857,
+      "avg_expanded": 34.857142857142854
+     }
+    }
+   },
+   "n_before": 0,
+   "n_new": 62,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 0.0,
+   "rows_file": "full/medical/rows/baseline__Astar-GA.jsonl",
+   "theta": {
+    "rel_sim": 1.6,
+    "dist": -1.7105556849474155,
+    "mention": 0.550480373116322,
+    "hub": 0.0,
+    "reverse": -1.1288980291853956,
+    "repeat": -1.6,
+    "llm": 0.0,
+    "contrast": 0.0
+   }
+  },
+  "MCTS-hand": {
+   "summary": {
+    "n_rows": 310,
+    "accuracy": 0.7064516129032258,
+    "avg_expanded": 62.403225806451616,
+    "redundant_ratio": 0.8767232287155857,
+    "not_found": 0,
+    "avg_time_s": 0.015353225806451614,
+    "by_hop": {
+     "2": {
+      "n": 135,
+      "accuracy": 1.0,
+      "avg_expanded": 38.49629629629629
+     },
+     "3": {
+      "n": 105,
+      "accuracy": 0.6285714285714286,
+      "avg_expanded": 75.45714285714286
+     },
+     "4": {
+      "n": 70,
+      "accuracy": 0.2571428571428571,
+      "avg_expanded": 88.92857142857143
+     }
+    },
+    "n_seeds": 5,
+    "acc_mean": 0.7064516129032258,
+    "acc_std": 0.013494516557001207,
+    "acc_by_seed": [
+     0.6935483870967742,
+     0.7096774193548387,
+     0.7096774193548387,
+     0.7258064516129032,
+     0.6935483870967742
+    ]
+   },
+   "n_before": 0,
+   "n_new": 310,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 1.3,
+   "rows_file": "full/medical/rows/baseline__MCTS-hand.jsonl",
+   "theta": {
+    "rel_sim": 0.8,
+    "dist": -1.0,
+    "mention": 0.6,
+    "hub": 0.4,
+    "reverse": -0.4,
+    "repeat": -0.9,
+    "llm": 0.0,
+    "contrast": 0.0
+   }
+  },
+  "MCTS-GA": {
+   "summary": {
+    "n_rows": 310,
+    "accuracy": 0.8354838709677419,
+    "avg_expanded": 50.4741935483871,
+    "redundant_ratio": 0.8487282997238952,
+    "not_found": 0,
+    "avg_time_s": 0.012763225806451613,
+    "by_hop": {
+     "2": {
+      "n": 135,
+      "accuracy": 1.0,
+      "avg_expanded": 27.496296296296297
+     },
+     "3": {
+      "n": 105,
+      "accuracy": 0.8571428571428571,
+      "avg_expanded": 59.352380952380955
+     },
+     "4": {
+      "n": 70,
+      "accuracy": 0.4857142857142857,
+      "avg_expanded": 81.47142857142858
+     }
+    },
+    "n_seeds": 5,
+    "acc_mean": 0.835483870967742,
+    "acc_std": 0.007213122508063831,
+    "acc_by_seed": [
+     0.8387096774193549,
+     0.8387096774193549,
+     0.8387096774193549,
+     0.8387096774193549,
+     0.8225806451612904
+    ]
+   },
+   "n_before": 0,
+   "n_new": 310,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 1.0,
+   "rows_file": "full/medical/rows/baseline__MCTS-GA.jsonl",
+   "theta": {
+    "rel_sim": 1.6,
+    "dist": -1.7105556849474155,
+    "mention": 0.550480373116322,
+    "hub": 0.0,
+    "reverse": -1.1288980291853956,
+    "repeat": -1.6,
+    "llm": 0.0,
+    "contrast": 0.0
+   }
+  }
+ },
+ "llm": {},
+ "finished_at_bjt": "2026-12-20T21:52:54+08:00"
+}

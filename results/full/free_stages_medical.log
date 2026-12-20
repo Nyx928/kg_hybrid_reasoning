@@ -1,0 +1,12 @@
+medical：train 45 / val 32 / test 62；扩展预算 3000；干跑（不发请求）；结果目录 D:\人工智能论文\kg_hybrid_reasoning\results\full\medical
+==== medical / ga ====
+  GA：手工 fit=63.76（val acc 0.688）-> 最优 fit=91.65（val acc 0.938），用时 3.3 s
+  θ_ga = {'rel_sim': 1.6, 'dist': -1.7106, 'mention': 0.5505, 'hub': 0.0, 'reverse': -1.1289, 'repeat': -1.6, 'llm': 0.0, 'contrast': 0.0}
+==== medical / baseline ====
+  BFS            acc=0.532 扩展=47.5 未找到=0 行数=62 用时=0.0s
+  A*-hand        acc=0.726 扩展=31.2 未找到=0 行数=62 用时=0.0s
+  A*-GA          acc=0.952 扩展=14.1 未找到=0 行数=62 用时=0.0s
+  MCTS-hand      acc=0.706±0.013 扩展=62.4 未找到=0 行数=310 用时=1.3s
+  MCTS-GA        acc=0.835±0.007 扩展=50.5 未找到=0 行数=310 用时=1.0s
+==== medical / casebase ====
+  案例库：{'n_cases': 1616, 'n_questions': 45, 'n_relations': 10, 'pos_ratio': 0.10705445544554455, 'min_sim': 0.85, 'k': 20, 'min_cases': 2}，重建用时 0.0 s

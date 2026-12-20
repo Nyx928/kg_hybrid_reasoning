@@ -262,15 +262,15 @@ class QuestionJudge:
                 content, source = cached, "peek"
                 self.counters["peek_hits"] += 1
         if content is None and allow_api:
-            if self.f.dry_run:
-                self.f.dry_run_prompts.append(messages)
-                self.f.token_chars["prompt_chars"] += sum(len(m["content"]) for m in messages)
-                self.counters["dry_run_prompts"] += 1
-                return
             if self.counters["api_requests"] >= self.f.max_api_calls_per_question:
                 self.counters["calls_capped"] += 1
                 return
             self.counters["api_requests"] += 1
+            if self.f.dry_run:                 # 干跑也按同样的上限计数，估出来的请求数才和真跑一致
+                self.f.dry_run_prompts.append(messages)
+                self.f.token_chars["prompt_chars"] += sum(len(m["content"]) for m in messages)
+                self.counters["dry_run_prompts"] += 1
+                return
             res = self.f.client.chat(messages, max_tokens)   # 预算不够时抛 BudgetExceeded，由实验脚本处理
             real = res.source == "api"
             self.counters["api_calls" if real else "cache_hits"] += 1

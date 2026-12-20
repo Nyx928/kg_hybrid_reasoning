@@ -1,0 +1,24 @@
+{
+ "dataset": "medical",
+ "stage": "casebase",
+ "theta_ga": {
+  "rel_sim": 1.6,
+  "dist": -1.7105556849474155,
+  "mention": 0.550480373116322,
+  "hub": 0.0,
+  "reverse": -1.1288980291853956,
+  "repeat": -1.6,
+  "llm": 0.0,
+  "contrast": 0.0
+ },
+ "info": {
+  "n_cases": 1616,
+  "n_questions": 45,
+  "n_relations": 10,
+  "pos_ratio": 0.10705445544554455,
+  "min_sim": 0.85,
+  "k": 20,
+  "min_cases": 2
+ },
+ "built_at_bjt": "2026-12-20T21:48:31+08:00"
+}

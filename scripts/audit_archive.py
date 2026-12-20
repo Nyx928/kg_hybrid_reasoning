@@ -182,7 +182,7 @@ def main() -> None:
               f"输出 {r['tokens'].get('completion', 0)}；计费的思考 token {r['reasoning_tokens_billed']}")
         print(f"  费用（元）：按时段价 {r['cost_cny']['by_time_of_day']}，全按高峰价 {r['cost_cny']['all_peak']}；"
               f"重算对不上的记录 {r['bad_cost_records']} 条")
-        print(f"  延迟（秒）：{r['latency_s']}")
+        print(f"  延迟（秒）：{r.get('latency_s', '（没有真实调用）')}")
         print(f"  请求的模型：{r['models_requested']}；响应报告的模型：{r['models_reported']}；结束原因：{r['finish_reason']}")
         print(f"  不合规的请求：{r['non_compliant_requests'] or '无'}")
         p = r["parse"]

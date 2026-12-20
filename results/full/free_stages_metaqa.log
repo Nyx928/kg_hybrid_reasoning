@@ -1,0 +1,2 @@
+metaqa：train 450 / val 300 / test 600；扩展预算 1000；干跑（不发请求）；结果目录 D:\人工智能论文\kg_hybrid_reasoning\results\full\metaqa
+==== metaqa / ga ====

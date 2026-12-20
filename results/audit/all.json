@@ -1,0 +1,90 @@
+{
+ "audited_at_bjt": "2026-12-20T21:50:49+08:00",
+ "runs": [
+  {
+   "run": "trial_01",
+   "sources": {
+    "api": 180,
+    "cache": 140
+   },
+   "http_errors": {},
+   "finish_reason": {
+    "stop": 180
+   },
+   "non_compliant_requests": {},
+   "bad_cost_records": 0,
+   "tokens": {
+    "prompt": 74602,
+    "cache_hit": 35968,
+    "completion": 6231
+   },
+   "reasoning_tokens_billed": 0,
+   "cost_cny": {
+    "by_time_of_day": 0.064277,
+    "all_peak": 0.128555
+   },
+   "calls_by_period": {
+    "off_peak": 180
+   },
+   "models_requested": {
+    "deepseek-flash": 320
+   },
+   "models_reported": {
+    "deepseek-flash": 180
+   },
+   "first_call_bjt": "2026-12-20T21:35:05.681+08:00",
+   "last_call_bjt": "2026-12-20T21:36:22.305+08:00",
+   "latency_s": {
+    "n": 180,
+    "mean": 0.784,
+    "p50": 0.486,
+    "p95": 2.117,
+    "max": 2.491
+   },
+   "parse": {
+    "groups": 841,
+    "parsed": 828,
+    "legal": 139,
+    "requests_with_fail": 2
+   },
+   "fail_samples": [],
+   "ok_samples": []
+  },
+  {
+   "run": "trial_02",
+   "sources": {
+    "cache": 301
+   },
+   "http_errors": {},
+   "finish_reason": {},
+   "non_compliant_requests": {},
+   "bad_cost_records": 0,
+   "tokens": {},
+   "reasoning_tokens_billed": 0,
+   "cost_cny": {
+    "by_time_of_day": 0.0,
+    "all_peak": 0.0
+   },
+   "calls_by_period": {},
+   "models_requested": {
+    "deepseek-flash": 301
+   },
+   "models_reported": {},
+   "first_call_bjt": "2026-12-20T21:40:23.314+08:00",
+   "last_call_bjt": "2026-12-20T21:40:25.219+08:00",
+   "parse": {
+    "groups": 0,
+    "parsed": 0,
+    "legal": 0,
+    "requests_with_fail": 0
+   },
+   "fail_samples": [],
+   "ok_samples": []
+  }
+ ],
+ "secret_scan": {
+  "files_scanned": 49,
+  "files_containing_key": [],
+  "files_with_key_like_pattern": []
+ }
+}
