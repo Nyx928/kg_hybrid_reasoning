@@ -1,0 +1,555 @@
+{
+ "dataset": "medical",
+ "stage": "main",
+ "budget": 3000,
+ "cap_per_question": 40,
+ "mcts_iters": 100,
+ "llm_mcts_seeds": 1,
+ "n_test": 62,
+ "theta_ga": {
+  "rel_sim": 1.6,
+  "dist": -1.7105556849474155,
+  "mention": 0.550480373116322,
+  "hub": 0.0,
+  "reverse": -1.1288980291853956,
+  "repeat": -1.6,
+  "llm": 0.0,
+  "contrast": 0.0
+ },
+ "llm_weight_uncalibrated": 1.5,
+ "calibrator": {
+  "n_records": 1030,
+  "n_questions": 40,
+  "pos_rate": 0.14271844660194175,
+  "n_with_llm": 957,
+  "n_with_ct": 990,
+  "mu_pos": 0.9157142857142858,
+  "mu_neg": 0.16606929510155316,
+  "w_llm": 0.12150653756331478,
+  "w_ct": 0.13422138756941854,
+  "b": -1.9017448630410325,
+  "lambda": 0.5,
+  "loss_before": 0.26765385110455026,
+  "loss_after": 0.25770662046473963
+ },
+ "systems": {
+  "A*-GA+LLM": {
+   "summary": {
+    "n_rows": 62,
+    "accuracy": 1.0,
+    "avg_expanded": 5.483870967741935,
+    "redundant_ratio": 0.14996803217865837,
+    "not_found": 0,
+    "avg_time_s": 2.744622580645161,
+    "by_hop": {
+     "2": {
+      "n": 27,
+      "accuracy": 1.0,
+      "avg_expanded": 3.3703703703703702
+     },
+     "3": {
+      "n": 21,
+      "accuracy": 1.0,
+      "avg_expanded": 6.571428571428571
+     },
+     "4": {
+      "n": 14,
+      "accuracy": 1.0,
+      "avg_expanded": 7.928571428571429
+     }
+    },
+    "judge": {
+     "llm_groups": 1177,
+     "llm_groups_raw": 1177,
+     "raw_approve_gold": 179,
+     "raw_approve_nongold": 58,
+     "raw_deny_gold": 2,
+     "raw_deny_nongold": 938,
+     "final_deny_gold": 2,
+     "final_approve_nongold": 58,
+     "raw_deny_gold_rate": 0.0016992353440951572,
+     "raw_approve_nongold_rate": 0.04927782497875956
+    },
+    "llm_usage": {
+     "api_requests": 231,
+     "api_calls": 231,
+     "tokens_prompt_tokens": 92274,
+     "tokens_completion_tokens": 8854,
+     "tokens_cache_hit": 46592,
+     "parse_fail_requests": 1,
+     "parse_fail_groups": 7
+    },
+    "requests_per_question": 3.725806451612903
+   },
+   "n_before": 0,
+   "n_new": 62,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 44.0,
+   "rows_file": "full/medical/rows/main__Astar-GA+LLM.jsonl",
+   "theta": {
+    "rel_sim": 1.6,
+    "dist": -1.7105556849474155,
+    "mention": 0.550480373116322,
+    "hub": 0.0,
+    "reverse": -1.1288980291853956,
+    "repeat": -1.6,
+    "llm": 1.5,
+    "contrast": 0.0
+   }
+  },
+  "A*-GA+LLM+CT": {
+   "summary": {
+    "n_rows": 62,
+    "accuracy": 1.0,
+    "avg_expanded": 4.967741935483871,
+    "redundant_ratio": 0.07754739725802344,
+    "not_found": 0,
+    "avg_time_s": 0.2899016129032258,
+    "by_hop": {
+     "2": {
+      "n": 27,
+      "accuracy": 1.0,
+      "avg_expanded": 3.185185185185185
+     },
+     "3": {
+      "n": 21,
+      "accuracy": 1.0,
+      "avg_expanded": 5.619047619047619
+     },
+     "4": {
+      "n": 14,
+      "accuracy": 1.0,
+      "avg_expanded": 7.428571428571429
+     }
+    },
+    "judge": {
+     "llm_groups": 135,
+     "llm_groups_raw": 135,
+     "raw_approve_gold": 52,
+     "raw_approve_nongold": 3,
+     "raw_deny_nongold": 80,
+     "final_approve_nongold": 5,
+     "flags": 2,
+     "rescued": 2,
+     "filtered_groups": 865,
+     "filtered_gold": 2,
+     "raw_deny_gold_rate": 0.0,
+     "raw_approve_nongold_rate": 0.022222222222222223
+    },
+    "llm_usage": {
+     "api_requests": 57,
+     "api_calls": 47,
+     "tokens_prompt_tokens": 16086,
+     "tokens_completion_tokens": 668,
+     "tokens_cache_hit": 6016,
+     "cache_hits": 10
+    },
+    "requests_per_question": 0.9193548387096774
+   },
+   "n_before": 0,
+   "n_new": 62,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 4.9,
+   "rows_file": "full/medical/rows/main__Astar-GA+LLM+CT.jsonl",
+   "theta": {
+    "rel_sim": 1.6,
+    "dist": -1.7105556849474155,
+    "mention": 0.550480373116322,
+    "hub": 0.0,
+    "reverse": -1.1288980291853956,
+    "repeat": -1.6,
+    "llm": 1.5,
+    "contrast": 0.0
+   }
+  },
+  "A*-GA+LLM+Cal": {
+   "summary": {
+    "n_rows": 62,
+    "accuracy": 1.0,
+    "avg_expanded": 5.564516129032258,
+    "redundant_ratio": 0.16171918425239107,
+    "not_found": 0,
+    "avg_time_s": 0.060311290322580646,
+    "by_hop": {
+     "2": {
+      "n": 27,
+      "accuracy": 1.0,
+      "avg_expanded": 3.3703703703703702
+     },
+     "3": {
+      "n": 21,
+      "accuracy": 1.0,
+      "avg_expanded": 6.809523809523809
+     },
+     "4": {
+      "n": 14,
+      "accuracy": 1.0,
+      "avg_expanded": 7.928571428571429
+     }
+    },
+    "judge": {
+     "llm_groups": 1199,
+     "llm_groups_raw": 1199,
+     "raw_approve_gold": 179,
+     "raw_approve_nongold": 60,
+     "raw_deny_gold": 2,
+     "raw_deny_nongold": 958,
+     "final_deny_gold": 2,
+     "final_approve_nongold": 60,
+     "raw_deny_gold_rate": 0.0016680567139282735,
+     "raw_approve_nongold_rate": 0.05004170141784821
+    },
+    "llm_usage": {
+     "api_requests": 236,
+     "cache_hits": 231,
+     "parse_fail_requests": 1,
+     "parse_fail_groups": 7,
+     "api_calls": 5,
+     "tokens_prompt_tokens": 1944,
+     "tokens_completion_tokens": 169,
+     "tokens_cache_hit": 1024
+    },
+    "requests_per_question": 3.806451612903226
+   },
+   "n_before": 0,
+   "n_new": 62,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 1.5,
+   "rows_file": "full/medical/rows/main__Astar-GA+LLM+Cal.jsonl",
+   "theta": {
+    "rel_sim": 1.6,
+    "dist": -1.7105556849474155,
+    "mention": 0.550480373116322,
+    "hub": 0.0,
+    "reverse": -1.1288980291853956,
+    "repeat": -1.6,
+    "llm": 0.12150653756331478,
+    "contrast": 0.13422138756941854
+   }
+  },
+  "Hybrid": {
+   "summary": {
+    "n_rows": 62,
+    "accuracy": 1.0,
+    "avg_expanded": 5.016129032258065,
+    "redundant_ratio": 0.08614954779565785,
+    "not_found": 0,
+    "avg_time_s": 0.007758064516129032,
+    "by_hop": {
+     "2": {
+      "n": 27,
+      "accuracy": 1.0,
+      "avg_expanded": 3.185185185185185
+     },
+     "3": {
+      "n": 21,
+      "accuracy": 1.0,
+      "avg_expanded": 5.761904761904762
+     },
+     "4": {
+      "n": 14,
+      "accuracy": 1.0,
+      "avg_expanded": 7.428571428571429
+     }
+    },
+    "judge": {
+     "llm_groups": 135,
+     "llm_groups_raw": 135,
+     "raw_approve_gold": 52,
+     "raw_approve_nongold": 3,
+     "raw_deny_nongold": 80,
+     "final_approve_nongold": 5,
+     "flags": 2,
+     "rescued": 2,
+     "filtered_groups": 883,
+     "filtered_gold": 2,
+     "raw_deny_gold_rate": 0.0,
+     "raw_approve_nongold_rate": 0.022222222222222223
+    },
+    "llm_usage": {
+     "api_requests": 57,
+     "cache_hits": 57
+    },
+    "requests_per_question": 0.9193548387096774
+   },
+   "n_before": 0,
+   "n_new": 62,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 0.1,
+   "rows_file": "full/medical/rows/main__Hybrid.jsonl",
+   "theta": {
+    "rel_sim": 1.6,
+    "dist": -1.7105556849474155,
+    "mention": 0.550480373116322,
+    "hub": 0.0,
+    "reverse": -1.1288980291853956,
+    "repeat": -1.6,
+    "llm": 0.12150653756331478,
+    "contrast": 0.13422138756941854
+   }
+  },
+  "MCTS-GA+LLM": {
+   "summary": {
+    "n_rows": 62,
+    "accuracy": 0.9838709677419355,
+    "avg_expanded": 7.903225806451613,
+    "redundant_ratio": 0.18929884384556242,
+    "not_found": 0,
+    "avg_time_s": 0.351391935483871,
+    "by_hop": {
+     "2": {
+      "n": 27,
+      "accuracy": 1.0,
+      "avg_expanded": 4.62962962962963
+     },
+     "3": {
+      "n": 21,
+      "accuracy": 0.9523809523809523,
+      "avg_expanded": 9.761904761904763
+     },
+     "4": {
+      "n": 14,
+      "accuracy": 1.0,
+      "avg_expanded": 11.428571428571429
+     }
+    },
+    "judge": {
+     "llm_groups": 1343,
+     "llm_groups_raw": 1343,
+     "raw_approve_gold": 202,
+     "raw_approve_nongold": 68,
+     "raw_deny_gold": 2,
+     "raw_deny_nongold": 1071,
+     "final_deny_gold": 2,
+     "final_approve_nongold": 68,
+     "raw_deny_gold_rate": 0.0014892032762472078,
+     "raw_approve_nongold_rate": 0.05063291139240506
+    },
+    "n_seeds": 1,
+    "acc_mean": 0.9838709677419355,
+    "acc_std": 0.0,
+    "acc_by_seed": [
+     0.9838709677419355
+    ],
+    "llm_usage": {
+     "api_requests": 209,
+     "cache_hits": 172,
+     "api_calls": 37,
+     "tokens_prompt_tokens": 14434,
+     "tokens_completion_tokens": 1070,
+     "tokens_cache_hit": 6272,
+     "peek_hits": 64,
+     "parse_fail_requests": 1,
+     "parse_fail_groups": 7
+    },
+    "requests_per_question": 3.370967741935484
+   },
+   "n_before": 0,
+   "n_new": 62,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 6.3,
+   "rows_file": "full/medical/rows/main__MCTS-GA+LLM.jsonl",
+   "theta": {
+    "rel_sim": 1.6,
+    "dist": -1.7105556849474155,
+    "mention": 0.550480373116322,
+    "hub": 0.0,
+    "reverse": -1.1288980291853956,
+    "repeat": -1.6,
+    "llm": 1.5,
+    "contrast": 0.0
+   }
+  },
+  "MCTS-Hybrid": {
+   "summary": {
+    "n_rows": 62,
+    "accuracy": 1.0,
+    "avg_expanded": 6.258064516129032,
+    "redundant_ratio": 0.09702296965105314,
+    "not_found": 0,
+    "avg_time_s": 0.021991935483870968,
+    "by_hop": {
+     "2": {
+      "n": 27,
+      "accuracy": 1.0,
+      "avg_expanded": 4.148148148148148
+     },
+     "3": {
+      "n": 21,
+      "accuracy": 1.0,
+      "avg_expanded": 6.9523809523809526
+     },
+     "4": {
+      "n": 14,
+      "accuracy": 1.0,
+      "avg_expanded": 9.285714285714286
+     }
+    },
+    "judge": {
+     "llm_groups": 153,
+     "llm_groups_raw": 153,
+     "raw_approve_gold": 54,
+     "raw_approve_nongold": 3,
+     "raw_deny_nongold": 96,
+     "final_approve_nongold": 6,
+     "flags": 3,
+     "rescued": 3,
+     "filtered_groups": 946,
+     "filtered_gold": 2,
+     "raw_deny_gold_rate": 0.0,
+     "raw_approve_nongold_rate": 0.0196078431372549
+    },
+    "n_seeds": 1,
+    "acc_mean": 1.0,
+    "acc_std": 0.0,
+    "acc_by_seed": [
+     1.0
+    ],
+    "llm_usage": {
+     "api_requests": 49,
+     "cache_hits": 48,
+     "peek_hits": 11,
+     "api_calls": 1,
+     "tokens_prompt_tokens": 332,
+     "tokens_completion_tokens": 15,
+     "tokens_cache_hit": 128
+    },
+    "requests_per_question": 0.7903225806451613
+   },
+   "n_before": 0,
+   "n_new": 62,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 0.8,
+   "rows_file": "full/medical/rows/main__MCTS-Hybrid.jsonl",
+   "theta": {
+    "rel_sim": 1.6,
+    "dist": -1.7105556849474155,
+    "mention": 0.550480373116322,
+    "hub": 0.0,
+    "reverse": -1.1288980291853956,
+    "repeat": -1.6,
+    "llm": 0.12150653756331478,
+    "contrast": 0.13422138756941854
+   }
+  },
+  "A*-GA+LLM-soft": {
+   "summary": {
+    "n_rows": 62,
+    "accuracy": 0.9516129032258065,
+    "avg_expanded": 7.82258064516129,
+    "redundant_ratio": 0.2892851223267334,
+    "not_found": 0,
+    "avg_time_s": 0.7684983870967742,
+    "by_hop": {
+     "2": {
+      "n": 27,
+      "accuracy": 1.0,
+      "avg_expanded": 3.4814814814814814
+     },
+     "3": {
+      "n": 21,
+      "accuracy": 1.0,
+      "avg_expanded": 7.714285714285714
+     },
+     "4": {
+      "n": 14,
+      "accuracy": 0.7857142857142857,
+      "avg_expanded": 16.357142857142858
+     }
+    },
+    "judge": {
+     "llm_groups": 1447,
+     "llm_groups_raw": 1447,
+     "raw_approve_gold": 194,
+     "raw_approve_nongold": 86,
+     "raw_deny_gold": 6,
+     "raw_deny_nongold": 1161,
+     "final_approve_nongold": 1247,
+     "raw_deny_gold_rate": 0.00414651002073255,
+     "raw_approve_nongold_rate": 0.05943331029716655
+    },
+    "llm_usage": {
+     "api_requests": 332,
+     "cache_hits": 231,
+     "api_calls": 101,
+     "tokens_prompt_tokens": 37878,
+     "tokens_completion_tokens": 2016,
+     "tokens_cache_hit": 14848,
+     "parse_fail_requests": 1,
+     "parse_fail_groups": 7
+    },
+    "requests_per_question": 5.354838709677419
+   },
+   "n_before": 0,
+   "n_new": 62,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 16.6,
+   "rows_file": "full/medical/rows/main__Astar-GA+LLM-soft.jsonl",
+   "theta": {
+    "rel_sim": 1.6,
+    "dist": -1.7105556849474155,
+    "mention": 0.550480373116322,
+    "hub": 0.0,
+    "reverse": -1.1288980291853956,
+    "repeat": -1.6,
+    "llm": 1.5,
+    "contrast": 0.0
+   }
+  }
+ },
+ "llm": {
+  "api_calls": 422,
+  "cache_hits": 749,
+  "errors": 0,
+  "tokens": {
+   "prompt": 162948,
+   "cache_hit": 74880,
+   "completion": 12792
+  },
+  "cost_by_time_cny": 0.1407336,
+  "cost_all_peak_cny": 0.2814672
+ },
+ "finished_at_bjt": "2026-12-20T23:11:06+08:00"
+}

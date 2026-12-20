@@ -1,0 +1,290 @@
+{
+ "dataset": "medical",
+ "stage": "curve",
+ "budget": 3000,
+ "cap_per_question": 40,
+ "sizes": [
+  5,
+  10,
+  20
+ ],
+ "n_questions": 62,
+ "fits": {
+  "5": {
+   "n_records": 163,
+   "n_questions": 5,
+   "pos_rate": 0.09815950920245399,
+   "n_with_llm": 142,
+   "n_with_ct": 158,
+   "mu_pos": 0.9249999999999998,
+   "mu_neg": 0.20108695652173916,
+   "w_llm": 0.012250808882578025,
+   "w_ct": 0.012409202211631718,
+   "b": -2.3020271485500174,
+   "lambda": 4.0,
+   "loss_before": 0.2213380570241134,
+   "loss_after": 0.2204100152065868
+  },
+  "10": {
+   "n_records": 309,
+   "n_questions": 10,
+   "pos_rate": 0.11974110032362459,
+   "n_with_llm": 285,
+   "n_with_ct": 292,
+   "mu_pos": 0.9318181818181818,
+   "mu_neg": 0.1835249042145594,
+   "w_llm": 0.029940773253725853,
+   "w_ct": 0.030766922144185322,
+   "b": -2.0941157134964326,
+   "lambda": 2.0,
+   "loss_before": 0.23251092844821472,
+   "loss_after": 0.23007907028559887
+  },
+  "20": {
+   "n_records": 617,
+   "n_questions": 20,
+   "pos_rate": 0.12479740680713128,
+   "n_with_llm": 575,
+   "n_with_ct": 587,
+   "mu_pos": 0.8893750000000002,
+   "mu_neg": 0.1720388349514563,
+   "w_llm": 0.05472938911217177,
+   "w_ct": 0.06070789190208918,
+   "b": -2.0334234682057626,
+   "lambda": 1.0,
+   "loss_before": 0.25303224963738435,
+   "loss_after": 0.24905079416799458
+  },
+  "40": {
+   "n_records": 1030,
+   "n_questions": 40,
+   "pos_rate": 0.14271844660194175,
+   "n_with_llm": 957,
+   "n_with_ct": 990,
+   "mu_pos": 0.9157142857142858,
+   "mu_neg": 0.16606929510155316,
+   "w_llm": 0.12150653756331478,
+   "w_ct": 0.13422138756941854,
+   "b": -1.9017448630410325,
+   "lambda": 0.5,
+   "loss_before": 0.26765385110455026,
+   "loss_after": 0.25770662046473963
+  }
+ },
+ "systems": {
+  "5": {
+   "summary": {
+    "n_rows": 62,
+    "accuracy": 1.0,
+    "avg_expanded": 5.016129032258065,
+    "redundant_ratio": 0.08614954779565785,
+    "not_found": 0,
+    "avg_time_s": 0.006617741935483871,
+    "by_hop": {
+     "2": {
+      "n": 27,
+      "accuracy": 1.0,
+      "avg_expanded": 3.185185185185185
+     },
+     "3": {
+      "n": 21,
+      "accuracy": 1.0,
+      "avg_expanded": 5.761904761904762
+     },
+     "4": {
+      "n": 14,
+      "accuracy": 1.0,
+      "avg_expanded": 7.428571428571429
+     }
+    },
+    "judge": {
+     "llm_groups": 135,
+     "llm_groups_raw": 135,
+     "raw_approve_gold": 52,
+     "raw_approve_nongold": 3,
+     "raw_deny_nongold": 80,
+     "final_approve_nongold": 5,
+     "flags": 2,
+     "rescued": 2,
+     "filtered_groups": 883,
+     "filtered_gold": 2,
+     "raw_deny_gold_rate": 0.0,
+     "raw_approve_nongold_rate": 0.022222222222222223
+    },
+    "llm_usage": {
+     "api_requests": 57,
+     "cache_hits": 57
+    },
+    "requests_per_question": 0.9193548387096774
+   },
+   "n_before": 0,
+   "n_new": 62,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 0.1,
+   "rows_file": "full/medical/rows/curve_n5__Hybrid.jsonl",
+   "theta": {
+    "rel_sim": 1.6,
+    "dist": -1.7105556849474155,
+    "mention": 0.550480373116322,
+    "hub": 0.0,
+    "reverse": -1.1288980291853956,
+    "repeat": -1.6,
+    "llm": 0.012250808882578025,
+    "contrast": 0.012409202211631718
+   }
+  },
+  "10": {
+   "summary": {
+    "n_rows": 62,
+    "accuracy": 1.0,
+    "avg_expanded": 5.016129032258065,
+    "redundant_ratio": 0.08614954779565785,
+    "not_found": 0,
+    "avg_time_s": 0.0067112903225806445,
+    "by_hop": {
+     "2": {
+      "n": 27,
+      "accuracy": 1.0,
+      "avg_expanded": 3.185185185185185
+     },
+     "3": {
+      "n": 21,
+      "accuracy": 1.0,
+      "avg_expanded": 5.761904761904762
+     },
+     "4": {
+      "n": 14,
+      "accuracy": 1.0,
+      "avg_expanded": 7.428571428571429
+     }
+    },
+    "judge": {
+     "llm_groups": 135,
+     "llm_groups_raw": 135,
+     "raw_approve_gold": 52,
+     "raw_approve_nongold": 3,
+     "raw_deny_nongold": 80,
+     "final_approve_nongold": 5,
+     "flags": 2,
+     "rescued": 2,
+     "filtered_groups": 883,
+     "filtered_gold": 2,
+     "raw_deny_gold_rate": 0.0,
+     "raw_approve_nongold_rate": 0.022222222222222223
+    },
+    "llm_usage": {
+     "api_requests": 57,
+     "cache_hits": 57
+    },
+    "requests_per_question": 0.9193548387096774
+   },
+   "n_before": 0,
+   "n_new": 62,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 0.1,
+   "rows_file": "full/medical/rows/curve_n10__Hybrid.jsonl",
+   "theta": {
+    "rel_sim": 1.6,
+    "dist": -1.7105556849474155,
+    "mention": 0.550480373116322,
+    "hub": 0.0,
+    "reverse": -1.1288980291853956,
+    "repeat": -1.6,
+    "llm": 0.029940773253725853,
+    "contrast": 0.030766922144185322
+   }
+  },
+  "20": {
+   "summary": {
+    "n_rows": 62,
+    "accuracy": 1.0,
+    "avg_expanded": 5.016129032258065,
+    "redundant_ratio": 0.08614954779565785,
+    "not_found": 0,
+    "avg_time_s": 0.007119354838709678,
+    "by_hop": {
+     "2": {
+      "n": 27,
+      "accuracy": 1.0,
+      "avg_expanded": 3.185185185185185
+     },
+     "3": {
+      "n": 21,
+      "accuracy": 1.0,
+      "avg_expanded": 5.761904761904762
+     },
+     "4": {
+      "n": 14,
+      "accuracy": 1.0,
+      "avg_expanded": 7.428571428571429
+     }
+    },
+    "judge": {
+     "llm_groups": 135,
+     "llm_groups_raw": 135,
+     "raw_approve_gold": 52,
+     "raw_approve_nongold": 3,
+     "raw_deny_nongold": 80,
+     "final_approve_nongold": 5,
+     "flags": 2,
+     "rescued": 2,
+     "filtered_groups": 883,
+     "filtered_gold": 2,
+     "raw_deny_gold_rate": 0.0,
+     "raw_approve_nongold_rate": 0.022222222222222223
+    },
+    "llm_usage": {
+     "api_requests": 57,
+     "cache_hits": 57
+    },
+    "requests_per_question": 0.9193548387096774
+   },
+   "n_before": 0,
+   "n_new": 62,
+   "n_pending": 0,
+   "stopped": {
+    "budget": false,
+    "error": null,
+    "unexpected": []
+   },
+   "dry": false,
+   "wall_s": 0.1,
+   "rows_file": "full/medical/rows/curve_n20__Hybrid.jsonl",
+   "theta": {
+    "rel_sim": 1.6,
+    "dist": -1.7105556849474155,
+    "mention": 0.550480373116322,
+    "hub": 0.0,
+    "reverse": -1.1288980291853956,
+    "repeat": -1.6,
+    "llm": 0.05472938911217177,
+    "contrast": 0.06070789190208918
+   }
+  }
+ },
+ "llm": {
+  "api_calls": 0,
+  "cache_hits": 171,
+  "errors": 0,
+  "tokens": {
+   "prompt": 0,
+   "cache_hit": 0,
+   "completion": 0
+  },
+  "cost_by_time_cny": 0.0,
+  "cost_all_peak_cny": 0.0
+ },
+ "finished_at_bjt": "2026-12-20T23:12:49+08:00"
+}
