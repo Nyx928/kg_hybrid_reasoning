@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>知识图谱混合推理演示</title>
+<style>
+  :root { --ink:#1f2937; --muted:#6b7280; --line:#e5e7eb; --bg:#f6f7f9; --blue:#2563eb; --green:#16a34a; --red:#dc2626; --amber:#d97706; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; color:var(--ink); background:var(--bg); font-size:14px; }
+  header { background:#fff; border-bottom:1px solid var(--line); padding:10px 18px; display:flex; align-items:center; gap:16px; }
+  header h1 { font-size:17px; margin:0; font-weight:600; }
+  header .meta { color:var(--muted); font-size:12px; margin-left:auto; }
+  main { display:grid; grid-template-columns: 430px 1fr; gap:12px; padding:12px; height:calc(100vh - 49px); }
+  .col { display:flex; flex-direction:column; gap:12px; min-height:0; overflow:auto; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:8px; padding:12px 14px; }
+  .card h2 { font-size:13px; margin:0 0 10px; color:var(--muted); font-weight:600; letter-spacing:.5px; }
+  .row { display:flex; gap:8px; align-items:center; margin-bottom:8px; flex-wrap:wrap; }
+  label { color:var(--muted); font-size:12px; }
+  select, input[type=text] { font:inherit; padding:5px 7px; border:1px solid #cbd5e1; border-radius:6px; background:#fff; max-width:100%; min-width:0; }
+  select { max-width:230px; }
+  #question { flex:1 1 0; width:0; max-width:none; }
+  input[type=text] { flex:1 1 0; min-width:0; }
+  button { font:inherit; padding:6px 16px; border:0; border-radius:6px; background:var(--blue); color:#fff; cursor:pointer; }
+  button:disabled { opacity:.5; cursor:default; }
+  button.ghost { background:#eef2ff; color:var(--blue); padding:4px 10px; font-size:12px; }
+  .switch { display:inline-flex; align-items:center; gap:6px; cursor:pointer; user-select:none; }
+  .switch input { width:16px; height:16px; }
+  .warn { color:var(--red); font-size:12px; }
+  .muted { color:var(--muted); font-size:12px; }
+  .answer { font-size:18px; font-weight:600; margin:4px 0; }
+  .badge { display:inline-block; padding:1px 8px; border-radius:999px; font-size:12px; color:#fff; margin-left:8px; vertical-align:middle; }
+  .ok { background:var(--green); } .bad { background:var(--red); } .na { background:#9ca3af; }
+  .path { display:flex; flex-wrap:wrap; gap:4px; align-items:center; margin:8px 0 4px; }
+  .path .ent { background:#eef2ff; color:#1e3a8a; border-radius:6px; padding:3px 8px; }
+  .path .ent.goal { background:#dcfce7; color:#14532d; font-weight:600; }
+  .path .rel { color:var(--muted); font-size:12px; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:8px; }
+  .stat { background:var(--bg); border-radius:6px; padding:6px 8px; }
+  .stat b { display:block; font-size:16px; } .stat span { color:var(--muted); font-size:11px; }
+  .flag { border-left:3px solid var(--red); background:#fef2f2; border-radius:4px; padding:6px 8px; margin-bottom:6px; font-size:12px; cursor:pointer; }
+  .flag.rescue { border-left-color:var(--amber); background:#fffbeb; }
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  th, td { border-bottom:1px solid var(--line); padding:4px 6px; text-align:left; white-space:nowrap; }
+  th { color:var(--muted); font-weight:600; }
+  td.y { color:var(--green); } td.n { color:var(--red); }
+  #tree-wrap { position:relative; height:100%; background:#fff; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  #tree { width:100%; height:100%; display:block; }
+  #legend { position:absolute; left:10px; bottom:10px; background:rgba(255,255,255,.92); border:1px solid var(--line); border-radius:6px; padding:6px 10px; font-size:12px; color:var(--muted); }
+  #legend i { display:inline-block; width:10px; height:10px; border-radius:50%; margin:0 4px 0 10px; vertical-align:middle; }
+  #toolbar { position:absolute; right:10px; top:10px; display:flex; gap:6px; }
+  .node { cursor:pointer; }
+  .hint { color:var(--muted); font-size:12px; margin-top:6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>面向知识图谱多跳推理的混合推理演示</h1>
+  <div class="meta" id="meta">加载中…</div>
+</header>
+<main>
+  <div class="col">
+    <div class="card">
+      <h2>问题</h2>
+      <div class="row">
+        <label>数据集</label>
+        <select id="dataset"><option value="medical">自建医疗小图谱</option><option value="metaqa">MetaQA</option></select>
+        <label>划分</label>
+        <select id="split"><option value="test">测试集</option><option value="train">训练集</option><option value="all">全部</option></select>
+      </div>
+      <div class="row"><select id="question"></select></div>
+      <div class="row"><input type="text" id="freetext" placeholder="也可以直接输入问句（医疗：问句里恰好一个实体名；MetaQA：主题实体放在方括号里）"></div>
+      <div class="row">
+        <label>系统</label>
+        <select id="system"><option value="Hybrid">Hybrid（检索 + 校准 + 大模型）</option><option value="A*-GA+LLM+CT">A*-GA+LLM+CT（检索只当筛子）</option><option value="A*-GA+LLM">A*-GA+LLM（只用大模型剪枝）</option><option value="A*-GA">A*-GA（不接大模型）</option></select>
+      </div>
+      <div class="row">
+        <button id="run">运行</button>
+        <span class="switch"><input type="checkbox" id="live"><label for="live">现场调用大模型</label></span>
+        <span class="warn" id="live-warn" style="display:none"></span>
+      </div>
+      <div class="muted" id="dsinfo"></div>
+    </div>
+    <div class="card" id="result" style="display:none">
+      <h2>结果</h2>
+      <div class="muted" id="qtext"></div>
+      <div class="answer" id="answer"></div>
+      <div class="muted" id="gold"></div>
+      <div class="path" id="path"></div>
+      <div class="stats" id="stats"></div>
+      <div class="muted" id="usage" style="margin-top:8px"></div>
+    </div>
+    <div class="card" id="flags-card" style="display:none">
+      <h2>幻觉标记</h2>
+      <div id="flags"></div>
+    </div>
+    <div class="card" id="detail" style="display:none">
+      <h2>节点详情 <span class="muted" id="detail-title"></span></h2>
+      <div id="detail-body"></div>
+    </div>
+  </div>
+  <div class="col">
+    <div id="tree-wrap">
+      <svg id="tree"></svg>
+      <div id="toolbar"><button class="ghost" id="fit">适应窗口</button></div>
+      <div id="legend">
+        起点<i style="background:#111827"></i>已展开<i style="background:#2563eb"></i>待扩展<i style="background:#cbd5e1"></i>答案<i style="background:#16a34a"></i>
+        疑似幻觉<i style="background:#fff; border:2px solid #dc2626"></i>证据保留<i style="background:#fff; border:2px solid #d97706"></i>
+      </div>
+    </div>
+  </div>
+</main>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const state = { data: null, states: new Map(), selected: null };
+  let liveCap = 0;
+
+  async function loadDatasets() {
+    const r = await fetch('/api/datasets'); const j = await r.json();
+    liveCap = j.live_cap_cny;
+    state.dsinfo = j.datasets;
+    showDsInfo();
+    $('meta').textContent = `项目总预算 ${j.budget_cap_cny} 元；现场调用每次运行上限 ${liveCap} 元`;
+  }
+  function showDsInfo() {
+    const d = (state.dsinfo || []).find(x => x.name === $('dataset').value);
+    if (!d) return;
+    const c = d.calibrator;
+    $('dsinfo').textContent = `${d.kg.n_entities} 实体 / ${d.kg.n_triples} 三元组 / ${d.kg.n_relations} 种关系；` +
+      `案例库 ${d.casebase.n_cases} 条（来自训练集 ${d.casebase.n_questions} 题）；` +
+      (c ? `校准器（${d.calibrator.n_questions} 题）：μ+ ${c.mu_pos.toFixed(3)}，μ- ${c.mu_neg.toFixed(3)}，w_llm ${c.w_llm.toFixed(3)}，w_ct ${c.w_ct.toFixed(3)}`
+         : '没有校准器（Hybrid 退化为先验 + 大模型分数）');
+  }
+  async function loadQuestions() {
+    const r = await fetch(`/api/questions?dataset=${$('dataset').value}&split_name=${$('split').value}`);
+    const j = await r.json();
+    const sel = $('question'); sel.innerHTML = '';
+    for (const q of j.questions) {
+      const o = document.createElement('option'); o.value = q.id;
+      o.textContent = `${q.hops} 跳｜${q.text}`; sel.appendChild(o);
+    }
+    $('freetext').value = '';
+  }
+
+  async function run() {
+    const live = $('live').checked;
+    if (live && !confirm(`现场调用会真实请求 DeepSeek 接口并计费，这一次最多 ${liveCap} 元。继续吗？`)) return;
+    $('run').disabled = true; $('run').textContent = '运行中…';
+    const body = { dataset: $('dataset').value, system: $('system').value, live,
+                   qid: $('freetext').value.trim() ? '' : $('question').value, text: $('freetext').value.trim() };
+    try {
+      const r = await fetch('/api/run', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+      const j = await r.json();
+      if (!r.ok) { alert(j.detail || r.statusText); return; }
+      render(j);
+    } finally { $('run').disabled = false; $('run').textContent = '运行'; }
+  }
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+  const DIR = { '+': '正向', '-': '逆向' };
+
+  function render(j) {
+    state.data = j;
+    state.states = new Map();
+    for (const s of j.states) state.states.set(JSON.stringify([s.path, s.steps]), s);
+    $('result').style.display = '';
+    $('qtext').textContent = j.question.text;
+    const ans = $('answer'); ans.innerHTML = '';
+    ans.appendChild(document.createTextNode(j.found ? j.answer : '没有找到答案'));
+    const b = document.createElement('span');
+    if (j.correct === true) { b.className = 'badge ok'; b.textContent = '回答正确'; }
+    else if (j.correct === false) { b.className = 'badge bad'; b.textContent = '回答错误'; }
+    else { b.className = 'badge na'; b.textContent = '自由输入，没有金标'; }
+    ans.appendChild(b);
+    $('gold').textContent = j.question.gold_answers.length ? '金标答案：' + j.question.gold_answers.join('、') : '';
+    const path = $('path'); path.innerHTML = '';
+    const e0 = document.createElement('span'); e0.className = 'ent'; e0.textContent = j.question.topic; path.appendChild(e0);
+    j.path.forEach((s, i) => {
+      const rel = document.createElement('span'); rel.className = 'rel'; rel.textContent = `→[${DIR[s.dir] || s.dir} ${s.rel}]`; path.appendChild(rel);
+      const ent = document.createElement('span'); ent.className = 'ent' + (i === j.path.length - 1 ? ' goal' : ''); ent.textContent = s.entity; path.appendChild(ent);
+    });
+    const u = j.usage;
+    $('stats').innerHTML = [
+      [j.expanded, '扩展节点'], [j.generated, '生成节点'], [`${j.time_s.toFixed(3)} s`, '用时'],
+      [u.mode === 'live' ? u.api_calls : u.cache_hits, u.mode === 'live' ? '真实调用' : '缓存命中'],
+      [u.mode === 'live' ? u.cache_hits : u.cache_misses, u.mode === 'live' ? '缓存答掉' : '缓存没有'],
+      [`¥${u.cost_cny.toFixed(4)}`, '本次花费'],
+    ].map(([v, k]) => `<div class="stat"><b>${v}</b><span>${k}</span></div>`).join('');
+    $('usage').textContent = u.mode === 'live'
+      ? `现场调用模式：这次运行发出 ${u.requests} 条判断请求，其中 ${u.api_calls} 次真实调用、${u.cache_hits} 次由内容缓存答掉；花费 ${u.cost_cny} 元（上限 ${u.run_cap_cny} 元）。`
+      : `只查缓存模式：没有发出任何请求。${u.requests} 处需要大模型判断，${u.cache_hits} 处在缓存里查到了，${u.cache_misses} 处没有查到（按没有大模型信息处理）。`;
+    const js = j.judge_stats || {};
+    if (js.llm_groups) $('usage').textContent += ` 大模型判断对照金标：误杀 ${js.raw_deny_gold || 0}/${js.llm_groups_raw}，误放 ${js.raw_approve_nongold || 0}/${js.llm_groups_raw}；幻觉标记 ${js.flags || 0} 个（其中 ${js.flags_true || 0} 个大模型确实判错），证据保留 ${js.rescued || 0} 个。`;
+    renderFlags(j);
+    drawTree(j);
+  }
+
+  function renderFlags(j) {
+    const card = $('flags-card'); const box = $('flags'); box.innerHTML = '';
+    const flags = j.states.flatMap(s => s.judgments.filter(x => x.flagged).map(x => ({ s, x })));
+    card.style.display = flags.length ? '' : 'none';
+    for (const { s, x } of flags) {
+      const ev = (s.evidence || []).find(e => e.group[0] === x.group[0] && e.group[1] === x.group[1]);
+      const div = document.createElement('div');
+      div.className = 'flag' + (x.rescued ? ' rescue' : '');
+      div.textContent = `${s.path.join(' → ')}：考虑「${DIR[x.group[1]]} ${x.group[0]}」时，大模型判为${x.raw_legal ? '合法' : '不合法'}（${Math.round((x.raw_score ?? 0) * 100)} 分），`;
+      div.textContent += ev ? `检索到 ${ev.n_cases} 条可比案例，${ev.n_support} 条支持、${ev.n_against} 条反对（相似度 ${ev.max_sim.toFixed(2)}）。` : '没有检索证据。';
+      div.textContent += x.rescued ? '证据支持：保留这个组，不剪掉。' : '证据否定：标记为疑似幻觉并降权。';
+      div.onclick = () => selectState(JSON.stringify([s.path, s.steps]));
+      box.appendChild(div);
+    }
+  }
+
+  function selectState(key) {
+    const s = state.states.get(key); if (!s) return;
+    state.selected = key;
+    $('detail').style.display = '';
+    $('detail-title').textContent = `${s.path.join(' → ')}`;
+    const rows = s.judgments.map(x => {
+      const ev = (s.evidence || []).find(e => e.group[0] === x.group[0] && e.group[1] === x.group[1]);
+      const src = { none: '—', llm: '接口', cache: '缓存', peek: '缓存', filtered: '检索筛掉' }[x.source] || x.source;
+      return `<tr><td>${DIR[x.group[1]]} ${esc(x.group[0])}</td><td>${x.n}</td>
+        <td class="${x.raw_legal === true ? 'y' : x.raw_legal === false ? 'n' : ''}">${x.raw_legal === null || x.raw_legal === undefined ? '—' : (x.raw_legal ? '合法' : '不合法')}${x.raw_score === null ? '' : ' ' + Math.round(x.raw_score * 100)}</td>
+        <td>${x.contrast === null ? '—' : x.contrast.toFixed(2)}${ev ? `<span class="muted">（${ev.n_support} 支持 / ${ev.n_against} 反对）</span>` : ''}</td>
+        <td class="${x.legal ? 'y' : 'n'}">${x.legal ? '展开' : '不展开'}<span class="muted"> ${x.score.toFixed(2)}</span></td>
+        <td>${x.flagged ? (x.rescued ? '证据保留' : '疑似幻觉') : ''}</td><td class="muted">${src}</td></tr>`;
+    });
+    $('detail-body').innerHTML = `<table><tr><th>候选组</th><th>成员</th><th>大模型</th><th>检索支持度</th><th>最终</th><th>标记</th><th>来源</th></tr>${rows.join('')}</table>`;
+    drawTree(state.data);
+  }
+
+  // ---------- 搜索树 ----------
+  let view = { k: 1, x: 0, y: 0 };
+  function layout(nodes) {
+    const byId = new Map(nodes.map(n => [n.id, n]));
+    const children = new Map(nodes.map(n => [n.id, []]));
+    nodes.forEach(n => { if (n.parent !== null && children.has(n.parent)) children.get(n.parent).push(n.id); });
+    const pos = new Map(); let leaf = 0; const widths = new Map();
+    const walk = (id) => {
+      const kids = children.get(id) || [];
+      if (!kids.length) { pos.set(id, [byId.get(id).depth, leaf]); widths.set(id, 1); leaf++; return 1; }
+      let w = 0; kids.forEach(k => { w += walk(k); });
+      const ys = kids.map(k => pos.get(k)[1]);
+      pos.set(id, [byId.get(id).depth, kids.length === 1 ? ys[0] : (Math.min(...ys) + Math.max(...ys)) / 2]);
+      widths.set(id, w); return w;
+    };
+    const roots = nodes.filter(n => n.parent === null);
+    roots.forEach(r => walk(r.id));
+    return { byId, children, pos };
+  }
+
+  function drawTree(j) {
+    const svg = $('tree'); svg.innerHTML = '';
+    const nodes = j.tree || [];
+    if (!nodes.length) { svg.textContent = ''; return; }
+    const { byId, children, pos } = layout(nodes);
+    const DX = 170, DY = 34;
+    const onPath = new Set();
+    const goal = nodes.find(n => n.status === 'goal');
+    if (goal) { let cur = goal; while (cur) { onPath.add(cur.id); cur = cur.parent === null ? null : byId.get(cur.parent); } }
+    const flaggedStates = new Set();
+    for (const s of (j.states || [])) if (s.judgments.some(x => x.flagged)) flaggedStates.add(JSON.stringify([s.path, s.steps]));
+    const maxDepth = Math.max(...nodes.map(n => n.depth));
+    const maxY = Math.max(...nodes.map(n => pos.get(n.id)[1]));
+    const W = (maxDepth + 1.5) * DX + 120, H = (maxY + 1) * DY + 40;
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'); svg.appendChild(g);
+    const line = (x1, y1, x2, y2, cls) => { const l = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+      l.setAttribute('x1', x1); l.setAttribute('y1', y1); l.setAttribute('x2', x2); l.setAttribute('y2', y2); l.setAttribute('class', cls); return l; };
+    const pathKey = (n) => { const ents = [], steps = []; let cur = n; while (cur) { ents.unshift(cur.entity); if (cur.parent !== null) steps.unshift([cur.rel, cur.dir]); cur = cur.parent === null ? null : byId.get(cur.parent); } return JSON.stringify([ents, steps]); };
+    nodes.forEach(n => {
+      const [d, y] = pos.get(n.id); n._x = 60 + d * DX; n._y = 30 + y * DY;
+      if (n.parent === null) return;
+      const p = byId.get(n.parent); if (!p) return;
+      const l = line(p._x, p._y, n._x, n._y, '');
+      l.setAttribute('stroke', onPath.has(n.id) ? '#16a34a' : '#cbd5e1'); l.setAttribute('stroke-width', onPath.has(n.id) ? 2.5 : 1);
+      g.appendChild(l);
+      const t = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      t.setAttribute('x', (p._x + n._x) / 2); t.setAttribute('y', (p._y + n._y) / 2 - 3); t.setAttribute('font-size', '9'); t.setAttribute('fill', '#6b7280'); t.setAttribute('text-anchor', 'middle');
+      t.textContent = `${n.dir === '-' ? '↩' : ''}${n.rel}`; g.appendChild(t);
+    });
+    nodes.forEach(n => {
+      const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+      c.setAttribute('cx', n._x); c.setAttribute('cy', n._y); c.setAttribute('class', 'node');
+      const r = n.status === 'goal' ? 9 : n.status === 'expanded' ? 6.5 : 4.5;
+      c.setAttribute('r', r);
+      c.setAttribute('fill', n.status === 'goal' ? '#16a34a' : n.status === 'expanded' ? (n.depth === 0 ? '#111827' : '#2563eb') : '#cbd5e1');
+      const key = pathKey(n);
+      const sel = state.selected === key;
+      const st = flaggedStates.has(key) && n.status === 'expanded';
+      const rescued = st && (state.states.get(key) || { judgments: [] }).judgments.some(x => x.rescued);
+      c.setAttribute('stroke', sel ? '#111827' : st ? (rescued ? '#d97706' : '#dc2626') : '#fff');
+      c.setAttribute('stroke-width', sel ? 3 : st ? 3 : 1.5);
+      c.onclick = () => selectState(key);
+      g.appendChild(c);
+      const t = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      t.setAttribute('x', n._x + r + 3); t.setAttribute('y', n._y + 4); t.setAttribute('font-size', '11');
+      t.setAttribute('fill', n.status === 'goal' ? '#14532d' : n.status === 'expanded' ? '#1f2937' : '#9ca3af');
+      if (n.status === 'goal') t.setAttribute('font-weight', '600');
+      const name = n.entity.length > 14 ? n.entity.slice(0, 13) + '…' : n.entity;
+      t.textContent = name + (n.llm !== null && n.llm !== undefined ? ` (${Math.round(n.llm * 100)})` : '');
+      g.appendChild(t);
+    });
+    if (j.tree_truncated) { const t = document.createElementNS('http://www.w3.org/2000/svg', 'text'); t.setAttribute('x', 10); t.setAttribute('y', H - 8); t.setAttribute('font-size', '11'); t.setAttribute('fill', '#dc2626'); t.textContent = `节点太多，只画了前 ${j.tree.length} 个（共省略 ${j.tree_truncated} 个）`; svg.appendChild(t); }
+  }
+
+  $('fit').onclick = () => { if (state.data) drawTree(state.data); };
+  $('dataset').onchange = () => { showDsInfo(); loadQuestions(); };
+  $('split').onchange = loadQuestions;
+  $('question').onchange = () => { $('freetext').value = ''; };
+  $('live').onchange = () => { $('live-warn').style.display = $('live').checked ? '' : 'none'; $('live-warn').textContent = `真实调用按量计费，每次运行最多 ${liveCap} 元`; };
+  $('run').onclick = run;
+  $('freetext').addEventListener('keydown', e => { if (e.key === 'Enter') run(); });
+
+  loadDatasets().then(loadQuestions);
+})();
+</script>
+</body>
+</html>
