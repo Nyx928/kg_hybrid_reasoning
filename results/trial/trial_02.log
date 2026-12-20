@@ -1,0 +1,13 @@
+运行名 trial_02；开始前累计已用 0.0643 元；这次试跑最多再用 0.5 元，项目总预算 20.0 元
+==== medical：10 题 ====
+  A*+LLM       acc=1.00 扩展=6.1 实际调用=0 缓存命中=42 解析失败组=0 判断统计={'llm_groups': 201, 'llm_groups_raw': 201, 'raw_approve_gold': 27, 'raw_approve_nongold': 10, 'raw_deny_gold': 1, 'raw_deny_nongold': 163, 'final_deny_gold': 1, 'final_approve_nongold': 10, 'raw_deny_gold_rate': 0.004975124378109453, 'raw_approve_nongold_rate': 0.04975124378109453}
+  MCTS+LLM     acc=1.00 扩展=8.2 实际调用=0 缓存命中=27 解析失败组=0 判断统计={'llm_groups': 208, 'llm_groups_raw': 208, 'raw_approve_gold': 27, 'raw_approve_nongold': 10, 'raw_deny_gold': 1, 'raw_deny_nongold': 170, 'final_deny_gold': 1, 'final_approve_nongold': 10, 'raw_deny_gold_rate': 0.004807692307692308, 'raw_approve_nongold_rate': 0.04807692307692308}
+  A*+LLM-soft  acc=1.00 扩展=11.7 实际调用=0 缓存命中=77 解析失败组=13 判断统计={'llm_groups': 314, 'llm_groups_raw': 314, 'raw_approve_gold': 30, 'raw_approve_nongold': 21, 'raw_deny_gold': 1, 'raw_deny_nongold': 262, 'final_approve_nongold': 283, 'raw_deny_gold_rate': 0.0031847133757961785, 'raw_approve_nongold_rate': 0.06687898089171974}
+==== metaqa：10 题 ====
+  A*+LLM       acc=1.00 扩展=5.6 实际调用=0 缓存命中=39 解析失败组=0 判断统计={'llm_groups': 194, 'llm_groups_raw': 194, 'raw_approve_gold': 35, 'raw_approve_nongold': 4, 'raw_deny_nongold': 155, 'final_approve_nongold': 4, 'raw_deny_gold_rate': 0.0, 'raw_approve_nongold_rate': 0.020618556701030927}
+  MCTS+LLM     acc=1.00 扩展=16.8 实际调用=0 缓存命中=75 解析失败组=0 判断统计={'llm_groups': 406, 'llm_groups_raw': 406, 'raw_approve_gold': 68, 'raw_approve_nongold': 6, 'raw_deny_nongold': 332, 'final_approve_nongold': 6, 'raw_deny_gold_rate': 0.0, 'raw_approve_nongold_rate': 0.014778325123152709}
+  A*+LLM-soft  acc=0.90 扩展=7.6 实际调用=0 缓存命中=41 解析失败组=0 判断统计={'llm_groups': 194, 'llm_groups_raw': 194, 'raw_approve_gold': 37, 'raw_approve_nongold': 5, 'raw_deny_nongold': 152, 'final_approve_nongold': 157, 'raw_deny_gold_rate': 0.0, 'raw_approve_nongold_rate': 0.02577319587628866}
+实际调用 0 次，内容缓存答掉 301 次，存档的错误响应 0 条；输入 0 tokens（其中服务商缓存命中 0），输出 0 tokens
+耗时与延迟：{'n': 0, 'model_reported': []}
+费用：按时段价 0.0000 元（全按高峰价折算是 0.0000 元）；累计 0.0643 / 20.0 元
+试跑结果已写入 D:\人工智能论文\kg_hybrid_reasoning\results\trial\trial_02.json
