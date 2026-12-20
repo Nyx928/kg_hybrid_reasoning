@@ -1,0 +1,9 @@
+metaqa：train 450 / val 300 / test 600；扩展预算 1000；干跑（不发请求）；结果目录 D:\人工智能论文\kg_hybrid_reasoning\results\full\metaqa
+==== metaqa / baseline ====
+  BFS            acc=0.278 扩展=270.5 未找到=132 行数=600 用时=16.3s
+  A*-hand        acc=0.742 扩展=9.4 未找到=0 行数=600 用时=17.3s
+  A*-GA          acc=0.780 扩展=8.7 未找到=0 行数=600 用时=15.6s
+  MCTS-hand      acc=0.708±0.003 扩展=40.7 未找到=5 行数=3000 用时=155.3s
+  MCTS-GA        acc=0.751±0.002 扩展=38.6 未找到=5 行数=3000 用时=130.4s
+==== metaqa / casebase ====
+  案例库：{'n_cases': 8312, 'n_questions': 450, 'n_relations': 9, 'pos_ratio': 0.1449711260827719, 'min_sim': 0.85, 'k': 20, 'min_cases': 2}，重建用时 9.4 s

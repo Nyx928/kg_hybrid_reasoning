@@ -1,0 +1,24 @@
+{
+ "dataset": "metaqa",
+ "stage": "casebase",
+ "theta_ga": {
+  "rel_sim": 1.6,
+  "dist": -1.0,
+  "mention": 0.4781818681581958,
+  "hub": 0.0,
+  "reverse": -0.5760332761764151,
+  "repeat": -0.5479435640556652,
+  "llm": 0.0,
+  "contrast": 0.0
+ },
+ "info": {
+  "n_cases": 8312,
+  "n_questions": 450,
+  "n_relations": 9,
+  "pos_ratio": 0.1449711260827719,
+  "min_sim": 0.85,
+  "k": 20,
+  "min_cases": 2
+ },
+ "built_at_bjt": "2026-12-20T22:27:58+08:00"
+}
