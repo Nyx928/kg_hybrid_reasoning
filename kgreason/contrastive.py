@@ -11,6 +11,9 @@
 正例把支持度推向 1，负例推向 0，所以叫对比式。可比案例不足 min_cases 条时返回 None，表示没有证据。
 
 案例库只用训练划分的问题建立。
+留出模板：两个数据集的问题都由模板生成，同一模板在训练和测试里都会出现，案例库里的"可比案例"实际上接近"按模板查金标
+关系链"。score(..., exclude_same_template=True) 打分时排除和当前问题同模板的案例，用来看检索证据对没见过的模板还有没有效；
+默认关闭，已有路径的行为不变。
 """
 from __future__ import annotations
 
@@ -38,6 +41,8 @@ class ContrastiveRetriever:
         self.S: np.ndarray | None = None    # 路径结构向量，行已归一化
         self.y: np.ndarray | None = None
         self.qids: list[str] = []
+        self.templates: dict[str, str] = {}       # 案例所属问题的模板（问题记录里的 template 字段）
+        self._tpl_masks: dict[str, np.ndarray] = {}
         self.info: dict = {}
 
     # ---------- 向量 ----------
@@ -93,9 +98,12 @@ class ContrastiveRetriever:
         self.S = _unit(S)
         self.y = np.array(labels, dtype=np.int8)
         self.qids = qids
+        self.templates = {q["id"]: q.get("template") for q in questions}
+        self._tpl_masks = {}
         self.info = {"n_cases": len(labels), "n_questions": len(questions), "n_relations": len(self.relations),
                      "pos_ratio": float(self.y.mean()) if len(labels) else None,
-                     "min_sim": self.min_sim, "k": self.k, "min_cases": self.min_cases}
+                     "min_sim": self.min_sim, "k": self.k, "min_cases": self.min_cases,
+                     "n_templates": len({t for t in self.templates.values() if t is not None})}
         return self.info
 
     # ---------- 检索 ----------
@@ -104,18 +112,33 @@ class ContrastiveRetriever:
         p, s = self.vectors(question, state, group)
         return (_unit(p[None, :])[0] @ self.P.T) * (_unit(s[None, :])[0] @ self.S.T)
 
+    def _template_mask(self, question: dict) -> np.ndarray | None:
+        """和当前问题同模板的案例的布尔掩码（True 表示排除）。案例库里没有同模板案例时返回 None。"""
+        tpl = question.get("template")
+        if tpl is None or not self.qids:
+            return None
+        mask = self._tpl_masks.get(tpl)
+        if mask is None:
+            mask = np.array([self.templates.get(q) == tpl for q in self.qids], dtype=bool)
+            self._tpl_masks[tpl] = mask
+        return mask if mask.any() else None
+
     def _top(self, sims: np.ndarray) -> np.ndarray:
         k = min(self.k, len(sims))
         top = np.argpartition(-sims, k - 1)[:k]
         top = top[np.argsort(-sims[top], kind="stable")]
         return top[sims[top] >= self.min_sim]
 
-    def score(self, question: dict, state, groups: list[Group]) -> dict[Group, float | None]:
+    def score(self, question: dict, state, groups: list[Group],
+              exclude_same_template: bool = False) -> dict[Group, float | None]:
         out: dict[Group, float | None] = {g: None for g in groups}
         if self.P is None or len(self.P) == 0:
             return out
+        mask = self._template_mask(question) if exclude_same_template else None
         for g in groups:
             sims = self._sims(question, state, g)
+            if mask is not None:
+                sims = np.where(mask, -1.0, sims)     # 被排除的案例相似度记成负数，过不了 min_sim
             top = self._top(sims)
             if len(top) < self.min_cases:
                 continue
@@ -124,11 +147,15 @@ class ContrastiveRetriever:
             out[g] = float(0.5 + 0.5 * (w * (2 * yv - 1)).sum() / w.sum())
         return out
 
-    def evidence(self, question: dict, state, group: Group) -> dict | None:
+    def evidence(self, question: dict, state, group: Group, exclude_same_template: bool = False) -> dict | None:
         """给演示页面用的细节：检索到几条可比案例，几条支持、几条反对。"""
         if self.P is None or len(self.P) == 0:
             return None
         sims = self._sims(question, state, group)
+        if exclude_same_template:
+            mask = self._template_mask(question)
+            if mask is not None:
+                sims = np.where(mask, -1.0, sims)
         top = self._top(sims)
         if len(top) < self.min_cases:
             return None

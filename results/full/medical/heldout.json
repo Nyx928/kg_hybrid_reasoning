@@ -1,0 +1,425 @@
+{
+ "dataset": "medical",
+ "stage": "heldout",
+ "budget": 3000,
+ "cap_per_question": 40,
+ "n_test": 62,
+ "calibrator": {
+  "n_records": 1030,
+  "n_questions": 40,
+  "pos_rate": 0.14271844660194175,
+  "n_with_llm": 957,
+  "n_with_ct": 990,
+  "mu_pos": 0.9157142857142858,
+  "mu_neg": 0.16606929510155316,
+  "w_llm": 0.12150653756331478,
+  "w_ct": 0.13422138756941854,
+  "b": -1.9017448630410325,
+  "lambda": 0.5,
+  "loss_before": 0.26765385110455026,
+  "loss_after": 0.25770662046473963
+ },
+ "systems": {
+  "A*-GA+CT": {
+   "normal": {
+    "summary": {
+     "n_rows": 62,
+     "accuracy": 1.0,
+     "avg_expanded": 6.387096774193548,
+     "redundant_ratio": 0.19578970444482777,
+     "not_found": 0,
+     "avg_time_s": 0.006927419354838709,
+     "by_hop": {
+      "2": {
+       "n": 27,
+       "accuracy": 1.0,
+       "avg_expanded": 3.185185185185185
+      },
+      "3": {
+       "n": 21,
+       "accuracy": 1.0,
+       "avg_expanded": 7.095238095238095
+      },
+      "4": {
+       "n": 14,
+       "accuracy": 1.0,
+       "avg_expanded": 11.5
+      }
+     }
+    },
+    "n_before": 62,
+    "n_new": 0,
+    "n_pending": 0,
+    "stopped": {
+     "budget": false,
+     "error": null,
+     "unexpected": []
+    },
+    "dry": false,
+    "wall_s": 0.0,
+    "rows_file": "full/medical/rows/heldout_normal__Astar-GA+CT.jsonl",
+    "theta": {
+     "rel_sim": 1.6,
+     "dist": -1.7105556849474155,
+     "mention": 0.550480373116322,
+     "hub": 0.0,
+     "reverse": -1.1288980291853956,
+     "repeat": -1.6,
+     "llm": 0.0,
+     "contrast": 0.0
+    }
+   },
+   "heldout": {
+    "summary": {
+     "n_rows": 62,
+     "accuracy": 0.9354838709677419,
+     "avg_expanded": 10.387096774193548,
+     "redundant_ratio": 0.42146137150159096,
+     "not_found": 4,
+     "avg_time_s": 0.01006774193548387,
+     "by_hop": {
+      "2": {
+       "n": 27,
+       "accuracy": 0.8518518518518519,
+       "avg_expanded": 4.333333333333333
+      },
+      "3": {
+       "n": 21,
+       "accuracy": 1.0,
+       "avg_expanded": 11.619047619047619
+      },
+      "4": {
+       "n": 14,
+       "accuracy": 1.0,
+       "avg_expanded": 20.214285714285715
+      }
+     }
+    },
+    "n_before": 62,
+    "n_new": 0,
+    "n_pending": 0,
+    "stopped": {
+     "budget": false,
+     "error": null,
+     "unexpected": []
+    },
+    "dry": false,
+    "wall_s": 0.0,
+    "rows_file": "full/medical/rows/heldout_heldout__Astar-GA+CT.jsonl",
+    "theta": {
+     "rel_sim": 1.6,
+     "dist": -1.7105556849474155,
+     "mention": 0.550480373116322,
+     "hub": 0.0,
+     "reverse": -1.1288980291853956,
+     "repeat": -1.6,
+     "llm": 0.0,
+     "contrast": 0.0
+    }
+   }
+  },
+  "A*-GA+LLM+CT": {
+   "normal": {
+    "summary": {
+     "n_rows": 62,
+     "accuracy": 1.0,
+     "avg_expanded": 4.967741935483871,
+     "redundant_ratio": 0.07754739725802344,
+     "not_found": 0,
+     "avg_time_s": 0.2899016129032258,
+     "by_hop": {
+      "2": {
+       "n": 27,
+       "accuracy": 1.0,
+       "avg_expanded": 3.185185185185185
+      },
+      "3": {
+       "n": 21,
+       "accuracy": 1.0,
+       "avg_expanded": 5.619047619047619
+      },
+      "4": {
+       "n": 14,
+       "accuracy": 1.0,
+       "avg_expanded": 7.428571428571429
+      }
+     },
+     "judge": {
+      "llm_groups": 135,
+      "llm_groups_raw": 135,
+      "raw_approve_gold": 52,
+      "raw_approve_nongold": 3,
+      "raw_deny_nongold": 80,
+      "final_approve_nongold": 5,
+      "flags": 2,
+      "rescued": 2,
+      "filtered_groups": 865,
+      "filtered_gold": 2,
+      "raw_deny_gold_rate": 0.0,
+      "raw_approve_nongold_rate": 0.022222222222222223
+     },
+     "llm_usage": {
+      "api_requests": 57,
+      "api_calls": 47,
+      "tokens_prompt_tokens": 16086,
+      "tokens_completion_tokens": 668,
+      "tokens_cache_hit": 6016,
+      "cache_hits": 10
+     },
+     "requests_per_question": 0.9193548387096774
+    },
+    "n_before": 62,
+    "n_new": 0,
+    "n_pending": 0,
+    "stopped": {
+     "budget": false,
+     "error": null,
+     "unexpected": []
+    },
+    "dry": false,
+    "wall_s": 0.0,
+    "rows_file": "full/medical/rows/main__Astar-GA+LLM+CT.jsonl",
+    "theta": {
+     "rel_sim": 1.6,
+     "dist": -1.7105556849474155,
+     "mention": 0.550480373116322,
+     "hub": 0.0,
+     "reverse": -1.1288980291853956,
+     "repeat": -1.6,
+     "llm": 1.5,
+     "contrast": 0.0
+    },
+    "reused_from": "main"
+   },
+   "heldout": {
+    "summary": {
+     "n_rows": 62,
+     "accuracy": 0.9354838709677419,
+     "avg_expanded": 5.596774193548387,
+     "redundant_ratio": 0.1953981397055401,
+     "not_found": 4,
+     "avg_time_s": 0.10935806451612905,
+     "by_hop": {
+      "2": {
+       "n": 27,
+       "accuracy": 0.8518518518518519,
+       "avg_expanded": 3.6296296296296298
+      },
+      "3": {
+       "n": 21,
+       "accuracy": 1.0,
+       "avg_expanded": 6.571428571428571
+      },
+      "4": {
+       "n": 14,
+       "accuracy": 1.0,
+       "avg_expanded": 7.928571428571429
+      }
+     },
+     "judge": {
+      "llm_groups": 938,
+      "llm_groups_raw": 938,
+      "raw_approve_gold": 146,
+      "raw_approve_nongold": 50,
+      "raw_deny_gold": 2,
+      "raw_deny_nongold": 740,
+      "final_deny_gold": 2,
+      "final_approve_nongold": 53,
+      "flags": 3,
+      "rescued": 3,
+      "filtered_groups": 241,
+      "filtered_gold": 4,
+      "raw_deny_gold_rate": 0.0021321961620469083,
+      "raw_approve_nongold_rate": 0.053304904051172705
+     },
+     "llm_usage": {
+      "api_requests": 196,
+      "cache_hits": 184,
+      "api_calls": 12,
+      "tokens_prompt_tokens": 4203,
+      "tokens_completion_tokens": 218,
+      "tokens_cache_hit": 1536,
+      "parse_fail_requests": 1,
+      "parse_fail_groups": 7
+     },
+     "requests_per_question": 3.161290322580645
+    },
+    "n_before": 0,
+    "n_new": 62,
+    "n_pending": 0,
+    "stopped": {
+     "budget": false,
+     "error": null,
+     "unexpected": []
+    },
+    "dry": false,
+    "wall_s": 2.4,
+    "rows_file": "full/medical/rows/heldout_heldout__Astar-GA+LLM+CT.jsonl",
+    "theta": {
+     "rel_sim": 1.6,
+     "dist": -1.7105556849474155,
+     "mention": 0.550480373116322,
+     "hub": 0.0,
+     "reverse": -1.1288980291853956,
+     "repeat": -1.6,
+     "llm": 1.5,
+     "contrast": 0.0
+    }
+   }
+  },
+  "Hybrid": {
+   "normal": {
+    "summary": {
+     "n_rows": 62,
+     "accuracy": 1.0,
+     "avg_expanded": 5.016129032258065,
+     "redundant_ratio": 0.08614954779565785,
+     "not_found": 0,
+     "avg_time_s": 0.007758064516129032,
+     "by_hop": {
+      "2": {
+       "n": 27,
+       "accuracy": 1.0,
+       "avg_expanded": 3.185185185185185
+      },
+      "3": {
+       "n": 21,
+       "accuracy": 1.0,
+       "avg_expanded": 5.761904761904762
+      },
+      "4": {
+       "n": 14,
+       "accuracy": 1.0,
+       "avg_expanded": 7.428571428571429
+      }
+     },
+     "judge": {
+      "llm_groups": 135,
+      "llm_groups_raw": 135,
+      "raw_approve_gold": 52,
+      "raw_approve_nongold": 3,
+      "raw_deny_nongold": 80,
+      "final_approve_nongold": 5,
+      "flags": 2,
+      "rescued": 2,
+      "filtered_groups": 883,
+      "filtered_gold": 2,
+      "raw_deny_gold_rate": 0.0,
+      "raw_approve_nongold_rate": 0.022222222222222223
+     },
+     "llm_usage": {
+      "api_requests": 57,
+      "cache_hits": 57
+     },
+     "requests_per_question": 0.9193548387096774
+    },
+    "n_before": 62,
+    "n_new": 0,
+    "n_pending": 0,
+    "stopped": {
+     "budget": false,
+     "error": null,
+     "unexpected": []
+    },
+    "dry": false,
+    "wall_s": 0.0,
+    "rows_file": "full/medical/rows/main__Hybrid.jsonl",
+    "theta": {
+     "rel_sim": 1.6,
+     "dist": -1.7105556849474155,
+     "mention": 0.550480373116322,
+     "hub": 0.0,
+     "reverse": -1.1288980291853956,
+     "repeat": -1.6,
+     "llm": 0.12150653756331478,
+     "contrast": 0.13422138756941854
+    },
+    "reused_from": "main"
+   },
+   "heldout": {
+    "summary": {
+     "n_rows": 62,
+     "accuracy": 0.9354838709677419,
+     "avg_expanded": 5.661290322580645,
+     "redundant_ratio": 0.20446111973626205,
+     "not_found": 4,
+     "avg_time_s": 0.01103225806451613,
+     "by_hop": {
+      "2": {
+       "n": 27,
+       "accuracy": 0.8518518518518519,
+       "avg_expanded": 3.6296296296296298
+      },
+      "3": {
+       "n": 21,
+       "accuracy": 1.0,
+       "avg_expanded": 6.761904761904762
+      },
+      "4": {
+       "n": 14,
+       "accuracy": 1.0,
+       "avg_expanded": 7.928571428571429
+      }
+     },
+     "judge": {
+      "llm_groups": 958,
+      "llm_groups_raw": 958,
+      "raw_approve_gold": 146,
+      "raw_approve_nongold": 51,
+      "raw_deny_gold": 2,
+      "raw_deny_nongold": 759,
+      "final_deny_gold": 2,
+      "final_approve_nongold": 54,
+      "flags": 3,
+      "rescued": 3,
+      "filtered_groups": 241,
+      "filtered_gold": 4,
+      "raw_deny_gold_rate": 0.0020876826722338203,
+      "raw_approve_nongold_rate": 0.05323590814196242
+     },
+     "llm_usage": {
+      "api_requests": 200,
+      "cache_hits": 200,
+      "parse_fail_requests": 1,
+      "parse_fail_groups": 7
+     },
+     "requests_per_question": 3.225806451612903
+    },
+    "n_before": 0,
+    "n_new": 62,
+    "n_pending": 0,
+    "stopped": {
+     "budget": false,
+     "error": null,
+     "unexpected": []
+    },
+    "dry": false,
+    "wall_s": 0.2,
+    "rows_file": "full/medical/rows/heldout_heldout__Hybrid.jsonl",
+    "theta": {
+     "rel_sim": 1.6,
+     "dist": -1.7105556849474155,
+     "mention": 0.550480373116322,
+     "hub": 0.0,
+     "reverse": -1.1288980291853956,
+     "repeat": -1.6,
+     "llm": 0.12150653756331478,
+     "contrast": 0.13422138756941854
+    }
+   }
+  }
+ },
+ "llm": {
+  "api_calls": 12,
+  "cache_hits": 384,
+  "errors": 0,
+  "tokens": {
+   "prompt": 4203,
+   "cache_hit": 1536,
+   "completion": 218
+  },
+  "cost_by_time_cny": 0.00356972,
+  "cost_all_peak_cny": 0.00713944
+ },
+ "finished_at_bjt": "2026-12-20T23:34:49+08:00"
+}

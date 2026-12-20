@@ -42,33 +42,37 @@ def read_rows(p: Path) -> list[dict]:
     return out
 
 
-def archive_totals(run: str) -> dict:
-    """存档里某个运行名的真实调用汇总。运行名是客户端的 run_name（run_full 的存档文件名就是它）。"""
+def archive_totals(runs: list[str]) -> dict:
+    """存档里若干运行名的真实调用汇总。运行名是客户端的 run_name（run_full 的存档文件名就是它）。"""
     tot = Counter()
     cost = 0.0
-    for p in sorted((RESULTS_DIR / "api_archive").glob(f"{run}*.jsonl")):
-        with p.open(encoding="utf-8") as f:
-            for line in f:
-                try:
-                    rec = json.loads(line)
-                except ValueError:
-                    continue
-                if rec.get("source") == "api" and rec.get("run") == run:
-                    u = rec.get("usage") or {}
-                    tot["api_calls"] += 1
-                    tot["prompt"] += int(u.get("prompt_tokens", 0))
-                    tot["cache_hit"] += int(u.get("prompt_cache_hit_tokens") or 0)
-                    tot["completion"] += int(u.get("completion_tokens", 0))
-                    cost += float((rec.get("cost_cny") or {}).get("by_time_of_day", 0.0))
-                elif rec.get("source") == "cache" and rec.get("run") == run:
-                    tot["cache"] += 1
+    for run in runs:
+        for p in sorted((RESULTS_DIR / "api_archive").glob(f"{run}*.jsonl")):
+            with p.open(encoding="utf-8") as f:
+                for line in f:
+                    try:
+                        rec = json.loads(line)
+                    except ValueError:
+                        continue
+                    if rec.get("run") != run:
+                        continue
+                    if rec.get("source") == "api":
+                        u = rec.get("usage") or {}
+                        tot["api_calls"] += 1
+                        tot["prompt"] += int(u.get("prompt_tokens", 0))
+                        tot["cache_hit"] += int(u.get("prompt_cache_hit_tokens") or 0)
+                        tot["completion"] += int(u.get("completion_tokens", 0))
+                        cost += float((rec.get("cost_cny") or {}).get("by_time_of_day", 0.0))
+                    elif rec.get("source") == "cache":
+                        tot["cache"] += 1
     tot["cost"] = round(cost, 8)
     return dict(tot)
 
 
-def check_dataset(ds: str, run: str | None, problems: list[str]) -> dict:
+def check_dataset(ds: str, runs: list[str] | None, problems: list[str]) -> dict:
     d = FULL / ds
-    stage_files = {"calib": "calibration.json", "main": "main.json", "noise": "noise.json", "curve": "curve.json"}
+    stage_files = {"calib": "calibration.json", "main": "main.json", "noise": "noise.json", "curve": "curve.json",
+                   "heldout": "heldout.json"}
     client_sum = Counter()
     row_sum = Counter()
     report: dict = {}
@@ -107,6 +111,9 @@ def check_dataset(ds: str, run: str | None, problems: list[str]) -> dict:
             systems = j["systems"]
             if stage == "noise":                 # noise.json 是 {p: {系统名: 结果}}，先摊平
                 systems = {f"{name}@p{p}": r for p, d_ in systems.items() for name, r in d_.items()}
+            elif stage == "heldout":             # heldout.json 是 {系统名: {版本: 结果}}；沿用主对比记录的版本不再数一遍
+                systems = {f"{name}@{variant}": r for name, d_ in systems.items() for variant, r in d_.items()
+                           if not (isinstance(r, dict) and r.get("reused_from"))}
             per: dict = {}
             for name, r in systems.items():
                 if not isinstance(r, dict) or "summary" not in r:
@@ -147,8 +154,8 @@ def check_dataset(ds: str, run: str | None, problems: list[str]) -> dict:
                  ("tokens_cache_hit", "tokens_cache_hit"), ("tokens_completion", "tokens_completion")):
         if client_sum.get(a, 0) != row_sum.get(b, 0):
             problems.append(f"{ds}: 各系统逐题记录之和 {b}={row_sum.get(b, 0)} 与客户端计数 {a}={client_sum.get(a, 0)} 对不上")
-    if run:
-        arch = archive_totals(run)
+    if runs:
+        arch = archive_totals(runs)
         report["archive"] = arch
         for a, b in (("api_calls", "api_calls"), ("prompt", "tokens_prompt"), ("cache_hit", "tokens_cache_hit"),
                      ("completion", "tokens_completion")):
@@ -162,10 +169,13 @@ def check_dataset(ds: str, run: str | None, problems: list[str]) -> dict:
 def main() -> None:
     ap = argparse.ArgumentParser(description="全量实验自检")
     ap.add_argument("--dataset", default="medical,metaqa")
-    ap.add_argument("--run", default="", help="存档运行名（逗号分隔，和 --dataset 一一对应）；留空就不和存档对账")
+    ap.add_argument("--run", default="", help="存档运行名，和 --dataset 一一对应；一个数据集有多个运行名时用 + 连接。留空就不和存档对账")
     args = ap.parse_args()
     datasets = [x for x in args.dataset.split(",") if x]
-    runs = [x for x in args.run.split(",") if x]
+    runs: list = []
+    for x in args.run.split(","):
+        if x:
+            runs.append([r for r in x.split("+") if r])
     runs += [None] * (len(datasets) - len(runs))
     problems: list[str] = []
     out = {}
@@ -173,7 +183,7 @@ def main() -> None:
         out[ds] = check_dataset(ds, run, problems)
         print(f"==== {ds} ====")
         print("  校准阶段：", out[ds].get("calib"))
-        for stage in ("main", "noise", "curve"):
+        for stage in ("main", "noise", "curve", "heldout"):
             for name, s in (out[ds].get(stage) or {}).items():
                 print(f"  {stage:5s} {name:16s} 行数={s['n_rows']} acc={s['accuracy']} 真实调用={s['api_calls']} 缓存={s['cache_hits']} "
                       f"解析失败请求/组={s['parse_fail_requests']}/{s['parse_fail_groups']} 大模型组={s['groups_with_llm']} "

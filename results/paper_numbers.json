@@ -2226,6 +2226,374 @@
      20
     ],
     "n_questions": 62
+   },
+   "heldout_meta": {
+    "n_test": 62,
+    "cap_per_question": 40
+   },
+   "heldout": {
+    "A*-GA+CT": {
+     "normal": {
+      "n": 62,
+      "accuracy": 1.0,
+      "acc_std": null,
+      "avg_expanded": 6.387096774193548,
+      "redundant_ratio": 0.19578970444482777,
+      "not_found": 0,
+      "avg_time_s": 0.006927419354838709,
+      "by_hop": {
+       "2": {
+        "n": 27,
+        "accuracy": 1.0,
+        "avg_expanded": 3.185185185185185
+       },
+       "3": {
+        "n": 21,
+        "accuracy": 1.0,
+        "avg_expanded": 7.095238095238095
+       },
+       "4": {
+        "n": 14,
+        "accuracy": 1.0,
+        "avg_expanded": 11.5
+       }
+      },
+      "llm_usage": {},
+      "requests_per_question": null,
+      "judge": {
+       "llm_groups": 0,
+       "llm_groups_raw": 0,
+       "raw_approve_gold": 0,
+       "raw_approve_nongold": 0,
+       "raw_deny_gold": 0,
+       "raw_deny_nongold": 0,
+       "final_deny_gold": 0,
+       "final_approve_nongold": 0,
+       "flags": 0,
+       "flags_true": 0,
+       "rescued": 0,
+       "rescued_true": 0,
+       "filtered_groups": 1010,
+       "filtered_gold": 5,
+       "raw_deny_gold_rate": null,
+       "raw_approve_nongold_rate": null
+      },
+      "counters": {
+       "groups_judged": 1454,
+       "groups_skipped_single": 195
+      },
+      "calls_per_question_mean": 0.0,
+      "calls_per_question_max": 0,
+      "n_questions_capped": 0
+     },
+     "heldout": {
+      "n": 62,
+      "accuracy": 0.9354838709677419,
+      "acc_std": null,
+      "avg_expanded": 10.387096774193548,
+      "redundant_ratio": 0.42146137150159096,
+      "not_found": 4,
+      "avg_time_s": 0.01006774193548387,
+      "by_hop": {
+       "2": {
+        "n": 27,
+        "accuracy": 0.8518518518518519,
+        "avg_expanded": 4.333333333333333
+       },
+       "3": {
+        "n": 21,
+        "accuracy": 1.0,
+        "avg_expanded": 11.619047619047619
+       },
+       "4": {
+        "n": 14,
+        "accuracy": 1.0,
+        "avg_expanded": 20.214285714285715
+       }
+      },
+      "llm_usage": {},
+      "requests_per_question": null,
+      "judge": {
+       "llm_groups": 0,
+       "llm_groups_raw": 0,
+       "raw_approve_gold": 0,
+       "raw_approve_nongold": 0,
+       "raw_deny_gold": 0,
+       "raw_deny_nongold": 0,
+       "final_deny_gold": 0,
+       "final_approve_nongold": 0,
+       "flags": 0,
+       "flags_true": 0,
+       "rescued": 0,
+       "rescued_true": 0,
+       "filtered_groups": 354,
+       "filtered_gold": 7,
+       "raw_deny_gold_rate": null,
+       "raw_approve_nongold_rate": null
+      },
+      "counters": {
+       "groups_judged": 1969,
+       "groups_skipped_single": 171
+      },
+      "calls_per_question_mean": 0.0,
+      "calls_per_question_max": 0,
+      "n_questions_capped": 0
+     }
+    },
+    "A*-GA+LLM+CT": {
+     "normal": {
+      "n": 62,
+      "accuracy": 1.0,
+      "acc_std": null,
+      "avg_expanded": 4.967741935483871,
+      "redundant_ratio": 0.07754739725802344,
+      "not_found": 0,
+      "avg_time_s": 0.2899016129032258,
+      "by_hop": {
+       "2": {
+        "n": 27,
+        "accuracy": 1.0,
+        "avg_expanded": 3.185185185185185
+       },
+       "3": {
+        "n": 21,
+        "accuracy": 1.0,
+        "avg_expanded": 5.619047619047619
+       },
+       "4": {
+        "n": 14,
+        "accuracy": 1.0,
+        "avg_expanded": 7.428571428571429
+       }
+      },
+      "llm_usage": {
+       "api_requests": 57,
+       "api_calls": 47,
+       "tokens_prompt_tokens": 16086,
+       "tokens_completion_tokens": 668,
+       "tokens_cache_hit": 6016,
+       "cache_hits": 10
+      },
+      "requests_per_question": 0.9193548387096774,
+      "judge": {
+       "llm_groups": 135,
+       "llm_groups_raw": 135,
+       "raw_approve_gold": 52,
+       "raw_approve_nongold": 3,
+       "raw_deny_gold": 0,
+       "raw_deny_nongold": 80,
+       "final_deny_gold": 0,
+       "final_approve_nongold": 5,
+       "flags": 2,
+       "flags_true": 0,
+       "rescued": 2,
+       "rescued_true": 0,
+       "filtered_groups": 865,
+       "filtered_gold": 2,
+       "raw_deny_gold_rate": 0.0,
+       "raw_approve_nongold_rate": 0.022222222222222223
+      },
+      "counters": {
+       "api_requests": 57,
+       "api_calls": 47,
+       "cache_hits": 10,
+       "groups_judged": 1163,
+       "groups_skipped_single": 163
+      },
+      "calls_per_question_mean": 0.9193548387096774,
+      "calls_per_question_max": 4,
+      "n_questions_capped": 0
+     },
+     "heldout": {
+      "n": 62,
+      "accuracy": 0.9354838709677419,
+      "acc_std": null,
+      "avg_expanded": 5.596774193548387,
+      "redundant_ratio": 0.1953981397055401,
+      "not_found": 4,
+      "avg_time_s": 0.10935806451612905,
+      "by_hop": {
+       "2": {
+        "n": 27,
+        "accuracy": 0.8518518518518519,
+        "avg_expanded": 3.6296296296296298
+       },
+       "3": {
+        "n": 21,
+        "accuracy": 1.0,
+        "avg_expanded": 6.571428571428571
+       },
+       "4": {
+        "n": 14,
+        "accuracy": 1.0,
+        "avg_expanded": 7.928571428571429
+       }
+      },
+      "llm_usage": {
+       "api_requests": 196,
+       "cache_hits": 184,
+       "api_calls": 12,
+       "tokens_prompt_tokens": 4203,
+       "tokens_completion_tokens": 218,
+       "tokens_cache_hit": 1536,
+       "parse_fail_requests": 1,
+       "parse_fail_groups": 7
+      },
+      "requests_per_question": 3.161290322580645,
+      "judge": {
+       "llm_groups": 938,
+       "llm_groups_raw": 938,
+       "raw_approve_gold": 146,
+       "raw_approve_nongold": 50,
+       "raw_deny_gold": 2,
+       "raw_deny_nongold": 740,
+       "final_deny_gold": 2,
+       "final_approve_nongold": 53,
+       "flags": 3,
+       "flags_true": 0,
+       "rescued": 3,
+       "rescued_true": 0,
+       "filtered_groups": 241,
+       "filtered_gold": 4,
+       "raw_deny_gold_rate": 0.0021321961620469083,
+       "raw_approve_nongold_rate": 0.053304904051172705
+      },
+      "counters": {
+       "parse_fail_requests": 1,
+       "parse_fail_groups": 7,
+       "api_requests": 196,
+       "api_calls": 12,
+       "cache_hits": 184,
+       "groups_judged": 1260,
+       "groups_skipped_single": 74
+      },
+      "calls_per_question_mean": 3.161290322580645,
+      "calls_per_question_max": 10,
+      "n_questions_capped": 0
+     }
+    },
+    "Hybrid": {
+     "normal": {
+      "n": 62,
+      "accuracy": 1.0,
+      "acc_std": null,
+      "avg_expanded": 5.016129032258065,
+      "redundant_ratio": 0.08614954779565785,
+      "not_found": 0,
+      "avg_time_s": 0.007758064516129032,
+      "by_hop": {
+       "2": {
+        "n": 27,
+        "accuracy": 1.0,
+        "avg_expanded": 3.185185185185185
+       },
+       "3": {
+        "n": 21,
+        "accuracy": 1.0,
+        "avg_expanded": 5.761904761904762
+       },
+       "4": {
+        "n": 14,
+        "accuracy": 1.0,
+        "avg_expanded": 7.428571428571429
+       }
+      },
+      "llm_usage": {
+       "api_requests": 57,
+       "cache_hits": 57
+      },
+      "requests_per_question": 0.9193548387096774,
+      "judge": {
+       "llm_groups": 135,
+       "llm_groups_raw": 135,
+       "raw_approve_gold": 52,
+       "raw_approve_nongold": 3,
+       "raw_deny_gold": 0,
+       "raw_deny_nongold": 80,
+       "final_deny_gold": 0,
+       "final_approve_nongold": 5,
+       "flags": 2,
+       "flags_true": 0,
+       "rescued": 2,
+       "rescued_true": 0,
+       "filtered_groups": 883,
+       "filtered_gold": 2,
+       "raw_deny_gold_rate": 0.0,
+       "raw_approve_nongold_rate": 0.022222222222222223
+      },
+      "counters": {
+       "api_requests": 57,
+       "cache_hits": 57,
+       "groups_judged": 1181,
+       "groups_skipped_single": 163
+      },
+      "calls_per_question_mean": 0.9193548387096774,
+      "calls_per_question_max": 4,
+      "n_questions_capped": 0
+     },
+     "heldout": {
+      "n": 62,
+      "accuracy": 0.9354838709677419,
+      "acc_std": null,
+      "avg_expanded": 5.661290322580645,
+      "redundant_ratio": 0.20446111973626205,
+      "not_found": 4,
+      "avg_time_s": 0.01103225806451613,
+      "by_hop": {
+       "2": {
+        "n": 27,
+        "accuracy": 0.8518518518518519,
+        "avg_expanded": 3.6296296296296298
+       },
+       "3": {
+        "n": 21,
+        "accuracy": 1.0,
+        "avg_expanded": 6.761904761904762
+       },
+       "4": {
+        "n": 14,
+        "accuracy": 1.0,
+        "avg_expanded": 7.928571428571429
+       }
+      },
+      "llm_usage": {
+       "api_requests": 200,
+       "cache_hits": 200,
+       "parse_fail_requests": 1,
+       "parse_fail_groups": 7
+      },
+      "requests_per_question": 3.225806451612903,
+      "judge": {
+       "llm_groups": 958,
+       "llm_groups_raw": 958,
+       "raw_approve_gold": 146,
+       "raw_approve_nongold": 51,
+       "raw_deny_gold": 2,
+       "raw_deny_nongold": 759,
+       "final_deny_gold": 2,
+       "final_approve_nongold": 54,
+       "flags": 3,
+       "flags_true": 0,
+       "rescued": 3,
+       "rescued_true": 0,
+       "filtered_groups": 241,
+       "filtered_gold": 4,
+       "raw_deny_gold_rate": 0.0020876826722338203,
+       "raw_approve_nongold_rate": 0.05323590814196242
+      },
+      "counters": {
+       "parse_fail_requests": 1,
+       "parse_fail_groups": 7,
+       "api_requests": 200,
+       "cache_hits": 200,
+       "groups_judged": 1280,
+       "groups_skipped_single": 74
+      },
+      "calls_per_question_mean": 3.225806451612903,
+      "calls_per_question_max": 10,
+      "n_questions_capped": 0
+     }
+    }
    }
   },
   "metaqa": {
@@ -4495,6 +4863,382 @@
      20
     ],
     "n_questions": 600
+   },
+   "heldout_meta": {
+    "n_test": 600,
+    "cap_per_question": 40
+   },
+   "heldout": {
+    "A*-GA+CT": {
+     "normal": {
+      "n": 600,
+      "accuracy": 0.8283333333333334,
+      "acc_std": null,
+      "avg_expanded": 7.006666666666667,
+      "redundant_ratio": 0.06454782924094292,
+      "not_found": 16,
+      "avg_time_s": 0.010831666666666667,
+      "by_hop": {
+       "1": {
+        "n": 200,
+        "accuracy": 0.925,
+        "avg_expanded": 2.0
+       },
+       "2": {
+        "n": 200,
+        "accuracy": 0.99,
+        "avg_expanded": 4.64
+       },
+       "3": {
+        "n": 200,
+        "accuracy": 0.57,
+        "avg_expanded": 14.38
+       }
+      },
+      "llm_usage": {},
+      "requests_per_question": null,
+      "judge": {
+       "llm_groups": 0,
+       "llm_groups_raw": 0,
+       "raw_approve_gold": 0,
+       "raw_approve_nongold": 0,
+       "raw_deny_gold": 0,
+       "raw_deny_nongold": 0,
+       "final_deny_gold": 0,
+       "final_approve_nongold": 0,
+       "flags": 0,
+       "flags_true": 0,
+       "rescued": 0,
+       "rescued_true": 0,
+       "filtered_groups": 12847,
+       "filtered_gold": 1204,
+       "raw_deny_gold_rate": null,
+       "raw_approve_nongold_rate": null
+      },
+      "counters": {
+       "groups_judged": 15497,
+       "groups_skipped_single": 1689
+      },
+      "calls_per_question_mean": 0.0,
+      "calls_per_question_max": 0,
+      "n_questions_capped": 0
+     },
+     "heldout": {
+      "n": 600,
+      "accuracy": 0.68,
+      "acc_std": null,
+      "avg_expanded": 6.593333333333334,
+      "redundant_ratio": 0.21555533675732544,
+      "not_found": 32,
+      "avg_time_s": 0.042035666666666666,
+      "by_hop": {
+       "1": {
+        "n": 200,
+        "accuracy": 0.925,
+        "avg_expanded": 2.0
+       },
+       "2": {
+        "n": 200,
+        "accuracy": 0.795,
+        "avg_expanded": 4.46
+       },
+       "3": {
+        "n": 200,
+        "accuracy": 0.32,
+        "avg_expanded": 13.32
+       }
+      },
+      "llm_usage": {},
+      "requests_per_question": null,
+      "judge": {
+       "llm_groups": 0,
+       "llm_groups_raw": 0,
+       "raw_approve_gold": 0,
+       "raw_approve_nongold": 0,
+       "raw_deny_gold": 0,
+       "raw_deny_nongold": 0,
+       "final_deny_gold": 0,
+       "final_approve_nongold": 0,
+       "flags": 0,
+       "flags_true": 0,
+       "rescued": 0,
+       "rescued_true": 0,
+       "filtered_groups": 2665,
+       "filtered_gold": 419,
+       "raw_deny_gold_rate": null,
+       "raw_approve_nongold_rate": null
+      },
+      "counters": {
+       "groups_judged": 11400,
+       "groups_skipped_single": 1379
+      },
+      "calls_per_question_mean": 0.0,
+      "calls_per_question_max": 0,
+      "n_questions_capped": 0
+     }
+    },
+    "A*-GA+LLM+CT": {
+     "normal": {
+      "n": 600,
+      "accuracy": 0.8766666666666667,
+      "acc_std": null,
+      "avg_expanded": 6.698333333333333,
+      "redundant_ratio": 0.01099443130449156,
+      "not_found": 19,
+      "avg_time_s": 0.22111316666666667,
+      "by_hop": {
+       "1": {
+        "n": 200,
+        "accuracy": 0.97,
+        "avg_expanded": 2.0
+       },
+       "2": {
+        "n": 200,
+        "accuracy": 0.995,
+        "avg_expanded": 4.485
+       },
+       "3": {
+        "n": 200,
+        "accuracy": 0.665,
+        "avg_expanded": 13.61
+       }
+      },
+      "llm_usage": {
+       "api_requests": 306,
+       "cache_hits": 50,
+       "api_calls": 256,
+       "tokens_prompt_tokens": 91071,
+       "tokens_completion_tokens": 3687,
+       "tokens_cache_hit": 32896
+      },
+      "requests_per_question": 0.51,
+      "judge": {
+       "llm_groups": 668,
+       "llm_groups_raw": 668,
+       "raw_approve_gold": 264,
+       "raw_approve_nongold": 35,
+       "raw_deny_gold": 27,
+       "raw_deny_nongold": 342,
+       "final_deny_gold": 25,
+       "final_approve_nongold": 46,
+       "flags": 13,
+       "flags_true": 2,
+       "rescued": 13,
+       "rescued_true": 2,
+       "filtered_groups": 12879,
+       "filtered_gold": 1194,
+       "raw_deny_gold_rate": 0.040419161676646706,
+       "raw_approve_nongold_rate": 0.05239520958083832
+      },
+      "counters": {
+       "api_requests": 306,
+       "api_calls": 256,
+       "cache_hits": 50,
+       "groups_judged": 15178,
+       "groups_skipped_single": 1631
+      },
+      "calls_per_question_mean": 0.51,
+      "calls_per_question_max": 18,
+      "n_questions_capped": 0
+     },
+     "heldout": {
+      "n": 600,
+      "accuracy": 0.62,
+      "acc_std": null,
+      "avg_expanded": 3.6533333333333333,
+      "redundant_ratio": 0.08378658293016833,
+      "not_found": 152,
+      "avg_time_s": 0.33731333333333335,
+      "by_hop": {
+       "1": {
+        "n": 200,
+        "accuracy": 0.97,
+        "avg_expanded": 2.0
+       },
+       "2": {
+        "n": 200,
+        "accuracy": 0.79,
+        "avg_expanded": 4.175
+       },
+       "3": {
+        "n": 200,
+        "accuracy": 0.1,
+        "avg_expanded": 4.785
+       }
+      },
+      "llm_usage": {
+       "api_requests": 725,
+       "cache_hits": 429,
+       "api_calls": 296,
+       "tokens_prompt_tokens": 111972,
+       "tokens_completion_tokens": 7769,
+       "tokens_cache_hit": 50175,
+       "calls_capped": 5
+      },
+      "requests_per_question": 1.2083333333333333,
+      "judge": {
+       "llm_groups": 2866,
+       "llm_groups_raw": 2866,
+       "raw_approve_gold": 505,
+       "raw_approve_nongold": 59,
+       "raw_deny_gold": 1,
+       "raw_deny_nongold": 2301,
+       "final_deny_gold": 1,
+       "final_approve_nongold": 150,
+       "flags": 91,
+       "flags_true": 0,
+       "rescued": 91,
+       "rescued_true": 0,
+       "filtered_groups": 2882,
+       "filtered_gold": 413,
+       "raw_deny_gold_rate": 0.0003489183531053733,
+       "raw_approve_nongold_rate": 0.020586182833217028
+      },
+      "counters": {
+       "calls_capped": 5,
+       "api_requests": 725,
+       "api_calls": 296,
+       "cache_hits": 429,
+       "groups_judged": 6507,
+       "groups_unasked": 16,
+       "groups_skipped_single": 743
+      },
+      "calls_per_question_mean": 1.2083333333333333,
+      "calls_per_question_max": 40,
+      "n_questions_capped": 1
+     }
+    },
+    "Hybrid": {
+     "normal": {
+      "n": 600,
+      "accuracy": 0.875,
+      "acc_std": null,
+      "avg_expanded": 6.621666666666667,
+      "redundant_ratio": 0.011965748486335059,
+      "not_found": 19,
+      "avg_time_s": 0.012022,
+      "by_hop": {
+       "1": {
+        "n": 200,
+        "accuracy": 0.97,
+        "avg_expanded": 2.0
+       },
+       "2": {
+        "n": 200,
+        "accuracy": 0.995,
+        "avg_expanded": 4.565
+       },
+       "3": {
+        "n": 200,
+        "accuracy": 0.66,
+        "avg_expanded": 13.3
+       }
+      },
+      "llm_usage": {
+       "api_requests": 312,
+       "cache_hits": 305,
+       "api_calls": 7,
+       "tokens_prompt_tokens": 2452,
+       "tokens_completion_tokens": 98,
+       "tokens_cache_hit": 896
+      },
+      "requests_per_question": 0.52,
+      "judge": {
+       "llm_groups": 680,
+       "llm_groups_raw": 680,
+       "raw_approve_gold": 269,
+       "raw_approve_nongold": 36,
+       "raw_deny_gold": 27,
+       "raw_deny_nongold": 348,
+       "final_deny_gold": 25,
+       "final_approve_nongold": 47,
+       "flags": 13,
+       "flags_true": 2,
+       "rescued": 13,
+       "rescued_true": 2,
+       "filtered_groups": 12648,
+       "filtered_gold": 1207,
+       "raw_deny_gold_rate": 0.039705882352941174,
+       "raw_approve_nongold_rate": 0.052941176470588235
+      },
+      "counters": {
+       "api_requests": 312,
+       "api_calls": 7,
+       "cache_hits": 305,
+       "groups_judged": 14912,
+       "groups_skipped_single": 1584
+      },
+      "calls_per_question_mean": 0.52,
+      "calls_per_question_max": 18,
+      "n_questions_capped": 0
+     },
+     "heldout": {
+      "n": 600,
+      "accuracy": 0.62,
+      "acc_std": null,
+      "avg_expanded": 3.6466666666666665,
+      "redundant_ratio": 0.08358724738199556,
+      "not_found": 152,
+      "avg_time_s": 0.0212555,
+      "by_hop": {
+       "1": {
+        "n": 200,
+        "accuracy": 0.97,
+        "avg_expanded": 2.0
+       },
+       "2": {
+        "n": 200,
+        "accuracy": 0.79,
+        "avg_expanded": 4.335
+       },
+       "3": {
+        "n": 200,
+        "accuracy": 0.1,
+        "avg_expanded": 4.605
+       }
+      },
+      "llm_usage": {
+       "api_requests": 751,
+       "cache_hits": 725,
+       "calls_capped": 5,
+       "api_calls": 26,
+       "tokens_prompt_tokens": 10267,
+       "tokens_completion_tokens": 815,
+       "tokens_cache_hit": 5376
+      },
+      "requests_per_question": 1.2516666666666667,
+      "judge": {
+       "llm_groups": 2981,
+       "llm_groups_raw": 2981,
+       "raw_approve_gold": 530,
+       "raw_approve_nongold": 54,
+       "raw_deny_gold": 1,
+       "raw_deny_nongold": 2396,
+       "final_deny_gold": 1,
+       "final_approve_nongold": 160,
+       "flags": 106,
+       "flags_true": 0,
+       "rescued": 106,
+       "rescued_true": 0,
+       "filtered_groups": 2764,
+       "filtered_gold": 413,
+       "raw_deny_gold_rate": 0.0003354579000335458,
+       "raw_approve_nongold_rate": 0.018114726601811473
+      },
+      "counters": {
+       "calls_capped": 5,
+       "api_requests": 751,
+       "api_calls": 26,
+       "cache_hits": 725,
+       "groups_judged": 6475,
+       "groups_unasked": 16,
+       "groups_skipped_single": 714
+      },
+      "calls_per_question_mean": 1.2516666666666667,
+      "calls_per_question_max": 40,
+      "n_questions_capped": 1
+     }
+    }
    }
   }
  },
@@ -5299,18 +6043,20 @@
   }
  },
  "api": {
-  "real_calls": 7070,
-  "cost_by_time_cny": 2.370173,
-  "cost_all_peak_cny": 4.740346,
+  "real_calls": 7404,
+  "cost_by_time_cny": 2.475878,
+  "cost_all_peak_cny": 4.951756,
   "tokens": {
-   "prompt": 2872958,
-   "cache_hit": 1511552,
-   "completion": 244634
+   "prompt": 2999400,
+   "cache_hit": 1568639,
+   "completion": 253436
   },
   "records_by_run": {
    "demo_1220-231819": 1,
    "full_medical_1220-2309": 3485,
+   "full_medical_1220-2334": 396,
    "full_metaqa_1220-2313": 18814,
+   "full_metaqa_1220-2334": 1476,
    "trial_01": 320,
    "trial_02": 301
   }

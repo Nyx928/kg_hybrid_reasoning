@@ -17,6 +17,12 @@ rows/<阶段>__<系统>.jsonl。逐题记录写完的题不会重跑，中途停
                Hybrid           对比式检索 + 小样本校准
                MCTS-GA+LLM、MCTS-Hybrid   同上两套的 MCTS 版本
                A*-GA+LLM-soft   不剪枝、只打分，用来在测试集上量大模型判断的质量
+留出模板实验（单独跑：--stage heldout，先干跑估量再决定加不加 --run-llm）
+  两个数据集的问题都由模板生成，同一模板在训练和测试里都出现，对比检索的案例库实际上接近"按模板查金标关系链"。
+  这组实验让检索打分时排除与当前问题同模板的案例，看检索证据对没见过的模板还有没有效。
+  A*-GA+CT          只用检索筛、不问大模型（不花钱，任何时候都照常落盘）；"用全部案例"和"排除同模板"各跑一遍
+  A*-GA+LLM+CT、Hybrid   只重跑"排除同模板"的版本；"用全部案例"的版本直接读主对比的逐题记录
+  结果写在 results/full/<数据集>/heldout.json，逐题记录在 rows/heldout_<版本>__<系统>.jsonl
 用法：python -I scripts/run_full.py --dataset medical --stage all [--run-llm] [--allow-peak] [...]
 """
 import sys
@@ -47,8 +53,9 @@ from kgreason.llm_judge import JudgeFactory
 from kgreason.pricing import is_peak
 
 FULL_DIR = RESULTS_DIR / "full"
-STAGES = ("ga", "baseline", "casebase", "calib", "main", "noise", "curve")
-LLM_STAGES = ("calib", "main", "noise", "curve")
+STAGES = ("ga", "baseline", "casebase", "calib", "main", "noise", "curve", "heldout")
+LLM_STAGES = ("calib", "main", "noise", "curve", "heldout")
+HELDOUT_SYSTEMS = ("A*-GA+CT", "A*-GA+LLM+CT", "Hybrid")
 BUDGET = {"medical": 3000, "metaqa": 1000}      # 每题扩展节点上限，和冒烟测试一致
 NOISE_SYSTEMS = ("A*-GA+LLM", "A*-GA+LLM+CT", "Hybrid")
 ROW_KEEP = ("hops", "found", "correct", "answer", "path", "expanded", "generated", "redundant", "gold_expanded",
@@ -266,10 +273,11 @@ def run_system(ctx: dict, args, client, halt: threading.Event, stage: str, name:
             return None
         gate(args, halt, announced)
         factory = None
-        if "prune" in spec:
+        if "prune" in spec or spec.get("use_llm") is False:   # use_llm=False 的系统不问大模型，但要判断器来做检索筛选
             factory = JudgeFactory(client, glossary=ctx["glossary"], retriever=spec["retriever"],
-                                   calibrator=spec["calibrator"], prune=spec["prune"], noise_p=spec.get("noise_p", 0.0),
-                                   dry_run=dry, max_api_calls_per_question=args.cap)
+                                   calibrator=spec["calibrator"], prune=spec.get("prune", True),
+                                   noise_p=spec.get("noise_p", 0.0), dry_run=dry, max_api_calls_per_question=args.cap,
+                                   use_llm=spec.get("use_llm", True), heldout_template=spec.get("heldout_template", False))
         row = run_one(ctx["kg"], q, spec["system"], spec["theta"], ctx["rel_sim_fn"], factory,
                       max_expanded=ctx["budget"], mcts_iters=args.mcts_iters,
                       mcts_seed=seed_of(q["id"], k) if k is not None else 0)
@@ -567,8 +575,56 @@ def stage_curve(ctx: dict, args, client, halt) -> None:
         "finished_at_bjt": now_bj().isoformat(timespec="seconds")})
 
 
+def stage_heldout(ctx: dict, args, client, halt) -> None:
+    """留出模板实验：对比检索打分时排除与当前问题同模板的案例（见文件开头的说明）。"""
+    before = client_snapshot(client)
+    cal, cal_info = main_calibrator(ctx)
+    if not args.dry_run and cal is None:
+        raise SystemExit("没有完整的 calibration.json：先跑 --stage calib --run-llm")
+    retriever = get_retriever(ctx, args)
+    test_q = subset(ctx["test"], args.test_n)
+    unc = dict(ctx["theta_ga"], llm=LLM_WEIGHT_UNCALIBRATED, contrast=0.0)
+    hyb = dict(ctx["theta_ga"], llm=cal.w_llm if cal is not None else 0.0, contrast=cal.w_ct if cal is not None else 0.0)
+    base = {
+        "A*-GA+CT": {"system": "A*", "theta": dict(ctx["theta_ga"]), "retriever": retriever, "calibrator": None, "use_llm": False},
+        "A*-GA+LLM+CT": {"system": "A*", "theta": unc, "retriever": retriever, "calibrator": None, "prune": True},
+        "Hybrid": {"system": "A*", "theta": hyb, "retriever": retriever, "calibrator": cal, "prune": True},
+    }
+    result = {}
+    for name in HELDOUT_SYSTEMS:
+        result[name] = {}
+        for variant in ("normal", "heldout"):
+            if variant == "normal" and name != "A*-GA+CT":
+                # 主对比里已经有同样的系统（用全部案例），直接读它的逐题记录，不重跑
+                rows_file = ctx["rows_dir"] / f"main__{safe_name(name)}.jsonl"
+                rows = read_jsonl(rows_file)
+                if len(rows) != len(test_q):
+                    raise SystemExit(f"{rows_file} 有 {len(rows)} 条记录，测试集有 {len(test_q)} 题，对不上：先跑 --stage main")
+                result[name][variant] = {
+                    "summary": summarize(rows, "A*"), "n_before": len(rows), "n_new": 0, "n_pending": 0,
+                    "stopped": {"budget": False, "error": None, "unexpected": []}, "dry": False, "wall_s": 0.0,
+                    "rows_file": str(rows_file.relative_to(RESULTS_DIR)).replace("\\", "/"), "theta": base[name]["theta"],
+                    "reused_from": "main"}
+                print(f"  [{variant}]" + fmt(name, result[name][variant])[2:] + "（沿用主对比的记录）", flush=True)
+                continue
+            spec = dict(base[name], heldout_template=(variant == "heldout"))
+            r = run_system(ctx, args, client, halt, f"heldout_{variant}", name, spec, test_q, 1)
+            result[name][variant] = r
+            print(f"  [{variant}]" + fmt(name, r)[2:], flush=True)
+            if halt.is_set():
+                break
+        if halt.is_set():
+            break
+    if args.dry_run:
+        return
+    write_json(ctx["out"] / "heldout.json", {
+        "dataset": ctx["ds"], "stage": "heldout", "budget": ctx["budget"], "cap_per_question": args.cap, "n_test": len(test_q),
+        "calibrator": cal_info, "systems": result, "llm": client_delta(before, client_snapshot(client)),
+        "finished_at_bjt": now_bj().isoformat(timespec="seconds")})
+
+
 STAGE_FN = {"ga": stage_ga, "baseline": stage_baseline, "casebase": stage_casebase, "calib": stage_calib,
-            "main": stage_main, "noise": stage_noise, "curve": stage_curve}
+            "main": stage_main, "noise": stage_noise, "curve": stage_curve, "heldout": stage_heldout}
 
 
 # ---------- 入口 ----------

@@ -1,5 +1,5 @@
 {
- "audited_at_bjt": "2026-12-20T23:32:01+08:00",
+ "audited_at_bjt": "2026-12-20T23:37:25+08:00",
  "runs": [
   {
    "run": "demo_1220-231819",
@@ -82,6 +82,55 @@
    "ok_samples": []
   },
   {
+   "run": "full_medical_1220-2334",
+   "sources": {
+    "cache": 384,
+    "api": 12
+   },
+   "http_errors": {},
+   "finish_reason": {
+    "stop": 12
+   },
+   "non_compliant_requests": {},
+   "bad_cost_records": 0,
+   "tokens": {
+    "prompt": 4203,
+    "cache_hit": 1536,
+    "completion": 218
+   },
+   "reasoning_tokens_billed": 0,
+   "cost_cny": {
+    "by_time_of_day": 0.00357,
+    "all_peak": 0.007139
+   },
+   "calls_by_period": {
+    "off_peak": 12
+   },
+   "models_requested": {
+    "deepseek-flash": 396
+   },
+   "models_reported": {
+    "deepseek-flash": 12
+   },
+   "first_call_bjt": "2026-12-20T23:34:47.137+08:00",
+   "last_call_bjt": "2026-12-20T23:34:49.676+08:00",
+   "latency_s": {
+    "n": 12,
+    "mean": 0.528,
+    "p50": 0.438,
+    "p95": 0.585,
+    "max": 1.713
+   },
+   "parse": {
+    "groups": 30,
+    "parsed": 30,
+    "legal": 10,
+    "requests_with_fail": 0
+   },
+   "fail_samples": [],
+   "ok_samples": []
+  },
+  {
    "run": "full_metaqa_1220-2313",
    "sources": {
     "cache": 13021,
@@ -126,6 +175,55 @@
     "parsed": 27428,
     "legal": 5118,
     "requests_with_fail": 15
+   },
+   "fail_samples": [],
+   "ok_samples": []
+  },
+  {
+   "run": "full_metaqa_1220-2334",
+   "sources": {
+    "cache": 1154,
+    "api": 322
+   },
+   "http_errors": {},
+   "finish_reason": {
+    "stop": 322
+   },
+   "non_compliant_requests": {},
+   "bad_cost_records": 0,
+   "tokens": {
+    "prompt": 122239,
+    "cache_hit": 55551,
+    "completion": 8584
+   },
+   "reasoning_tokens_billed": 0,
+   "cost_cny": {
+    "by_time_of_day": 0.102135,
+    "all_peak": 0.20427
+   },
+   "calls_by_period": {
+    "off_peak": 322
+   },
+   "models_requested": {
+    "deepseek-flash": 1476
+   },
+   "models_reported": {
+    "deepseek-flash": 322
+   },
+   "first_call_bjt": "2026-12-20T23:34:58.776+08:00",
+   "last_call_bjt": "2026-12-20T23:35:53.132+08:00",
+   "latency_s": {
+    "n": 322,
+    "mean": 0.65,
+    "p50": 0.408,
+    "p95": 2.136,
+    "max": 2.624
+   },
+   "parse": {
+    "groups": 1145,
+    "parsed": 1145,
+    "legal": 226,
+    "requests_with_fail": 0
    },
    "fail_samples": [],
    "ok_samples": []
@@ -212,7 +310,7 @@
   }
  ],
  "secret_scan": {
-  "files_scanned": 137,
+  "files_scanned": 151,
   "files_containing_key": [],
   "files_with_key_like_pattern": []
  }

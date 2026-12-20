@@ -12,6 +12,10 @@
             否定了证据支持的组就保留下来。
   噪声扰动  noise_p > 0 时按固定种子随机翻转大模型的判断，只用于鲁棒性实验。
 
+两个只在做对照实验时打开的开关（默认都关）：
+  use_llm=False        不问大模型，只用检索证据筛（"只靠检索筛选"的对照系统）
+  heldout_template     对比检索打分时排除和当前问题同模板的案例（留出模板实验）
+
 计数全部按题统计，存在 counters 里。token 和延迟只统计真实发到接口的调用，由内容缓存直接答掉的请求只计入 cache_hits。
 每个状态的判断结果按（已走实体序列, 已走步骤）记住。MCTS 的模拟阶段只查缓存，查不到的状态留下的是"没有大模型信息"
 的记录；这个状态之后被真正展开时，会重新判断一次、向大模型发请求，不会沿用模拟阶段的空记录。
@@ -150,6 +154,8 @@ class JudgeFactory:
         prune: bool = True,
         calibrator=None,
         dry_run: bool = False,
+        use_llm: bool = True,
+        heldout_template: bool = False,
     ) -> None:
         self.client = client
         self.glossary = glossary
@@ -164,6 +170,8 @@ class JudgeFactory:
         self.prune = prune              # False 时大模型只给分，不拦掉任何候选组
         self.calibrator = calibrator    # 有校准器时，先对大模型分数做均值校准
         self.dry_run = dry_run
+        self.use_llm = use_llm                      # False 时不问大模型，只用检索证据筛
+        self.heldout_template = heldout_template    # True 时对比检索排除同模板案例
         self.dry_run_prompts: list[list[dict[str, str]]] = []
         self.token_chars = Counter()   # dry_run 时累计提示词字符数，用来估 token
 
@@ -205,7 +213,7 @@ class QuestionJudge:
         # 1) 检索证据
         contrast: dict[Group, float | None] = {g: None for g in keys}
         if self.f.retriever is not None:
-            contrast = self.f.retriever.score(self.q, state, keys)
+            contrast = self.f.retriever.score(self.q, state, keys, exclude_same_template=self.f.heldout_template)
             for g in keys:
                 if contrast[g] is not None:
                     verdicts[g].contrast = float(contrast[g])
@@ -229,7 +237,8 @@ class QuestionJudge:
             return verdicts, asked
 
         # 3) 大模型判断
-        asked = self._ask(state, to_ask, groups, verdicts, allow_api)
+        if to_ask and self.f.use_llm:               # use_llm=False：只用检索证据筛，不问大模型
+            asked = self._ask(state, to_ask, groups, verdicts, allow_api)
 
         # 4) 与检索证据交叉核对
         if self.f.retriever is not None and self.f.crosscheck:

@@ -31,8 +31,7 @@ def read_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else None
 
 
-def read_rows(ds: str, fname: str) -> list[dict]:
-    p = FULL / ds / "rows" / fname
+def read_rows_path(p: Path) -> list[dict]:
     if not p.is_file():
         return []
     out = []
@@ -43,6 +42,10 @@ def read_rows(ds: str, fname: str) -> list[dict]:
             except ValueError:
                 continue
     return out
+
+
+def read_rows(ds: str, fname: str) -> list[dict]:
+    return read_rows_path(FULL / ds / "rows" / fname)
 
 
 def safe(name: str) -> str:
@@ -68,10 +71,14 @@ def system_numbers(summary: dict, rows: list[dict]) -> dict:
     usage = summary.get("llm_usage") or {}
     out["llm_usage"] = usage
     out["requests_per_question"] = summary.get("requests_per_question")
-    judge = summary.get("judge")
-    if judge:
-        # 汇总里只保留非零的键；这里补成固定的键集合，没有的就是 0
-        out["judge"] = {**{k: 0 for k in JUDGE_KEYS}, **judge}
+    # 判断对照金标的计数从逐题记录里加总（汇总 JSON 只在有大模型判断时才带这一项，只靠检索筛的系统就没有）
+    js: Counter = Counter()
+    for r in rows:
+        js.update(r.get("judge_stats") or {})
+    if js:
+        out["judge"] = {**{k: 0 for k in JUDGE_KEYS}, **{k: v for k, v in js.items() if v}}
+        out["judge"]["raw_deny_gold_rate"] = js["raw_deny_gold"] / js["llm_groups_raw"] if js["llm_groups_raw"] else None
+        out["judge"]["raw_approve_nongold_rate"] = js["raw_approve_nongold"] / js["llm_groups_raw"] if js["llm_groups_raw"] else None
     extra: Counter = Counter()
     for r in rows:
         for k in ("noise_flips", "calls_capped", "parse_fail_requests", "parse_fail_groups", "api_requests",
@@ -127,10 +134,14 @@ def dataset_block(ds: str) -> dict:
                 b["curve"][n] = system_numbers(r["summary"], read_rows(ds, rows_name(f"curve_n{n}", "Hybrid")))
     held = read_json(FULL / ds / "heldout.json")
     if held:
-        b["heldout_meta"] = {k: held.get(k) for k in ("n_test", "note")}
-        b["heldout"] = {name: {variant: system_numbers(v["summary"], v.get("rows", [])) for variant, v in vars_.items()
-                               if isinstance(v, dict) and v.get("summary")}
-                        for name, vars_ in held["systems"].items()}
+        b["heldout_meta"] = {k: held.get(k) for k in ("n_test", "cap_per_question")}
+        b["heldout"] = {}
+        for name, vars_ in held["systems"].items():
+            b["heldout"][name] = {}
+            for variant, v in vars_.items():
+                if isinstance(v, dict) and v.get("summary"):
+                    rows = read_rows_path(RESULTS_DIR / v["rows_file"]) if v.get("rows_file") else []
+                    b["heldout"][name][variant] = system_numbers(v["summary"], rows)
     return b
 
 
