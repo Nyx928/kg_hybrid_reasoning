@@ -1,0 +1,27 @@
+# 密钥和本地配置。.env 本身放在仓库目录之外（D:\人工智能论文\.env），这里只是兜底
+.env
+.env.*
+.venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 下载来的原始数据不进仓库：体积大，可按 README 里的地址和校验值重新获取
+data/*_raw/
+
+# 大体积的中间文件
+*.npz
+*.npy
+*.pt
+*.pth
+*.safetensors
+*.gguf
+
+# 内容缓存是派生数据，可以由 results/api_archive 重建
+results/llm_cache.sqlite
+results/llm_cache.sqlite-*
+
+# 本机安全扫描的状态目录，不属于项目
+.mimosa/

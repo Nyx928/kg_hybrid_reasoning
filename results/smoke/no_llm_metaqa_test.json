@@ -1,0 +1,8370 @@
+{
+ "dataset": "metaqa",
+ "split": "test",
+ "n": 120,
+ "budget": 1000,
+ "mcts_iters": 100,
+ "theta": {
+  "rel_sim": 0.8,
+  "dist": -1.0,
+  "mention": 0.6,
+  "hub": 0.4,
+  "reverse": -0.4,
+  "repeat": -0.9,
+  "llm": 0.0,
+  "contrast": 0.0
+ },
+ "BFS": {
+  "agg": {
+   "n": 120,
+   "accuracy": 0.23333333333333334,
+   "avg_expanded": 254.33333333333334,
+   "avg_steps": 1.75,
+   "redundant_ratio": 0.519244221012282,
+   "not_found": 24,
+   "avg_time_s": 0.011813333333333334
+  },
+  "by_hop": {
+   "1": {
+    "n": 40,
+    "accuracy": 0.35,
+    "avg_expanded": 2.0
+   },
+   "2": {
+    "n": 40,
+    "accuracy": 0.325,
+    "avg_expanded": 6.625
+   },
+   "3": {
+    "n": 40,
+    "accuracy": 0.025,
+    "avg_expanded": 754.375
+   }
+  },
+  "rows": [
+   {
+    "qid": "metaqa:1-hop:test:7503",
+    "hops": 1,
+    "found": true,
+    "answer": "Woody Allen",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Woody Allen"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 6,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7609",
+    "hops": 1,
+    "found": true,
+    "answer": "Michael Brandt",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Michael Brandt"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 12,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:5361",
+    "hops": 1,
+    "found": true,
+    "answer": "Ruben Fleischer",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Ruben Fleischer"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 11,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9868",
+    "hops": 1,
+    "found": true,
+    "answer": "Mr. Freedom",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Mr. Freedom"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:5929",
+    "hops": 1,
+    "found": true,
+    "answer": "Andrei Tarkovsky",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Andrei Tarkovsky"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 27,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:8447",
+    "hops": 1,
+    "found": true,
+    "answer": "Sandra Goldbacher",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Sandra Goldbacher"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 5,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:3820",
+    "hops": 1,
+    "found": true,
+    "answer": "Larry David",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Larry David"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 3,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4646",
+    "hops": 1,
+    "found": true,
+    "answer": "Harry L. Fraser",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Harry L. Fraser"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 6,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:403",
+    "hops": 1,
+    "found": true,
+    "answer": "Brief Interviews with Hideous Men",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Brief Interviews with Hideous Men"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 2,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:1549",
+    "hops": 1,
+    "found": true,
+    "answer": "James Wan",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "James Wan"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 15,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7781",
+    "hops": 1,
+    "found": true,
+    "answer": "coen brothers",
+    "correct": false,
+    "path": [
+     [
+      "has_tags",
+      "+",
+      "coen brothers"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 9,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:573",
+    "hops": 1,
+    "found": true,
+    "answer": "For Love of Ivy",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "For Love of Ivy"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:2366",
+    "hops": 1,
+    "found": true,
+    "answer": "Giovanni Rodriguez",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Giovanni Rodriguez"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 7,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4737",
+    "hops": 1,
+    "found": true,
+    "answer": "Paul Middleditch",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Paul Middleditch"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 8,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9653",
+    "hops": 1,
+    "found": true,
+    "answer": "The More the Merrier",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "The More the Merrier"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:515",
+    "hops": 1,
+    "found": true,
+    "answer": "Brigham City",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Brigham City"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:6103",
+    "hops": 1,
+    "found": true,
+    "answer": "Robert Altman",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Robert Altman"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 3,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9886",
+    "hops": 1,
+    "found": true,
+    "answer": "After...",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "After..."
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4965",
+    "hops": 1,
+    "found": true,
+    "answer": "Robert Butler",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Robert Butler"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 6,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:5977",
+    "hops": 1,
+    "found": true,
+    "answer": "Sean Ellis",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Sean Ellis"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 9,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:6697",
+    "hops": 1,
+    "found": true,
+    "answer": "mink",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "mink"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 4,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:345",
+    "hops": 1,
+    "found": true,
+    "answer": "Nazareno Cruz and the Wolf",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Nazareno Cruz and the Wolf"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9525",
+    "hops": 1,
+    "found": true,
+    "answer": "An Actor's Revenge",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "An Actor's Revenge"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:3365",
+    "hops": 1,
+    "found": true,
+    "answer": "Mike Nichols",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Mike Nichols"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 14,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:382",
+    "hops": 1,
+    "found": true,
+    "answer": "L'Eclisse",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "L'Eclisse"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 11,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7199",
+    "hops": 1,
+    "found": true,
+    "answer": "Brett Simmons",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Brett Simmons"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 4,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:8122",
+    "hops": 1,
+    "found": true,
+    "answer": "Charles Brabin",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Charles Brabin"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 6,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:1999",
+    "hops": 1,
+    "found": true,
+    "answer": "Clarence Brown",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Clarence Brown"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 10,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:8483",
+    "hops": 1,
+    "found": true,
+    "answer": "Blake Edwards",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Blake Edwards"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 15,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7016",
+    "hops": 1,
+    "found": true,
+    "answer": "Spike Lee",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Spike Lee"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 10,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7582",
+    "hops": 1,
+    "found": true,
+    "answer": "Greg Mottola",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Greg Mottola"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 9,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:673",
+    "hops": 1,
+    "found": true,
+    "answer": "Jingle All the Way",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Jingle All the Way"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:5273",
+    "hops": 1,
+    "found": true,
+    "answer": "Umberto Lenzi",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Umberto Lenzi"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 7,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4627",
+    "hops": 1,
+    "found": true,
+    "answer": "Josef von Sternberg",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Josef von Sternberg"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 9,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4004",
+    "hops": 1,
+    "found": true,
+    "answer": "Pascal Chaumeil",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Pascal Chaumeil"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 11,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4097",
+    "hops": 1,
+    "found": true,
+    "answer": "Martin Scorsese",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Martin Scorsese"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 6,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:8131",
+    "hops": 1,
+    "found": true,
+    "answer": "George Clooney",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "George Clooney"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 15,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9785",
+    "hops": 1,
+    "found": true,
+    "answer": "Winter Passing",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Winter Passing"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7800",
+    "hops": 1,
+    "found": true,
+    "answer": "Wim Wenders",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Wim Wenders"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 9,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:363",
+    "hops": 1,
+    "found": true,
+    "answer": "Foolish Wives",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Foolish Wives"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:7413",
+    "hops": 2,
+    "found": true,
+    "answer": "Billy Wilder",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Sabrina"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Billy Wilder"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 45,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:33",
+    "hops": 2,
+    "found": true,
+    "answer": "Barry Cook",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Mulan"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Barry Cook"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 20,
+    "redundant": 0.33333333333333337,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:9001",
+    "hops": 2,
+    "found": true,
+    "answer": "Little Children",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Todd Field"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Little Children"
+     ]
+    ],
+    "expanded": 14,
+    "generated": 4987,
+    "redundant": 0.6428571428571428,
+    "time_s": 0.0104,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:8575",
+    "hops": 2,
+    "found": true,
+    "answer": "French",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Summer Things"
+     ],
+     [
+      "in_language",
+      "+",
+      "French"
+     ]
+    ],
+    "expanded": 6,
+    "generated": 28,
+    "redundant": 0.16666666666666663,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:1525",
+    "hops": 2,
+    "found": true,
+    "answer": "Wim Wenders",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Until the End of the World"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Wim Wenders"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 9,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:767",
+    "hops": 2,
+    "found": true,
+    "answer": "James V. Kern",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "The Second Woman"
+     ],
+     [
+      "directed_by",
+      "+",
+      "James V. Kern"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 8,
+    "redundant": 0.33333333333333337,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:13272",
+    "hops": 2,
+    "found": true,
+    "answer": "Bruce Geller",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Harry in Your Pocket"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Bruce Geller"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 7,
+    "redundant": 0.33333333333333337,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:3903",
+    "hops": 2,
+    "found": true,
+    "answer": "Dan Bush",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "The Signal"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Dan Bush"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 15,
+    "redundant": 0.33333333333333337,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:535",
+    "hops": 2,
+    "found": true,
+    "answer": "Behind the Candelabra",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Steven Soderbergh"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Behind the Candelabra"
+     ]
+    ],
+    "expanded": 7,
+    "generated": 343,
+    "redundant": 0.5714285714285714,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:5386",
+    "hops": 2,
+    "found": true,
+    "answer": "Drama",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "A Gentle Woman"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Drama"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 38,
+    "redundant": 0.09999999999999998,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:6340",
+    "hops": 2,
+    "found": true,
+    "answer": "Peter Spierig",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Undead"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Peter Spierig"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 9,
+    "redundant": 0.33333333333333337,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:12665",
+    "hops": 2,
+    "found": true,
+    "answer": "John Milius",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Conan the Barbarian"
+     ],
+     [
+      "directed_by",
+      "+",
+      "John Milius"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 30,
+    "redundant": 0.33333333333333337,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:11776",
+    "hops": 2,
+    "found": true,
+    "answer": "Blake Edwards",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Darling Lili"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Blake Edwards"
+     ]
+    ],
+    "expanded": 6,
+    "generated": 39,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:6632",
+    "hops": 2,
+    "found": true,
+    "answer": "Isabel Coixet",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Elegy"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Isabel Coixet"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 29,
+    "redundant": 0.19999999999999996,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:5053",
+    "hops": 2,
+    "found": true,
+    "answer": "Jane Campion",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Bright Star"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Jane Campion"
+     ]
+    ],
+    "expanded": 9,
+    "generated": 77,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:6738",
+    "hops": 2,
+    "found": true,
+    "answer": "Comedy",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Club Sandwich"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Comedy"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 7,
+    "redundant": 0.25,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:3145",
+    "hops": 2,
+    "found": true,
+    "answer": "12 Angry Men",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Sidney Lumet"
+     ],
+     [
+      "directed_by",
+      "-",
+      "12 Angry Men"
+     ]
+    ],
+    "expanded": 6,
+    "generated": 273,
+    "redundant": 0.5,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:14477",
+    "hops": 2,
+    "found": true,
+    "answer": "A Damsel in Distress",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "George Stevens"
+     ],
+     [
+      "directed_by",
+      "-",
+      "A Damsel in Distress"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 1295,
+    "redundant": 0.7,
+    "time_s": 0.0018,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:4011",
+    "hops": 2,
+    "found": true,
+    "answer": "wim wenders",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Alice in the Cities"
+     ],
+     [
+      "has_tags",
+      "+",
+      "wim wenders"
+     ]
+    ],
+    "expanded": 26,
+    "generated": 138,
+    "redundant": 0.15384615384615385,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:1344",
+    "hops": 2,
+    "found": true,
+    "answer": "Francis Ford Coppola",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Apocalypse Now"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Francis Ford Coppola"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 36,
+    "redundant": 0.25,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:3275",
+    "hops": 2,
+    "found": true,
+    "answer": "Horror",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Wild Zero"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Horror"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 6,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:4584",
+    "hops": 2,
+    "found": true,
+    "answer": "Diary of a Madman",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Reginald Le Borg"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Diary of a Madman"
+     ]
+    ],
+    "expanded": 6,
+    "generated": 301,
+    "redundant": 0.5,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:11608",
+    "hops": 2,
+    "found": true,
+    "answer": "Appointment with Danger",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Lewis Allen"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Appointment with Danger"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 336,
+    "redundant": 0.6,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:389",
+    "hops": 2,
+    "found": true,
+    "answer": "10 Rillington Place",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Richard Fleischer"
+     ],
+     [
+      "directed_by",
+      "-",
+      "10 Rillington Place"
+     ]
+    ],
+    "expanded": 14,
+    "generated": 177,
+    "redundant": 0.7142857142857143,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:1515",
+    "hops": 2,
+    "found": true,
+    "answer": "Drama",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "White God"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Drama"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 5,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:13439",
+    "hops": 2,
+    "found": true,
+    "answer": "Lawrence Gough",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Salvage"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Lawrence Gough"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 8,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:2993",
+    "hops": 2,
+    "found": true,
+    "answer": "Action",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Executive Protection"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Action"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 9,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:9572",
+    "hops": 2,
+    "found": true,
+    "answer": "Documentary",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Constantine's Sword"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Documentary"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 4,
+    "redundant": 0.33333333333333337,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:13566",
+    "hops": 2,
+    "found": true,
+    "answer": "Drama",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Ajantrik"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Drama"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 5,
+    "redundant": 0.33333333333333337,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:7472",
+    "hops": 2,
+    "found": true,
+    "answer": "War",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "King Rat"
+     ],
+     [
+      "has_genre",
+      "+",
+      "War"
+     ]
+    ],
+    "expanded": 14,
+    "generated": 103,
+    "redundant": 0.2857142857142857,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:8960",
+    "hops": 2,
+    "found": true,
+    "answer": "Habib Azar",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Armless"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Habib Azar"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 13,
+    "redundant": 0.25,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:12159",
+    "hops": 2,
+    "found": true,
+    "answer": "Samuel Fuller",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "The Crimson Kimono"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Samuel Fuller"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 6,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:10780",
+    "hops": 2,
+    "found": true,
+    "answer": "2007",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Man in the Chair"
+     ],
+     [
+      "release_year",
+      "+",
+      "2007"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 6,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:7949",
+    "hops": 2,
+    "found": true,
+    "answer": "A Thousand Acres",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Jocelyn Moorhouse"
+     ],
+     [
+      "directed_by",
+      "-",
+      "A Thousand Acres"
+     ]
+    ],
+    "expanded": 23,
+    "generated": 4756,
+    "redundant": 0.8260869565217391,
+    "time_s": 0.0453,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:5447",
+    "hops": 2,
+    "found": true,
+    "answer": "Japanese",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Karate-Robo Zaborgar"
+     ],
+     [
+      "in_language",
+      "+",
+      "Japanese"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 12,
+    "redundant": 0.19999999999999996,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:8146",
+    "hops": 2,
+    "found": true,
+    "answer": "Jan Troell",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "The Emigrants"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Jan Troell"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 13,
+    "redundant": 0.25,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:719",
+    "hops": 2,
+    "found": true,
+    "answer": "(Untitled)",
+    "correct": false,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Comedy"
+     ],
+     [
+      "has_genre",
+      "-",
+      "(Untitled)"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 4001,
+    "redundant": 0.6,
+    "time_s": 0.0062,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:2082",
+    "hops": 2,
+    "found": true,
+    "answer": "All About Eve",
+    "correct": false,
+    "path": [
+     [
+      "has_tags",
+      "+",
+      "bette davis"
+     ],
+     [
+      "has_tags",
+      "-",
+      "All About Eve"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 188,
+    "redundant": 0.6363636363636364,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:12451",
+    "hops": 2,
+    "found": true,
+    "answer": "Jeff Lieberman",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Blue Sunshine"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Jeff Lieberman"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 15,
+    "redundant": 0.25,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:7270",
+    "hops": 2,
+    "found": true,
+    "answer": "Marco Ferreri",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "La Grande Bouffe"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Marco Ferreri"
+     ]
+    ],
+    "expanded": 7,
+    "generated": 35,
+    "redundant": 0.1428571428571429,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10226",
+    "hops": 3,
+    "found": true,
+    "answer": "Stanley Kramer",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Stanley Kramer"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Guess Who's Coming to Dinner"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Stanley Kramer"
+     ]
+    ],
+    "expanded": 201,
+    "generated": 1205,
+    "redundant": 0.9402985074626866,
+    "time_s": 0.0024,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:13058",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 8418,
+    "redundant": 0.985,
+    "time_s": 0.065,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:8427",
+    "hops": 3,
+    "found": true,
+    "answer": "Ann Hui",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Ann Hui"
+     ],
+     [
+      "directed_by",
+      "-",
+      "A Simple Life"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Ann Hui"
+     ]
+    ],
+    "expanded": 220,
+    "generated": 1444,
+    "redundant": 0.9772727272727273,
+    "time_s": 0.0032,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10392",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 9216,
+    "redundant": 0.996,
+    "time_s": 0.017,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3192",
+    "hops": 3,
+    "found": true,
+    "answer": "Dennis Iliadis",
+    "correct": false,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "2013"
+     ],
+     [
+      "release_year",
+      "-",
+      "+1"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Dennis Iliadis"
+     ]
+    ],
+    "expanded": 503,
+    "generated": 2797,
+    "redundant": 0.9920477137176938,
+    "time_s": 0.0485,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2987",
+    "hops": 3,
+    "found": true,
+    "answer": "Alan Rudolph",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Alan Rudolph"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Afterglow"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Alan Rudolph"
+     ]
+    ],
+    "expanded": 223,
+    "generated": 1403,
+    "redundant": 0.820627802690583,
+    "time_s": 0.0028,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:12342",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 6281,
+    "redundant": 0.942,
+    "time_s": 0.017,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3912",
+    "hops": 3,
+    "found": true,
+    "answer": "Lee Tamahori",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Lee Tamahori"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Along Came a Spider"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Lee Tamahori"
+     ]
+    ],
+    "expanded": 314,
+    "generated": 2016,
+    "redundant": 0.9840764331210191,
+    "time_s": 0.0043,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3465",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 9205,
+    "redundant": 0.993,
+    "time_s": 0.0625,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:12879",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 5151,
+    "redundant": 0.995,
+    "time_s": 0.0133,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10048",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 5666,
+    "redundant": 0.988,
+    "time_s": 0.0628,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:851",
+    "hops": 3,
+    "found": true,
+    "answer": "Anthony Mann",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Anthony Mann"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Bend of the River"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Anthony Mann"
+     ]
+    ],
+    "expanded": 622,
+    "generated": 3811,
+    "redundant": 0.954983922829582,
+    "time_s": 0.0092,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:12512",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 9544,
+    "redundant": 0.992,
+    "time_s": 0.0744,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10920",
+    "hops": 3,
+    "found": true,
+    "answer": "Guy Maddin",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Guy Maddin"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Archangel"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Guy Maddin"
+     ]
+    ],
+    "expanded": 35,
+    "generated": 234,
+    "redundant": 0.19999999999999996,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:8282",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 8900,
+    "redundant": 0.998,
+    "time_s": 0.0162,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:5142",
+    "hops": 3,
+    "found": true,
+    "answer": "Alfred J. Goulding",
+    "correct": false,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "1940"
+     ],
+     [
+      "release_year",
+      "-",
+      "A Chump at Oxford"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Alfred J. Goulding"
+     ]
+    ],
+    "expanded": 141,
+    "generated": 811,
+    "redundant": 0.7659574468085106,
+    "time_s": 0.0024,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3683",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 9111,
+    "redundant": 0.995,
+    "time_s": 0.0675,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:1731",
+    "hops": 3,
+    "found": true,
+    "answer": "Mitch Marcus",
+    "correct": false,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "1995"
+     ],
+     [
+      "release_year",
+      "-",
+      "A Boy Called Hate"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Mitch Marcus"
+     ]
+    ],
+    "expanded": 333,
+    "generated": 2041,
+    "redundant": 0.9189189189189189,
+    "time_s": 0.0051,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:6305",
+    "hops": 3,
+    "found": true,
+    "answer": "Edward Zwick",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Edward Zwick"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Blood Diamond"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Edward Zwick"
+     ]
+    ],
+    "expanded": 163,
+    "generated": 1079,
+    "redundant": 0.9386503067484663,
+    "time_s": 0.0021,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3384",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 8451,
+    "redundant": 0.992,
+    "time_s": 0.0707,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:6292",
+    "hops": 3,
+    "found": true,
+    "answer": "Howard Hawks",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Howard Hawks"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Air Force"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Howard Hawks"
+     ]
+    ],
+    "expanded": 790,
+    "generated": 4230,
+    "redundant": 0.9620253164556962,
+    "time_s": 0.0107,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2629",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 8424,
+    "redundant": 0.996,
+    "time_s": 0.0742,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2218",
+    "hops": 3,
+    "found": true,
+    "answer": "Martin Brest",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Martin Brest"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Beverly Hills Cop"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Martin Brest"
+     ]
+    ],
+    "expanded": 742,
+    "generated": 5441,
+    "redundant": 0.9905660377358491,
+    "time_s": 0.0134,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:6664",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 6360,
+    "redundant": 0.992,
+    "time_s": 0.0157,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:12932",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 8893,
+    "redundant": 0.996,
+    "time_s": 0.0725,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10187",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 8607,
+    "redundant": 0.996,
+    "time_s": 0.081,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:9207",
+    "hops": 3,
+    "found": true,
+    "answer": "Jean Negulesco",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Jean Negulesco"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Boy on a Dolphin"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Jean Negulesco"
+     ]
+    ],
+    "expanded": 156,
+    "generated": 981,
+    "redundant": 0.8974358974358975,
+    "time_s": 0.0022,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:9400",
+    "hops": 3,
+    "found": true,
+    "answer": "Michael Polish",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Michael Polish"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Big Sur"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Michael Polish"
+     ]
+    ],
+    "expanded": 451,
+    "generated": 2522,
+    "redundant": 0.8647450110864745,
+    "time_s": 0.0072,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:111",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 7198,
+    "redundant": 0.986,
+    "time_s": 0.0143,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3762",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 8996,
+    "redundant": 0.957,
+    "time_s": 0.0737,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:8243",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 9025,
+    "redundant": 0.992,
+    "time_s": 0.091,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3421",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 9636,
+    "redundant": 0.996,
+    "time_s": 0.0179,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2722",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 8289,
+    "redundant": 0.993,
+    "time_s": 0.1024,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:6797",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 6979,
+    "redundant": 0.983,
+    "time_s": 0.0224,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:4533",
+    "hops": 3,
+    "found": true,
+    "answer": "Barry Shear",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Barry Shear"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Across 110th Street"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Barry Shear"
+     ]
+    ],
+    "expanded": 557,
+    "generated": 3714,
+    "redundant": 0.9245960502692998,
+    "time_s": 0.0124,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3003",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 8414,
+    "redundant": 0.995,
+    "time_s": 0.0817,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3673",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 4973,
+    "redundant": 0.994,
+    "time_s": 0.0133,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2246",
+    "hops": 3,
+    "found": true,
+    "answer": "John Sturges",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "John Sturges"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Bad Day at Black Rock"
+     ],
+     [
+      "directed_by",
+      "+",
+      "John Sturges"
+     ]
+    ],
+    "expanded": 724,
+    "generated": 4857,
+    "redundant": 0.9903314917127072,
+    "time_s": 0.07,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:635",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 6512,
+    "redundant": 0.992,
+    "time_s": 0.0161,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:5073",
+    "hops": 3,
+    "found": false,
+    "answer": null,
+    "correct": false,
+    "path": null,
+    "expanded": 1000,
+    "generated": 5540,
+    "redundant": 0.986,
+    "time_s": 0.0114,
+    "judge_stats": {}
+   }
+  ]
+ },
+ "A*-hand": {
+  "agg": {
+   "n": 120,
+   "accuracy": 0.725,
+   "avg_expanded": 8.366666666666667,
+   "avg_steps": 2.0,
+   "redundant_ratio": 0.25503857627207,
+   "not_found": 0,
+   "avg_time_s": 0.009561666666666666
+  },
+  "by_hop": {
+   "1": {
+    "n": 40,
+    "accuracy": 0.95,
+    "avg_expanded": 2.0
+   },
+   "2": {
+    "n": 40,
+    "accuracy": 0.8,
+    "avg_expanded": 6.8
+   },
+   "3": {
+    "n": 40,
+    "accuracy": 0.425,
+    "avg_expanded": 16.3
+   }
+  },
+  "rows": [
+   {
+    "qid": "metaqa:1-hop:test:7503",
+    "hops": 1,
+    "found": true,
+    "answer": "1987",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "1987"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 7,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7609",
+    "hops": 1,
+    "found": true,
+    "answer": "2013",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "2013"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 14,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:5361",
+    "hops": 1,
+    "found": true,
+    "answer": "ruben fleischer",
+    "correct": true,
+    "path": [
+     [
+      "has_tags",
+      "+",
+      "ruben fleischer"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 11,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9868",
+    "hops": 1,
+    "found": true,
+    "answer": "Mr. Freedom",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Mr. Freedom"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 2,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:5929",
+    "hops": 1,
+    "found": true,
+    "answer": "conscience",
+    "correct": true,
+    "path": [
+     [
+      "has_tags",
+      "+",
+      "conscience"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 31,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:8447",
+    "hops": 1,
+    "found": true,
+    "answer": "2007",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "2007"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 5,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:3820",
+    "hops": 1,
+    "found": true,
+    "answer": "Larry David",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Larry David"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 4,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4646",
+    "hops": 1,
+    "found": true,
+    "answer": "Western",
+    "correct": true,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Western"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 6,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:403",
+    "hops": 1,
+    "found": true,
+    "answer": "Flannel Pajamas",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Flannel Pajamas"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 2,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:1549",
+    "hops": 1,
+    "found": true,
+    "answer": "Ken Leung",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Ken Leung"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 17,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7781",
+    "hops": 1,
+    "found": true,
+    "answer": "1990",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "1990"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 9,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:573",
+    "hops": 1,
+    "found": true,
+    "answer": "For Love of Ivy",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "For Love of Ivy"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:2366",
+    "hops": 1,
+    "found": true,
+    "answer": "Christine Lakin",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Christine Lakin"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 8,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4737",
+    "hops": 1,
+    "found": true,
+    "answer": "Comedy",
+    "correct": true,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Comedy"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 8,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9653",
+    "hops": 1,
+    "found": true,
+    "answer": "The More the Merrier",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "The More the Merrier"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:515",
+    "hops": 1,
+    "found": true,
+    "answer": "Brigham City",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Brigham City"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 3,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:6103",
+    "hops": 1,
+    "found": true,
+    "answer": "robert altman",
+    "correct": true,
+    "path": [
+     [
+      "has_tags",
+      "+",
+      "robert altman"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 4,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9886",
+    "hops": 1,
+    "found": true,
+    "answer": "After...",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "After..."
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4965",
+    "hops": 1,
+    "found": true,
+    "answer": "Thriller",
+    "correct": true,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Thriller"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 6,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:5977",
+    "hops": 1,
+    "found": true,
+    "answer": "sean ellis",
+    "correct": false,
+    "path": [
+     [
+      "has_tags",
+      "+",
+      "sean ellis"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 13,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:6697",
+    "hops": 1,
+    "found": true,
+    "answer": "Steven Seagal",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Steven Seagal"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 5,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:345",
+    "hops": 1,
+    "found": true,
+    "answer": "Nazareno Cruz and the Wolf",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Nazareno Cruz and the Wolf"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9525",
+    "hops": 1,
+    "found": true,
+    "answer": "An Actor's Revenge",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "An Actor's Revenge"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:3365",
+    "hops": 1,
+    "found": true,
+    "answer": "Mike Nichols",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Mike Nichols"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 14,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:382",
+    "hops": 1,
+    "found": true,
+    "answer": "Zorro",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Zorro"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 11,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7199",
+    "hops": 1,
+    "found": true,
+    "answer": "Macon Blair",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Macon Blair"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 4,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:8122",
+    "hops": 1,
+    "found": true,
+    "answer": "1932",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "1932"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 6,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:1999",
+    "hops": 1,
+    "found": true,
+    "answer": "John Gilbert",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "John Gilbert"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 10,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:8483",
+    "hops": 1,
+    "found": true,
+    "answer": "1961",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "1961"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 15,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7016",
+    "hops": 1,
+    "found": true,
+    "answer": "David Benioff",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "David Benioff"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 10,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7582",
+    "hops": 1,
+    "found": true,
+    "answer": "2011",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "2011"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 11,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:673",
+    "hops": 1,
+    "found": true,
+    "answer": "Jingle All the Way",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Jingle All the Way"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:5273",
+    "hops": 1,
+    "found": true,
+    "answer": "Spanish",
+    "correct": true,
+    "path": [
+     [
+      "in_language",
+      "+",
+      "Spanish"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 7,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4627",
+    "hops": 1,
+    "found": true,
+    "answer": "Romance",
+    "correct": true,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Romance"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 9,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4004",
+    "hops": 1,
+    "found": true,
+    "answer": "Comedy",
+    "correct": true,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Comedy"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 11,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4097",
+    "hops": 1,
+    "found": true,
+    "answer": "personal",
+    "correct": false,
+    "path": [
+     [
+      "has_tags",
+      "+",
+      "personal"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 8,
+    "redundant": 0.5,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:8131",
+    "hops": 1,
+    "found": true,
+    "answer": "2014",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "2014"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 17,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9785",
+    "hops": 1,
+    "found": true,
+    "answer": "Winter Passing",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Winter Passing"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 2,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7800",
+    "hops": 1,
+    "found": true,
+    "answer": "1993",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "1993"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 10,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:363",
+    "hops": 1,
+    "found": true,
+    "answer": "Foolish Wives",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Foolish Wives"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:7413",
+    "hops": 2,
+    "found": true,
+    "answer": "Sydney Pollack",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Three Days of the Condor"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Sydney Pollack"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 54,
+    "redundant": 0.0,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:33",
+    "hops": 2,
+    "found": true,
+    "answer": "Raymond Singer",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Mulan"
+     ],
+     [
+      "written_by",
+      "+",
+      "Raymond Singer"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 20,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:9001",
+    "hops": 2,
+    "found": true,
+    "answer": "Ruby in Paradise",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Todd Field"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Ruby in Paradise"
+     ]
+    ],
+    "expanded": 15,
+    "generated": 5762,
+    "redundant": 0.6666666666666667,
+    "time_s": 0.0901,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:8575",
+    "hops": 2,
+    "found": true,
+    "answer": "Larry Brand",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "The Girl on the Train"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Larry Brand"
+     ]
+    ],
+    "expanded": 7,
+    "generated": 43,
+    "redundant": 0.0,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:1525",
+    "hops": 2,
+    "found": true,
+    "answer": "Peter Carey",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Until the End of the World"
+     ],
+     [
+      "written_by",
+      "+",
+      "Peter Carey"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 20,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:767",
+    "hops": 2,
+    "found": true,
+    "answer": "Mystery",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "The Second Woman"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Mystery"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 8,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:13272",
+    "hops": 2,
+    "found": true,
+    "answer": "Michael Sarrazin",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Harry in Your Pocket"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Michael Sarrazin"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 7,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:3903",
+    "hops": 2,
+    "found": true,
+    "answer": "2014",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "The Signal"
+     ],
+     [
+      "release_year",
+      "+",
+      "2014"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 19,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:535",
+    "hops": 2,
+    "found": true,
+    "answer": "Bubble",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Steven Soderbergh"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Bubble"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 377,
+    "redundant": 0.5,
+    "time_s": 0.0013,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:5386",
+    "hops": 2,
+    "found": true,
+    "answer": "André Devigny",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "A Man Escaped"
+     ],
+     [
+      "written_by",
+      "+",
+      "André Devigny"
+     ]
+    ],
+    "expanded": 17,
+    "generated": 104,
+    "redundant": 0.0,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:6340",
+    "hops": 2,
+    "found": true,
+    "answer": "Horror",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Undead"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Horror"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 10,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:12665",
+    "hops": 2,
+    "found": true,
+    "answer": "1982",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Conan the Barbarian"
+     ],
+     [
+      "release_year",
+      "+",
+      "1982"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 33,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:11776",
+    "hops": 2,
+    "found": true,
+    "answer": "Gerald Hanley",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "The Blue Max"
+     ],
+     [
+      "written_by",
+      "+",
+      "Gerald Hanley"
+     ]
+    ],
+    "expanded": 6,
+    "generated": 43,
+    "redundant": 0.0,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:6632",
+    "hops": 2,
+    "found": true,
+    "answer": "isabel coixet",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Elegy"
+     ],
+     [
+      "has_tags",
+      "+",
+      "isabel coixet"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 32,
+    "redundant": 0.19999999999999996,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:5053",
+    "hops": 2,
+    "found": true,
+    "answer": "Andrew Motion",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Bright Star"
+     ],
+     [
+      "written_by",
+      "+",
+      "Andrew Motion"
+     ]
+    ],
+    "expanded": 9,
+    "generated": 93,
+    "redundant": 0.0,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:6738",
+    "hops": 2,
+    "found": true,
+    "answer": "2013",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Club Sandwich"
+     ],
+     [
+      "release_year",
+      "+",
+      "2013"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 9,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:3145",
+    "hops": 2,
+    "found": true,
+    "answer": "Night Falls on Manhattan",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Sidney Lumet"
+     ],
+     [
+      "written_by",
+      "-",
+      "Night Falls on Manhattan"
+     ]
+    ],
+    "expanded": 6,
+    "generated": 277,
+    "redundant": 0.5,
+    "time_s": 0.0011,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:14477",
+    "hops": 2,
+    "found": true,
+    "answer": "Caroline Ducey",
+    "correct": false,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Romance"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Caroline Ducey"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 1375,
+    "redundant": 0.7,
+    "time_s": 0.0047,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:4011",
+    "hops": 2,
+    "found": true,
+    "answer": "Romance",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Beyond the Clouds"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Romance"
+     ]
+    ],
+    "expanded": 23,
+    "generated": 183,
+    "redundant": 0.0,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:1344",
+    "hops": 2,
+    "found": true,
+    "answer": "War",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Full Metal Jacket"
+     ],
+     [
+      "has_genre",
+      "+",
+      "War"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 42,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:3275",
+    "hops": 2,
+    "found": true,
+    "answer": "Horror",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Wild Zero"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Horror"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 7,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:4584",
+    "hops": 2,
+    "found": true,
+    "answer": "Weird Woman",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Reginald Le Borg"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Weird Woman"
+     ]
+    ],
+    "expanded": 6,
+    "generated": 312,
+    "redundant": 0.5,
+    "time_s": 0.0009,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:11608",
+    "hops": 2,
+    "found": true,
+    "answer": "Hostile Witness",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Ray Milland"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Hostile Witness"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 364,
+    "redundant": 0.5,
+    "time_s": 0.001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:389",
+    "hops": 2,
+    "found": true,
+    "answer": "Armored Car Robbery",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Charles McGraw"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Armored Car Robbery"
+     ]
+    ],
+    "expanded": 14,
+    "generated": 196,
+    "redundant": 0.6428571428571428,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:1515",
+    "hops": 2,
+    "found": true,
+    "answer": "Drama",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "White God"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Drama"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 6,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:13439",
+    "hops": 2,
+    "found": true,
+    "answer": "Lawrence Gough",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Salvage"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Lawrence Gough"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 10,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:2993",
+    "hops": 2,
+    "found": true,
+    "answer": "Action",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Executive Protection"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Action"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 18,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:9572",
+    "hops": 2,
+    "found": true,
+    "answer": "James Carroll",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Constantine's Sword"
+     ],
+     [
+      "written_by",
+      "+",
+      "James Carroll"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 8,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:13566",
+    "hops": 2,
+    "found": true,
+    "answer": "1958",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Ajantrik"
+     ],
+     [
+      "release_year",
+      "+",
+      "1958"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 6,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:7472",
+    "hops": 2,
+    "found": true,
+    "answer": "1962",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Only Two Can Play"
+     ],
+     [
+      "release_year",
+      "+",
+      "1962"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 88,
+    "redundant": 0.0,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:8960",
+    "hops": 2,
+    "found": true,
+    "answer": "Kyle Jarrow",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Armless"
+     ],
+     [
+      "written_by",
+      "+",
+      "Kyle Jarrow"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 17,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:12159",
+    "hops": 2,
+    "found": true,
+    "answer": "Samuel Fuller",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "The Crimson Kimono"
+     ],
+     [
+      "written_by",
+      "+",
+      "Samuel Fuller"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 7,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:10780",
+    "hops": 2,
+    "found": true,
+    "answer": "2007",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Man in the Chair"
+     ],
+     [
+      "release_year",
+      "+",
+      "2007"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 7,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:7949",
+    "hops": 2,
+    "found": true,
+    "answer": "Angela",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Rebecca Miller"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Angela"
+     ]
+    ],
+    "expanded": 24,
+    "generated": 5269,
+    "redundant": 0.8333333333333334,
+    "time_s": 0.0192,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:5447",
+    "hops": 2,
+    "found": true,
+    "answer": "2011",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Karate-Robo Zaborgar"
+     ],
+     [
+      "release_year",
+      "+",
+      "2011"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 17,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:8146",
+    "hops": 2,
+    "found": true,
+    "answer": "1972",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "The New Land"
+     ],
+     [
+      "release_year",
+      "+",
+      "1972"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 22,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:719",
+    "hops": 2,
+    "found": true,
+    "answer": "Watch the Birdie",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Red Skelton"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Watch the Birdie"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 4103,
+    "redundant": 0.4,
+    "time_s": 0.0774,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:2082",
+    "hops": 2,
+    "found": true,
+    "answer": "Cowboy",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Delmer Daves"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Cowboy"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 220,
+    "redundant": 0.6363636363636364,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:12451",
+    "hops": 2,
+    "found": true,
+    "answer": "Charles Aidman",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Kotch"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Charles Aidman"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 16,
+    "redundant": 0.0,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:7270",
+    "hops": 2,
+    "found": true,
+    "answer": "Frédéric Back",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "The Man Who Planted Trees"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Frédéric Back"
+     ]
+    ],
+    "expanded": 7,
+    "generated": 43,
+    "redundant": 0.1428571428571429,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10226",
+    "hops": 3,
+    "found": true,
+    "answer": "Sam Newfield",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Nedrick Young"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Dead Men Walk"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Sam Newfield"
+     ]
+    ],
+    "expanded": 23,
+    "generated": 297,
+    "redundant": 0.9130434782608696,
+    "time_s": 0.0009,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:13058",
+    "hops": 3,
+    "found": true,
+    "answer": "Ruben Östlund",
+    "correct": false,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "2014"
+     ],
+     [
+      "has_tags",
+      "-",
+      "Force Majeure"
+     ],
+     [
+      "written_by",
+      "+",
+      "Ruben Östlund"
+     ]
+    ],
+    "expanded": 16,
+    "generated": 4466,
+    "redundant": 0.375,
+    "time_s": 0.0155,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:8427",
+    "hops": 3,
+    "found": true,
+    "answer": "Jacky Cheung",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Ann Hui"
+     ],
+     [
+      "directed_by",
+      "-",
+      "July Rhapsody"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Jacky Cheung"
+     ]
+    ],
+    "expanded": 6,
+    "generated": 224,
+    "redundant": 0.16666666666666663,
+    "time_s": 0.0007,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10392",
+    "hops": 3,
+    "found": true,
+    "answer": "Mark Medoff",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Truman Capote"
+     ],
+     [
+      "written_by",
+      "-",
+      "Children on Their Birthdays"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Mark Medoff"
+     ]
+    ],
+    "expanded": 19,
+    "generated": 5515,
+    "redundant": 0.8947368421052632,
+    "time_s": 0.087,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3192",
+    "hops": 3,
+    "found": true,
+    "answer": "Comedy",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Emmanuelle Vaugier"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Blonde and Blonder"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Comedy"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 508,
+    "redundant": 0.19999999999999996,
+    "time_s": 0.0019,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2987",
+    "hops": 3,
+    "found": true,
+    "answer": "Meat Loaf",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Alan Rudolph"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Roadie"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Meat Loaf"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 271,
+    "redundant": 0.5,
+    "time_s": 0.0007,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:12342",
+    "hops": 3,
+    "found": true,
+    "answer": "Don Calfa",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Dan O'Bannon"
+     ],
+     [
+      "directed_by",
+      "-",
+      "The Return of the Living Dead"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Don Calfa"
+     ]
+    ],
+    "expanded": 60,
+    "generated": 2776,
+    "redundant": 0.85,
+    "time_s": 0.0094,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3912",
+    "hops": 3,
+    "found": true,
+    "answer": "Vincent Ward",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Temuera Morrison"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "River Queen"
+     ],
+     [
+      "written_by",
+      "+",
+      "Vincent Ward"
+     ]
+    ],
+    "expanded": 14,
+    "generated": 331,
+    "redundant": 0.5714285714285714,
+    "time_s": 0.001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3465",
+    "hops": 3,
+    "found": true,
+    "answer": "Michael Welch",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Jonathan Levine"
+     ],
+     [
+      "directed_by",
+      "-",
+      "All the Boys Love Mandy Lane"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Michael Welch"
+     ]
+    ],
+    "expanded": 19,
+    "generated": 5181,
+    "redundant": 0.736842105263158,
+    "time_s": 0.021,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:12879",
+    "hops": 3,
+    "found": true,
+    "answer": "1982",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Mika Kaurismäki"
+     ],
+     [
+      "written_by",
+      "-",
+      "The Worthless"
+     ],
+     [
+      "release_year",
+      "+",
+      "1982"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 1161,
+    "redundant": 0.8,
+    "time_s": 0.0032,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10048",
+    "hops": 3,
+    "found": true,
+    "answer": "Famke Janssen",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Milla Jovovich"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Bringing Up Bobby"
+     ],
+     [
+      "written_by",
+      "+",
+      "Famke Janssen"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 1452,
+    "redundant": 0.36363636363636365,
+    "time_s": 0.0688,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:851",
+    "hops": 3,
+    "found": true,
+    "answer": "Norwegian",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Anthony Mann"
+     ],
+     [
+      "directed_by",
+      "-",
+      "The Heroes of Telemark"
+     ],
+     [
+      "in_language",
+      "+",
+      "Norwegian"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 683,
+    "redundant": 0.4,
+    "time_s": 0.0024,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:12512",
+    "hops": 3,
+    "found": true,
+    "answer": "Dean Cameron",
+    "correct": false,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Comedy"
+     ],
+     [
+      "has_genre",
+      "-",
+      "Ski School"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Dean Cameron"
+     ]
+    ],
+    "expanded": 14,
+    "generated": 5189,
+    "redundant": 0.8571428571428572,
+    "time_s": 0.0198,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10920",
+    "hops": 3,
+    "found": true,
+    "answer": "1992",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Guy Maddin"
+     ],
+     [
+      "written_by",
+      "-",
+      "Careful"
+     ],
+     [
+      "release_year",
+      "+",
+      "1992"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 55,
+    "redundant": 0.375,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:8282",
+    "hops": 3,
+    "found": true,
+    "answer": "Ida Kaminska",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Bernard Malamud"
+     ],
+     [
+      "written_by",
+      "-",
+      "The Angel Levine"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Ida Kaminska"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 4485,
+    "redundant": 0.5,
+    "time_s": 0.0155,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:5142",
+    "hops": 3,
+    "found": true,
+    "answer": "Jean Byron",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Curt Siodmak"
+     ],
+     [
+      "directed_by",
+      "-",
+      "The Magnetic Monster"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Jean Byron"
+     ]
+    ],
+    "expanded": 6,
+    "generated": 155,
+    "redundant": 0.6666666666666667,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3683",
+    "hops": 3,
+    "found": true,
+    "answer": "Bruce Willis",
+    "correct": false,
+    "path": [
+     [
+      "has_imdb_rating",
+      "+",
+      "good"
+     ],
+     [
+      "has_tags",
+      "-",
+      "Live Free or Die Hard"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Bruce Willis"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 4811,
+    "redundant": 0.8181818181818181,
+    "time_s": 0.0829,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:1731",
+    "hops": 3,
+    "found": true,
+    "answer": "Holly Goldberg Sloan",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Steve Guttenberg"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "The Big Green"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Holly Goldberg Sloan"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 350,
+    "redundant": 0.09090909090909094,
+    "time_s": 0.0011,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:6305",
+    "hops": 3,
+    "found": true,
+    "answer": "Miko Hughes",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Marshall Herskovitz"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Jack the Bear"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Miko Hughes"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 195,
+    "redundant": 0.625,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3384",
+    "hops": 3,
+    "found": true,
+    "answer": "folk music",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Christopher Guest"
+     ],
+     [
+      "written_by",
+      "-",
+      "A Mighty Wind"
+     ],
+     [
+      "has_tags",
+      "+",
+      "folk music"
+     ]
+    ],
+    "expanded": 19,
+    "generated": 4983,
+    "redundant": 0.3157894736842105,
+    "time_s": 0.0185,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:6292",
+    "hops": 3,
+    "found": true,
+    "answer": "Laura Devon",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Howard Hawks"
+     ],
+     [
+      "written_by",
+      "-",
+      "Red Line 7000"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Laura Devon"
+     ]
+    ],
+    "expanded": 14,
+    "generated": 912,
+    "redundant": 0.6428571428571428,
+    "time_s": 0.0027,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2629",
+    "hops": 3,
+    "found": true,
+    "answer": "2003",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Sean Astin"
+     ],
+     [
+      "directed_by",
+      "-",
+      "The Long and Short of It"
+     ],
+     [
+      "release_year",
+      "+",
+      "2003"
+     ]
+    ],
+    "expanded": 13,
+    "generated": 4360,
+    "redundant": 0.6923076923076923,
+    "time_s": 0.0926,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2218",
+    "hops": 3,
+    "found": true,
+    "answer": "Charles Hallahan",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Martin Brest"
+     ],
+     [
+      "written_by",
+      "-",
+      "Going in Style"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Charles Hallahan"
+     ]
+    ],
+    "expanded": 20,
+    "generated": 1772,
+    "redundant": 0.8,
+    "time_s": 0.0058,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:6664",
+    "hops": 3,
+    "found": true,
+    "answer": "1979",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Albert Brooks"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Real Life"
+     ],
+     [
+      "release_year",
+      "+",
+      "1979"
+     ]
+    ],
+    "expanded": 30,
+    "generated": 2243,
+    "redundant": 0.9333333333333333,
+    "time_s": 0.0088,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:12932",
+    "hops": 3,
+    "found": true,
+    "answer": "Cornell Woolrich",
+    "correct": false,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "1949"
+     ],
+     [
+      "release_year",
+      "-",
+      "The Window"
+     ],
+     [
+      "written_by",
+      "+",
+      "Cornell Woolrich"
+     ]
+    ],
+    "expanded": 15,
+    "generated": 4595,
+    "redundant": 0.8,
+    "time_s": 0.0144,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10187",
+    "hops": 3,
+    "found": true,
+    "answer": "2013",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Joel Hopkins"
+     ],
+     [
+      "directed_by",
+      "-",
+      "The Love Punch"
+     ],
+     [
+      "release_year",
+      "+",
+      "2013"
+     ]
+    ],
+    "expanded": 9,
+    "generated": 4580,
+    "redundant": 0.4444444444444444,
+    "time_s": 0.0899,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:9207",
+    "hops": 3,
+    "found": true,
+    "answer": "Italian",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Anthony Franciosa"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Wild Is the Wind"
+     ],
+     [
+      "in_language",
+      "+",
+      "Italian"
+     ]
+    ],
+    "expanded": 18,
+    "generated": 212,
+    "redundant": 0.2222222222222222,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:9400",
+    "hops": 3,
+    "found": true,
+    "answer": "French",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Nick Nolte"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Clean"
+     ],
+     [
+      "in_language",
+      "+",
+      "French"
+     ]
+    ],
+    "expanded": 30,
+    "generated": 596,
+    "redundant": 0.33333333333333337,
+    "time_s": 0.0017,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:111",
+    "hops": 3,
+    "found": true,
+    "answer": "Fantasy",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Luc Besson"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Angel-A"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Fantasy"
+     ]
+    ],
+    "expanded": 25,
+    "generated": 3511,
+    "redundant": 0.84,
+    "time_s": 0.0119,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3762",
+    "hops": 3,
+    "found": true,
+    "answer": "French",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Michael Curtiz"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Passage to Marseille"
+     ],
+     [
+      "in_language",
+      "+",
+      "French"
+     ]
+    ],
+    "expanded": 39,
+    "generated": 4948,
+    "redundant": 0.2564102564102564,
+    "time_s": 0.0174,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:8243",
+    "hops": 3,
+    "found": true,
+    "answer": "2010",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Jacob Tierney"
+     ],
+     [
+      "written_by",
+      "-",
+      "Good Neighbors"
+     ],
+     [
+      "release_year",
+      "+",
+      "2010"
+     ]
+    ],
+    "expanded": 13,
+    "generated": 4674,
+    "redundant": 0.6923076923076923,
+    "time_s": 0.0849,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3421",
+    "hops": 3,
+    "found": true,
+    "answer": "Clémentine Poidatz",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Philippe Garrel"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Frontier of the Dawn"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Clémentine Poidatz"
+     ]
+    ],
+    "expanded": 14,
+    "generated": 5644,
+    "redundant": 0.5714285714285714,
+    "time_s": 0.021,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2722",
+    "hops": 3,
+    "found": true,
+    "answer": "1965",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Frank Sinatra"
+     ],
+     [
+      "directed_by",
+      "-",
+      "None But the Brave"
+     ],
+     [
+      "release_year",
+      "+",
+      "1965"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 4209,
+    "redundant": 0.8181818181818181,
+    "time_s": 0.0838,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:6797",
+    "hops": 3,
+    "found": true,
+    "answer": "Michel Simon",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Jean Renoir"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Boudu Saved from Drowning"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Michel Simon"
+     ]
+    ],
+    "expanded": 25,
+    "generated": 2390,
+    "redundant": 0.72,
+    "time_s": 0.0076,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:4533",
+    "hops": 3,
+    "found": true,
+    "answer": "War",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Samuel Fuller"
+     ],
+     [
+      "written_by",
+      "-",
+      "Verboten!"
+     ],
+     [
+      "has_genre",
+      "+",
+      "War"
+     ]
+    ],
+    "expanded": 17,
+    "generated": 1770,
+    "redundant": 0.7058823529411764,
+    "time_s": 0.013,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3003",
+    "hops": 3,
+    "found": true,
+    "answer": "Comedy",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Peter Chelsom"
+     ],
+     [
+      "written_by",
+      "-",
+      "Hear My Song"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Comedy"
+     ]
+    ],
+    "expanded": 15,
+    "generated": 4387,
+    "redundant": 0.7333333333333334,
+    "time_s": 0.0328,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3673",
+    "hops": 3,
+    "found": true,
+    "answer": "Malcolm McDowell",
+    "correct": false,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Horror"
+     ],
+     [
+      "has_genre",
+      "-",
+      "The Barber"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Malcolm McDowell"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 1475,
+    "redundant": 0.5454545454545454,
+    "time_s": 0.0081,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2246",
+    "hops": 3,
+    "found": true,
+    "answer": "Alistair MacLean",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "John Sturges"
+     ],
+     [
+      "directed_by",
+      "-",
+      "The Satan Bug"
+     ],
+     [
+      "written_by",
+      "+",
+      "Alistair MacLean"
+     ]
+    ],
+    "expanded": 15,
+    "generated": 1910,
+    "redundant": 0.8666666666666667,
+    "time_s": 0.0084,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:635",
+    "hops": 3,
+    "found": true,
+    "answer": "2005",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Nick Cannon"
+     ],
+     [
+      "written_by",
+      "-",
+      "Underclassman"
+     ],
+     [
+      "release_year",
+      "+",
+      "2005"
+     ]
+    ],
+    "expanded": 13,
+    "generated": 1602,
+    "redundant": 0.5384615384615384,
+    "time_s": 0.0809,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:5073",
+    "hops": 3,
+    "found": true,
+    "answer": "2013",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Dennis Iliadis"
+     ],
+     [
+      "written_by",
+      "-",
+      "+1"
+     ],
+     [
+      "release_year",
+      "+",
+      "2013"
+     ]
+    ],
+    "expanded": 17,
+    "generated": 2247,
+    "redundant": 0.7058823529411764,
+    "time_s": 0.0089,
+    "judge_stats": {}
+   }
+  ]
+ },
+ "MCTS-hand": {
+  "acc_by_seed": [
+   0.7416666666666667,
+   0.7333333333333333,
+   0.7333333333333333,
+   0.7333333333333333,
+   0.7333333333333333
+  ],
+  "acc_mean": 0.7350000000000001,
+  "acc_std": 0.003726779962499686,
+  "agg_mean": {
+   "accuracy": 0.7350000000000001,
+   "avg_expanded": 40.66666666666667,
+   "redundant_ratio": 0.6025577389907528,
+   "not_found": 0.0,
+   "avg_time_s": 0.018958000000000003
+  },
+  "by_hop_last_seed": {
+   "1": {
+    "n": 40,
+    "accuracy": 0.95,
+    "avg_expanded": 8.675
+   },
+   "2": {
+    "n": 40,
+    "accuracy": 0.85,
+    "avg_expanded": 36.075
+   },
+   "3": {
+    "n": 40,
+    "accuracy": 0.4,
+    "avg_expanded": 77.4
+   }
+  },
+  "rows_last_seed": [
+   {
+    "qid": "metaqa:1-hop:test:7503",
+    "hops": 1,
+    "found": true,
+    "answer": "1987",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "1987"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 7,
+    "redundant": 0.75,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7609",
+    "hops": 1,
+    "found": true,
+    "answer": "2013",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "2013"
+     ]
+    ],
+    "expanded": 15,
+    "generated": 14,
+    "redundant": 0.8,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:5361",
+    "hops": 1,
+    "found": true,
+    "answer": "ruben fleischer",
+    "correct": true,
+    "path": [
+     [
+      "has_tags",
+      "+",
+      "ruben fleischer"
+     ]
+    ],
+    "expanded": 12,
+    "generated": 11,
+    "redundant": 0.41666666666666663,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9868",
+    "hops": 1,
+    "found": true,
+    "answer": "Mr. Freedom",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Mr. Freedom"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 2,
+    "redundant": 0.0,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:5929",
+    "hops": 1,
+    "found": true,
+    "answer": "conscience",
+    "correct": true,
+    "path": [
+     [
+      "has_tags",
+      "+",
+      "conscience"
+     ]
+    ],
+    "expanded": 32,
+    "generated": 31,
+    "redundant": 0.4375,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:8447",
+    "hops": 1,
+    "found": true,
+    "answer": "2007",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "2007"
+     ]
+    ],
+    "expanded": 6,
+    "generated": 5,
+    "redundant": 0.6666666666666667,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:3820",
+    "hops": 1,
+    "found": true,
+    "answer": "Larry David",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Larry David"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 4,
+    "redundant": 0.4,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4646",
+    "hops": 1,
+    "found": true,
+    "answer": "Western",
+    "correct": true,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Western"
+     ]
+    ],
+    "expanded": 7,
+    "generated": 6,
+    "redundant": 0.7142857142857143,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:403",
+    "hops": 1,
+    "found": true,
+    "answer": "Flannel Pajamas",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Flannel Pajamas"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 2,
+    "redundant": 0.0,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:1549",
+    "hops": 1,
+    "found": true,
+    "answer": "Ken Leung",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Ken Leung"
+     ]
+    ],
+    "expanded": 18,
+    "generated": 17,
+    "redundant": 0.6666666666666667,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7781",
+    "hops": 1,
+    "found": true,
+    "answer": "1990",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "1990"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 9,
+    "redundant": 0.8,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:573",
+    "hops": 1,
+    "found": true,
+    "answer": "For Love of Ivy",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "For Love of Ivy"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:2366",
+    "hops": 1,
+    "found": true,
+    "answer": "Christine Lakin",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Christine Lakin"
+     ]
+    ],
+    "expanded": 9,
+    "generated": 8,
+    "redundant": 0.6666666666666667,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4737",
+    "hops": 1,
+    "found": true,
+    "answer": "Comedy",
+    "correct": true,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Comedy"
+     ]
+    ],
+    "expanded": 9,
+    "generated": 8,
+    "redundant": 0.6666666666666667,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9653",
+    "hops": 1,
+    "found": true,
+    "answer": "The More the Merrier",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "The More the Merrier"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:515",
+    "hops": 1,
+    "found": true,
+    "answer": "Brigham City",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Brigham City"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 3,
+    "redundant": 0.0,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:6103",
+    "hops": 1,
+    "found": true,
+    "answer": "robert altman",
+    "correct": true,
+    "path": [
+     [
+      "has_tags",
+      "+",
+      "robert altman"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 4,
+    "redundant": 0.6,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9886",
+    "hops": 1,
+    "found": true,
+    "answer": "After...",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "After..."
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4965",
+    "hops": 1,
+    "found": true,
+    "answer": "Thriller",
+    "correct": true,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Thriller"
+     ]
+    ],
+    "expanded": 7,
+    "generated": 6,
+    "redundant": 0.5714285714285714,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:5977",
+    "hops": 1,
+    "found": true,
+    "answer": "sean ellis",
+    "correct": false,
+    "path": [
+     [
+      "has_tags",
+      "+",
+      "sean ellis"
+     ]
+    ],
+    "expanded": 14,
+    "generated": 13,
+    "redundant": 0.7857142857142857,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:6697",
+    "hops": 1,
+    "found": true,
+    "answer": "Steven Seagal",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Steven Seagal"
+     ]
+    ],
+    "expanded": 6,
+    "generated": 5,
+    "redundant": 0.5,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:345",
+    "hops": 1,
+    "found": true,
+    "answer": "Nazareno Cruz and the Wolf",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Nazareno Cruz and the Wolf"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9525",
+    "hops": 1,
+    "found": true,
+    "answer": "An Actor's Revenge",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "An Actor's Revenge"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:3365",
+    "hops": 1,
+    "found": true,
+    "answer": "Mike Nichols",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Mike Nichols"
+     ]
+    ],
+    "expanded": 15,
+    "generated": 14,
+    "redundant": 0.8666666666666667,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:382",
+    "hops": 1,
+    "found": true,
+    "answer": "Zorro",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Zorro"
+     ]
+    ],
+    "expanded": 12,
+    "generated": 11,
+    "redundant": 0.0,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7199",
+    "hops": 1,
+    "found": true,
+    "answer": "Macon Blair",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Macon Blair"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 4,
+    "redundant": 0.6,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:8122",
+    "hops": 1,
+    "found": true,
+    "answer": "1932",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "1932"
+     ]
+    ],
+    "expanded": 7,
+    "generated": 6,
+    "redundant": 0.7142857142857143,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:1999",
+    "hops": 1,
+    "found": true,
+    "answer": "John Gilbert",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "John Gilbert"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 10,
+    "redundant": 0.6363636363636364,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:8483",
+    "hops": 1,
+    "found": true,
+    "answer": "1961",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "1961"
+     ]
+    ],
+    "expanded": 16,
+    "generated": 15,
+    "redundant": 0.875,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7016",
+    "hops": 1,
+    "found": true,
+    "answer": "David Benioff",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "David Benioff"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 10,
+    "redundant": 0.8181818181818181,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7582",
+    "hops": 1,
+    "found": true,
+    "answer": "2011",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "2011"
+     ]
+    ],
+    "expanded": 12,
+    "generated": 11,
+    "redundant": 0.8333333333333334,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:673",
+    "hops": 1,
+    "found": true,
+    "answer": "Jingle All the Way",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Jingle All the Way"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:5273",
+    "hops": 1,
+    "found": true,
+    "answer": "Spanish",
+    "correct": true,
+    "path": [
+     [
+      "in_language",
+      "+",
+      "Spanish"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 7,
+    "redundant": 0.625,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4627",
+    "hops": 1,
+    "found": true,
+    "answer": "Romance",
+    "correct": true,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Romance"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 9,
+    "redundant": 0.8,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4004",
+    "hops": 1,
+    "found": true,
+    "answer": "Comedy",
+    "correct": true,
+    "path": [
+     [
+      "has_genre",
+      "+",
+      "Comedy"
+     ]
+    ],
+    "expanded": 12,
+    "generated": 11,
+    "redundant": 0.8333333333333334,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:4097",
+    "hops": 1,
+    "found": true,
+    "answer": "personal",
+    "correct": false,
+    "path": [
+     [
+      "has_tags",
+      "+",
+      "personal"
+     ]
+    ],
+    "expanded": 9,
+    "generated": 8,
+    "redundant": 0.7777777777777778,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:8131",
+    "hops": 1,
+    "found": true,
+    "answer": "2014",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "2014"
+     ]
+    ],
+    "expanded": 18,
+    "generated": 17,
+    "redundant": 0.8888888888888888,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:9785",
+    "hops": 1,
+    "found": true,
+    "answer": "Winter Passing",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Winter Passing"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 2,
+    "redundant": 0.0,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:7800",
+    "hops": 1,
+    "found": true,
+    "answer": "1993",
+    "correct": true,
+    "path": [
+     [
+      "release_year",
+      "+",
+      "1993"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 10,
+    "redundant": 0.8181818181818181,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:1-hop:test:363",
+    "hops": 1,
+    "found": true,
+    "answer": "Foolish Wives",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Foolish Wives"
+     ]
+    ],
+    "expanded": 2,
+    "generated": 1,
+    "redundant": 0.0,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:7413",
+    "hops": 2,
+    "found": true,
+    "answer": "Sydney Pollack",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Three Days of the Condor"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Sydney Pollack"
+     ]
+    ],
+    "expanded": 55,
+    "generated": 54,
+    "redundant": 0.8545454545454545,
+    "time_s": 0.0009,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:33",
+    "hops": 2,
+    "found": true,
+    "answer": "Raymond Singer",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Mulan"
+     ],
+     [
+      "written_by",
+      "+",
+      "Raymond Singer"
+     ]
+    ],
+    "expanded": 21,
+    "generated": 20,
+    "redundant": 0.6666666666666667,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:9001",
+    "hops": 2,
+    "found": true,
+    "answer": "We Don't Live Here Anymore",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Andre Dubus"
+     ],
+     [
+      "written_by",
+      "-",
+      "We Don't Live Here Anymore"
+     ]
+    ],
+    "expanded": 45,
+    "generated": 5762,
+    "redundant": 0.7333333333333334,
+    "time_s": 0.11,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:8575",
+    "hops": 2,
+    "found": true,
+    "answer": "Patrice Leconte",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Monsieur Hire"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Patrice Leconte"
+     ]
+    ],
+    "expanded": 48,
+    "generated": 47,
+    "redundant": 0.6875,
+    "time_s": 0.0011,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:1525",
+    "hops": 2,
+    "found": true,
+    "answer": "wim wenders",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Until the End of the World"
+     ],
+     [
+      "has_tags",
+      "+",
+      "wim wenders"
+     ]
+    ],
+    "expanded": 21,
+    "generated": 20,
+    "redundant": 0.47619047619047616,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:767",
+    "hops": 2,
+    "found": true,
+    "answer": "Mystery",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "The Second Woman"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Mystery"
+     ]
+    ],
+    "expanded": 9,
+    "generated": 8,
+    "redundant": 0.6666666666666667,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:13272",
+    "hops": 2,
+    "found": true,
+    "answer": "Michael Sarrazin",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Harry in Your Pocket"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Michael Sarrazin"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 7,
+    "redundant": 0.25,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:3903",
+    "hops": 2,
+    "found": true,
+    "answer": "2014",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "The Signal"
+     ],
+     [
+      "release_year",
+      "+",
+      "2014"
+     ]
+    ],
+    "expanded": 20,
+    "generated": 19,
+    "redundant": 0.8,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:535",
+    "hops": 2,
+    "found": true,
+    "answer": "Criss Cross",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Don Tracy"
+     ],
+     [
+      "written_by",
+      "-",
+      "Criss Cross"
+     ]
+    ],
+    "expanded": 51,
+    "generated": 377,
+    "redundant": 0.803921568627451,
+    "time_s": 0.0025,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:5386",
+    "hops": 2,
+    "found": true,
+    "answer": "Fyodor Dostoevsky",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "A Gentle Woman"
+     ],
+     [
+      "written_by",
+      "+",
+      "Fyodor Dostoevsky"
+     ]
+    ],
+    "expanded": 89,
+    "generated": 104,
+    "redundant": 0.7640449438202247,
+    "time_s": 0.0013,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:6340",
+    "hops": 2,
+    "found": true,
+    "answer": "Horror",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Undead"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Horror"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 10,
+    "redundant": 0.6363636363636364,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:12665",
+    "hops": 2,
+    "found": true,
+    "answer": "1982",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Conan the Barbarian"
+     ],
+     [
+      "release_year",
+      "+",
+      "1982"
+     ]
+    ],
+    "expanded": 34,
+    "generated": 33,
+    "redundant": 0.8823529411764706,
+    "time_s": 0.0007,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:11776",
+    "hops": 2,
+    "found": true,
+    "answer": "William Peter Blatty",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Darling Lili"
+     ],
+     [
+      "written_by",
+      "+",
+      "William Peter Blatty"
+     ]
+    ],
+    "expanded": 44,
+    "generated": 43,
+    "redundant": 0.5681818181818181,
+    "time_s": 0.0008,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:6632",
+    "hops": 2,
+    "found": true,
+    "answer": "Ali MacGraw",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Goodbye, Columbus"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Ali MacGraw"
+     ]
+    ],
+    "expanded": 33,
+    "generated": 32,
+    "redundant": 0.7878787878787878,
+    "time_s": 0.0007,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:5053",
+    "hops": 2,
+    "found": true,
+    "answer": "Cate Shortland",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Somersault"
+     ],
+     [
+      "written_by",
+      "+",
+      "Cate Shortland"
+     ]
+    ],
+    "expanded": 76,
+    "generated": 93,
+    "redundant": 0.736842105263158,
+    "time_s": 0.0011,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:6738",
+    "hops": 2,
+    "found": true,
+    "answer": "2013",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Club Sandwich"
+     ],
+     [
+      "release_year",
+      "+",
+      "2013"
+     ]
+    ],
+    "expanded": 15,
+    "generated": 14,
+    "redundant": 0.4,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:3145",
+    "hops": 2,
+    "found": true,
+    "answer": "Crazy in Alabama",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Melanie Griffith"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Crazy in Alabama"
+     ]
+    ],
+    "expanded": 35,
+    "generated": 277,
+    "redundant": 0.4,
+    "time_s": 0.0018,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:14477",
+    "hops": 2,
+    "found": true,
+    "answer": "Alice Adams",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Mortimer Offner"
+     ],
+     [
+      "written_by",
+      "-",
+      "Alice Adams"
+     ]
+    ],
+    "expanded": 77,
+    "generated": 1375,
+    "redundant": 0.33766233766233766,
+    "time_s": 0.0133,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:4011",
+    "hops": 2,
+    "found": true,
+    "answer": "Peter Handke",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "The Goalie's Anxiety at the Penalty Kick"
+     ],
+     [
+      "written_by",
+      "+",
+      "Peter Handke"
+     ]
+    ],
+    "expanded": 95,
+    "generated": 347,
+    "redundant": 0.5263157894736843,
+    "time_s": 0.0033,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:1344",
+    "hops": 2,
+    "found": true,
+    "answer": "War",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Full Metal Jacket"
+     ],
+     [
+      "has_genre",
+      "+",
+      "War"
+     ]
+    ],
+    "expanded": 43,
+    "generated": 42,
+    "redundant": 0.8604651162790697,
+    "time_s": 0.0008,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:3275",
+    "hops": 2,
+    "found": true,
+    "answer": "Horror",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Wild Zero"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Horror"
+     ]
+    ],
+    "expanded": 13,
+    "generated": 12,
+    "redundant": 0.6153846153846154,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:4584",
+    "hops": 2,
+    "found": true,
+    "answer": "Weird Woman",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Reginald Le Borg"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Weird Woman"
+     ]
+    ],
+    "expanded": 29,
+    "generated": 312,
+    "redundant": 0.8620689655172413,
+    "time_s": 0.0021,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:11608",
+    "hops": 2,
+    "found": true,
+    "answer": "Flight Command",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Ruth Hussey"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Flight Command"
+     ]
+    ],
+    "expanded": 63,
+    "generated": 364,
+    "redundant": 0.2698412698412699,
+    "time_s": 0.0023,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:389",
+    "hops": 2,
+    "found": true,
+    "answer": "Cat-Women of the Moon",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Marie Windsor"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Cat-Women of the Moon"
+     ]
+    ],
+    "expanded": 31,
+    "generated": 196,
+    "redundant": 0.7419354838709677,
+    "time_s": 0.0016,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:1515",
+    "hops": 2,
+    "found": true,
+    "answer": "Drama",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "White God"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Drama"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 10,
+    "redundant": 0.5454545454545454,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:13439",
+    "hops": 2,
+    "found": true,
+    "answer": "Lawrence Gough",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Salvage"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Lawrence Gough"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 10,
+    "redundant": 0.6363636363636364,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:2993",
+    "hops": 2,
+    "found": true,
+    "answer": "Action",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Zero Tolerance"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Action"
+     ]
+    ],
+    "expanded": 31,
+    "generated": 30,
+    "redundant": 0.5806451612903225,
+    "time_s": 0.0007,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:9572",
+    "hops": 2,
+    "found": true,
+    "answer": "James Carroll",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "Constantine's Sword"
+     ],
+     [
+      "written_by",
+      "+",
+      "James Carroll"
+     ]
+    ],
+    "expanded": 9,
+    "generated": 8,
+    "redundant": 0.4444444444444444,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:13566",
+    "hops": 2,
+    "found": true,
+    "answer": "1958",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Ajantrik"
+     ],
+     [
+      "release_year",
+      "+",
+      "1958"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 10,
+    "redundant": 0.5454545454545454,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:7472",
+    "hops": 2,
+    "found": true,
+    "answer": "Robert Nicolson",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "The Whisperers"
+     ],
+     [
+      "written_by",
+      "+",
+      "Robert Nicolson"
+     ]
+    ],
+    "expanded": 80,
+    "generated": 152,
+    "redundant": 0.7625,
+    "time_s": 0.0019,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:8960",
+    "hops": 2,
+    "found": true,
+    "answer": "Kyle Jarrow",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Armless"
+     ],
+     [
+      "written_by",
+      "+",
+      "Kyle Jarrow"
+     ]
+    ],
+    "expanded": 18,
+    "generated": 17,
+    "redundant": 0.5555555555555556,
+    "time_s": 0.0007,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:12159",
+    "hops": 2,
+    "found": true,
+    "answer": "Samuel Fuller",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "The Crimson Kimono"
+     ],
+     [
+      "written_by",
+      "+",
+      "Samuel Fuller"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 7,
+    "redundant": 0.5,
+    "time_s": 0.0008,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:10780",
+    "hops": 2,
+    "found": true,
+    "answer": "2007",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Man in the Chair"
+     ],
+     [
+      "release_year",
+      "+",
+      "2007"
+     ]
+    ],
+    "expanded": 13,
+    "generated": 12,
+    "redundant": 0.6153846153846154,
+    "time_s": 0.0009,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:7949",
+    "hops": 2,
+    "found": true,
+    "answer": "How to Make an American Quilt",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Jocelyn Moorhouse"
+     ],
+     [
+      "directed_by",
+      "-",
+      "How to Make an American Quilt"
+     ]
+    ],
+    "expanded": 63,
+    "generated": 5269,
+    "redundant": 0.7142857142857143,
+    "time_s": 0.1033,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:5447",
+    "hops": 2,
+    "found": true,
+    "answer": "2011",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "-",
+      "Karate-Robo Zaborgar"
+     ],
+     [
+      "release_year",
+      "+",
+      "2011"
+     ]
+    ],
+    "expanded": 29,
+    "generated": 28,
+    "redundant": 0.5517241379310345,
+    "time_s": 0.0009,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:8146",
+    "hops": 2,
+    "found": true,
+    "answer": "1972",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "-",
+      "The New Land"
+     ],
+     [
+      "release_year",
+      "+",
+      "1972"
+     ]
+    ],
+    "expanded": 23,
+    "generated": 22,
+    "redundant": 0.782608695652174,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:719",
+    "hops": 2,
+    "found": true,
+    "answer": "Watch the Birdie",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Red Skelton"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Watch the Birdie"
+     ]
+    ],
+    "expanded": 42,
+    "generated": 4103,
+    "redundant": 0.6904761904761905,
+    "time_s": 0.106,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:2082",
+    "hops": 2,
+    "found": true,
+    "answer": "Millie",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Charles Kenyon"
+     ],
+     [
+      "written_by",
+      "-",
+      "Millie"
+     ]
+    ],
+    "expanded": 67,
+    "generated": 220,
+    "redundant": 0.5074626865671642,
+    "time_s": 0.0018,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:12451",
+    "hops": 2,
+    "found": true,
+    "answer": "Jeff Lieberman",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "Blue Sunshine"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Jeff Lieberman"
+     ]
+    ],
+    "expanded": 17,
+    "generated": 16,
+    "redundant": 0.5882352941176471,
+    "time_s": 0.0007,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:2-hop:test:7270",
+    "hops": 2,
+    "found": true,
+    "answer": "Frédéric Back",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "-",
+      "The Man Who Planted Trees"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Frédéric Back"
+     ]
+    ],
+    "expanded": 44,
+    "generated": 43,
+    "redundant": 0.6136363636363636,
+    "time_s": 0.001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10226",
+    "hops": 3,
+    "found": true,
+    "answer": "Richard Fleischer",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Charles McGraw"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Armored Car Robbery"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Richard Fleischer"
+     ]
+    ],
+    "expanded": 97,
+    "generated": 1087,
+    "redundant": 0.731958762886598,
+    "time_s": 0.0092,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:13058",
+    "hops": 3,
+    "found": true,
+    "answer": "Ben Stiller",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Chris Rock"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Merry Madagascar"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Ben Stiller"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 5615,
+    "redundant": 0.28712871287128716,
+    "time_s": 0.0386,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:8427",
+    "hops": 3,
+    "found": true,
+    "answer": "Jacky Cheung",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Ann Hui"
+     ],
+     [
+      "directed_by",
+      "-",
+      "July Rhapsody"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Jacky Cheung"
+     ]
+    ],
+    "expanded": 30,
+    "generated": 636,
+    "redundant": 0.7333333333333334,
+    "time_s": 0.0044,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10392",
+    "hops": 3,
+    "found": true,
+    "answer": "1979",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Robert Moore"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Chapter Two"
+     ],
+     [
+      "release_year",
+      "+",
+      "1979"
+     ]
+    ],
+    "expanded": 82,
+    "generated": 7345,
+    "redundant": 0.9146341463414634,
+    "time_s": 0.1293,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3192",
+    "hops": 3,
+    "found": true,
+    "answer": "Thriller",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Emmanuelle Vaugier"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Dolan's Cadillac"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Thriller"
+     ]
+    ],
+    "expanded": 32,
+    "generated": 906,
+    "redundant": 0.8125,
+    "time_s": 0.0058,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2987",
+    "hops": 3,
+    "found": true,
+    "answer": "Oakley Hall",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Lori Singer"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Warlock"
+     ],
+     [
+      "written_by",
+      "+",
+      "Oakley Hall"
+     ]
+    ],
+    "expanded": 92,
+    "generated": 831,
+    "redundant": 0.5108695652173914,
+    "time_s": 0.0064,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:12342",
+    "hops": 3,
+    "found": true,
+    "answer": "Len Wiseman",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Len Wiseman"
+     ],
+     [
+      "written_by",
+      "-",
+      "Underworld"
+     ],
+     [
+      "written_by",
+      "+",
+      "Len Wiseman"
+     ]
+    ],
+    "expanded": 75,
+    "generated": 4441,
+    "redundant": 0.4933333333333333,
+    "time_s": 0.0266,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3912",
+    "hops": 3,
+    "found": true,
+    "answer": "Ian Sharp",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Temuera Morrison"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Tracker"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Ian Sharp"
+     ]
+    ],
+    "expanded": 39,
+    "generated": 647,
+    "redundant": 0.8717948717948718,
+    "time_s": 0.0729,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3465",
+    "hops": 3,
+    "found": true,
+    "answer": "Analeigh Tipton",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Jonathan Levine"
+     ],
+     [
+      "written_by",
+      "-",
+      "Warm Bodies"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Analeigh Tipton"
+     ]
+    ],
+    "expanded": 98,
+    "generated": 6215,
+    "redundant": 0.6326530612244898,
+    "time_s": 0.043,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:12879",
+    "hops": 3,
+    "found": true,
+    "answer": "2008",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "David Tennant"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Einstein and Eddington"
+     ],
+     [
+      "release_year",
+      "+",
+      "2008"
+     ]
+    ],
+    "expanded": 81,
+    "generated": 2981,
+    "redundant": 0.8518518518518519,
+    "time_s": 0.02,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10048",
+    "hops": 3,
+    "found": true,
+    "answer": "Leigh Whannell",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Angus Macfadyen"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Saw III"
+     ],
+     [
+      "written_by",
+      "+",
+      "Leigh Whannell"
+     ]
+    ],
+    "expanded": 43,
+    "generated": 1850,
+    "redundant": 0.39534883720930236,
+    "time_s": 0.0777,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:851",
+    "hops": 3,
+    "found": true,
+    "answer": "1947",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Anthony Mann"
+     ],
+     [
+      "written_by",
+      "-",
+      "Desperate"
+     ],
+     [
+      "release_year",
+      "+",
+      "1947"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 1833,
+    "redundant": 0.7128712871287128,
+    "time_s": 0.0124,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:12512",
+    "hops": 3,
+    "found": true,
+    "answer": "Kate Tsui",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Donnie Yen"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "14 Blades"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Kate Tsui"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 8296,
+    "redundant": 0.8712871287128713,
+    "time_s": 0.1304,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10920",
+    "hops": 3,
+    "found": true,
+    "answer": "dracula",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Udo Kier"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Blood for Dracula"
+     ],
+     [
+      "has_tags",
+      "+",
+      "dracula"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 383,
+    "redundant": 0.6831683168316831,
+    "time_s": 0.0039,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:8282",
+    "hops": 3,
+    "found": true,
+    "answer": "Ida Kaminska",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Bernard Malamud"
+     ],
+     [
+      "written_by",
+      "-",
+      "The Angel Levine"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Ida Kaminska"
+     ]
+    ],
+    "expanded": 75,
+    "generated": 5767,
+    "redundant": 0.8533333333333333,
+    "time_s": 0.039,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:5142",
+    "hops": 3,
+    "found": true,
+    "answer": "1936",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Boris Karloff"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "The Invisible Ray"
+     ],
+     [
+      "release_year",
+      "+",
+      "1936"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 871,
+    "redundant": 0.6435643564356436,
+    "time_s": 0.0069,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3683",
+    "hops": 3,
+    "found": true,
+    "answer": "Rosalind Russell",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "George Kelly"
+     ],
+     [
+      "written_by",
+      "-",
+      "Craig's Wife"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Rosalind Russell"
+     ]
+    ],
+    "expanded": 95,
+    "generated": 6609,
+    "redundant": 0.5789473684210527,
+    "time_s": 0.1154,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:1731",
+    "hops": 3,
+    "found": true,
+    "answer": "1994",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Ashley Olsen"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "How the West Was Fun"
+     ],
+     [
+      "release_year",
+      "+",
+      "1994"
+     ]
+    ],
+    "expanded": 90,
+    "generated": 759,
+    "redundant": 0.7,
+    "time_s": 0.0059,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:6305",
+    "hops": 3,
+    "found": true,
+    "answer": "Meg Tilly",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Edward Zwick"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Leaving Normal"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Meg Tilly"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 742,
+    "redundant": 0.7128712871287128,
+    "time_s": 0.0057,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3384",
+    "hops": 3,
+    "found": true,
+    "answer": "Daniel Baldwin",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Christopher Guest"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Attack of the 50 Ft. Woman"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Daniel Baldwin"
+     ]
+    ],
+    "expanded": 90,
+    "generated": 5843,
+    "redundant": 0.5222222222222221,
+    "time_s": 0.1497,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:6292",
+    "hops": 3,
+    "found": true,
+    "answer": "1947",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Virginia Mayo"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "The Secret Life of Walter Mitty"
+     ],
+     [
+      "release_year",
+      "+",
+      "1947"
+     ]
+    ],
+    "expanded": 45,
+    "generated": 1714,
+    "redundant": 0.48888888888888893,
+    "time_s": 0.0109,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2629",
+    "hops": 3,
+    "found": true,
+    "answer": "2011",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Jon Erwin"
+     ],
+     [
+      "directed_by",
+      "-",
+      "October Baby"
+     ],
+     [
+      "release_year",
+      "+",
+      "2011"
+     ]
+    ],
+    "expanded": 41,
+    "generated": 4976,
+    "redundant": 0.7804878048780488,
+    "time_s": 0.0338,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2218",
+    "hops": 3,
+    "found": true,
+    "answer": "1979",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Martin Brest"
+     ],
+     [
+      "written_by",
+      "-",
+      "Going in Style"
+     ],
+     [
+      "release_year",
+      "+",
+      "1979"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 2222,
+    "redundant": 0.900990099009901,
+    "time_s": 0.0155,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:6664",
+    "hops": 3,
+    "found": true,
+    "answer": "Nicolas Winding Refn",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Nicolas Winding Refn"
+     ],
+     [
+      "written_by",
+      "-",
+      "Fear X"
+     ],
+     [
+      "directed_by",
+      "+",
+      "Nicolas Winding Refn"
+     ]
+    ],
+    "expanded": 90,
+    "generated": 3541,
+    "redundant": 0.8222222222222222,
+    "time_s": 0.088,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:12932",
+    "hops": 3,
+    "found": true,
+    "answer": "1945",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Marcia Davenport"
+     ],
+     [
+      "written_by",
+      "-",
+      "The Valley of Decision"
+     ],
+     [
+      "release_year",
+      "+",
+      "1945"
+     ]
+    ],
+    "expanded": 87,
+    "generated": 6022,
+    "redundant": 0.8620689655172413,
+    "time_s": 0.041,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:10187",
+    "hops": 3,
+    "found": true,
+    "answer": "2013",
+    "correct": true,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Joel Hopkins"
+     ],
+     [
+      "written_by",
+      "-",
+      "The Love Punch"
+     ],
+     [
+      "release_year",
+      "+",
+      "2013"
+     ]
+    ],
+    "expanded": 61,
+    "generated": 5596,
+    "redundant": 0.7868852459016393,
+    "time_s": 0.1119,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:9207",
+    "hops": 3,
+    "found": true,
+    "answer": "James Leo Herlihy",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Carol Lynley"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Blue Denim"
+     ],
+     [
+      "written_by",
+      "+",
+      "James Leo Herlihy"
+     ]
+    ],
+    "expanded": 52,
+    "generated": 462,
+    "redundant": 0.6923076923076923,
+    "time_s": 0.004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:9400",
+    "hops": 3,
+    "found": true,
+    "answer": "Sean Astin",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Mark Polish"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Stay Cool"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Sean Astin"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 1307,
+    "redundant": 0.4356435643564357,
+    "time_s": 0.0096,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:111",
+    "hops": 3,
+    "found": true,
+    "answer": "1987",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Corey Yuen"
+     ],
+     [
+      "directed_by",
+      "-",
+      "No Retreat, No Surrender 2"
+     ],
+     [
+      "release_year",
+      "+",
+      "1987"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 7096,
+    "redundant": 0.8217821782178218,
+    "time_s": 0.1144,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3762",
+    "hops": 3,
+    "found": true,
+    "answer": "Pat O'Brien",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Jeffrey Lynn"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "The Fighting 69th"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Pat O'Brien"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 6555,
+    "redundant": 0.5148514851485149,
+    "time_s": 0.1252,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:8243",
+    "hops": 3,
+    "found": true,
+    "answer": "Terence Davies",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Terence Davies"
+     ],
+     [
+      "written_by",
+      "-",
+      "The Deep Blue Sea"
+     ],
+     [
+      "written_by",
+      "+",
+      "Terence Davies"
+     ]
+    ],
+    "expanded": 51,
+    "generated": 5548,
+    "redundant": 0.6470588235294117,
+    "time_s": 0.0379,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3421",
+    "hops": 3,
+    "found": true,
+    "answer": "Louis Garrel",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Philippe Garrel"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Regular Lovers"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Louis Garrel"
+     ]
+    ],
+    "expanded": 64,
+    "generated": 7143,
+    "redundant": 0.6875,
+    "time_s": 0.1201,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2722",
+    "hops": 3,
+    "found": true,
+    "answer": "1985",
+    "correct": true,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Bud Yorkin"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Twice in a Lifetime"
+     ],
+     [
+      "release_year",
+      "+",
+      "1985"
+     ]
+    ],
+    "expanded": 97,
+    "generated": 5385,
+    "redundant": 0.8969072164948454,
+    "time_s": 0.1151,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:6797",
+    "hops": 3,
+    "found": true,
+    "answer": "prison",
+    "correct": false,
+    "path": [
+     [
+      "has_tags",
+      "+",
+      "prisoners of war"
+     ],
+     [
+      "has_tags",
+      "-",
+      "The Great Escape"
+     ],
+     [
+      "has_tags",
+      "+",
+      "prison"
+     ]
+    ],
+    "expanded": 48,
+    "generated": 3032,
+    "redundant": 0.625,
+    "time_s": 0.0206,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:4533",
+    "hops": 3,
+    "found": true,
+    "answer": "blaxploitation",
+    "correct": false,
+    "path": [
+     [
+      "directed_by",
+      "+",
+      "Barry Shear"
+     ],
+     [
+      "directed_by",
+      "-",
+      "Across 110th Street"
+     ],
+     [
+      "has_tags",
+      "+",
+      "blaxploitation"
+     ]
+    ],
+    "expanded": 58,
+    "generated": 1334,
+    "redundant": 0.5,
+    "time_s": 0.0102,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3003",
+    "hops": 3,
+    "found": true,
+    "answer": "Comedy",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Rosamund Pike"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "What We Did on Our Holiday"
+     ],
+     [
+      "has_genre",
+      "+",
+      "Comedy"
+     ]
+    ],
+    "expanded": 82,
+    "generated": 5504,
+    "redundant": 0.8048780487804879,
+    "time_s": 0.0401,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:3673",
+    "hops": 3,
+    "found": true,
+    "answer": "Stephen King",
+    "correct": false,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Miguel Ferrer"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "The Night Flier"
+     ],
+     [
+      "written_by",
+      "+",
+      "Stephen King"
+     ]
+    ],
+    "expanded": 28,
+    "generated": 1911,
+    "redundant": 0.7142857142857143,
+    "time_s": 0.0745,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:2246",
+    "hops": 3,
+    "found": true,
+    "answer": "Joseph Schildkraut",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Borden Chase"
+     ],
+     [
+      "written_by",
+      "-",
+      "Flame of Barbary Coast"
+     ],
+     [
+      "starred_actors",
+      "+",
+      "Joseph Schildkraut"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 1844,
+    "redundant": 0.9306930693069306,
+    "time_s": 0.0126,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:635",
+    "hops": 3,
+    "found": true,
+    "answer": "2003",
+    "correct": true,
+    "path": [
+     [
+      "starred_actors",
+      "+",
+      "Nick Cannon"
+     ],
+     [
+      "starred_actors",
+      "-",
+      "Love Don't Cost a Thing"
+     ],
+     [
+      "release_year",
+      "+",
+      "2003"
+     ]
+    ],
+    "expanded": 100,
+    "generated": 3328,
+    "redundant": 0.65,
+    "time_s": 0.0224,
+    "judge_stats": {}
+   },
+   {
+    "qid": "metaqa:3-hop:test:5073",
+    "hops": 3,
+    "found": true,
+    "answer": "Carl Ellsworth",
+    "correct": false,
+    "path": [
+     [
+      "written_by",
+      "+",
+      "Carl Ellsworth"
+     ],
+     [
+      "written_by",
+      "-",
+      "Red Dawn"
+     ],
+     [
+      "written_by",
+      "+",
+      "Carl Ellsworth"
+     ]
+    ],
+    "expanded": 62,
+    "generated": 5210,
+    "redundant": 0.7419354838709677,
+    "time_s": 0.0324,
+    "judge_stats": {}
+   }
+  ]
+ }
+}

@@ -1,0 +1,5613 @@
+{
+ "seed": 42,
+ "questions": [
+  {
+   "id": "medical:T2a_带状疱疹",
+   "dataset": "medical",
+   "template": "T2a",
+   "text": "服用治疗带状疱疹的一线药物后，可能出现哪些不良反应？",
+   "topic": "带状疱疹",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "带状疱疹",
+     "阿昔洛韦",
+     "恶心呕吐"
+    ]
+   ],
+   "gold_answers": [
+    "恶心呕吐"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2a_肾结石",
+   "dataset": "medical",
+   "template": "T2a",
+   "text": "服用治疗肾结石的一线药物后，可能出现哪些不良反应？",
+   "topic": "肾结石",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "肾结石",
+     "别嘌醇",
+     "皮疹"
+    ]
+   ],
+   "gold_answers": [
+    "皮疹"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2a_胃食管反流病",
+   "dataset": "medical",
+   "template": "T2a",
+   "text": "服用治疗胃食管反流病的一线药物后，可能出现哪些不良反应？",
+   "topic": "胃食管反流病",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "胃食管反流病",
+     "奥美拉唑",
+     "头痛"
+    ],
+    [
+     "胃食管反流病",
+     "奥美拉唑",
+     "腹泻"
+    ]
+   ],
+   "gold_answers": [
+    "头痛",
+    "腹泻"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2a_青光眼",
+   "dataset": "medical",
+   "template": "T2a",
+   "text": "服用治疗青光眼的一线药物后，可能出现哪些不良反应？",
+   "topic": "青光眼",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "青光眼",
+     "拉坦前列素",
+     "眼胀痛"
+    ]
+   ],
+   "gold_answers": [
+    "眼胀痛"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2a_甲状腺功能减退",
+   "dataset": "medical",
+   "template": "T2a",
+   "text": "服用治疗甲状腺功能减退的一线药物后，可能出现哪些不良反应？",
+   "topic": "甲状腺功能减退",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "甲状腺功能减退",
+     "左甲状腺素",
+     "心悸"
+    ]
+   ],
+   "gold_answers": [
+    "心悸"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2a_肺炎",
+   "dataset": "medical",
+   "template": "T2a",
+   "text": "服用治疗肺炎的一线药物后，可能出现哪些不良反应？",
+   "topic": "肺炎",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "肺炎",
+     "阿莫西林",
+     "恶心呕吐"
+    ],
+    [
+     "肺炎",
+     "阿莫西林",
+     "皮疹"
+    ]
+   ],
+   "gold_answers": [
+    "恶心呕吐",
+    "皮疹"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2a_心房颤动",
+   "dataset": "medical",
+   "template": "T2a",
+   "text": "服用治疗心房颤动的一线药物后，可能出现哪些不良反应？",
+   "topic": "心房颤动",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心房颤动",
+     "华法林",
+     "皮疹"
+    ]
+   ],
+   "gold_answers": [
+    "皮疹"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2a_肺结核",
+   "dataset": "medical",
+   "template": "T2a",
+   "text": "服用治疗肺结核的一线药物后，可能出现哪些不良反应？",
+   "topic": "肺结核",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "肺结核",
+     "利福平",
+     "恶心呕吐"
+    ],
+    [
+     "肺结核",
+     "利福平",
+     "皮疹"
+    ],
+    [
+     "肺结核",
+     "异烟肼",
+     "恶心呕吐"
+    ]
+   ],
+   "gold_answers": [
+    "恶心呕吐",
+    "皮疹"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2a_胃炎",
+   "dataset": "medical",
+   "template": "T2a",
+   "text": "服用治疗胃炎的一线药物后，可能出现哪些不良反应？",
+   "topic": "胃炎",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "胃炎",
+     "奥美拉唑",
+     "头痛"
+    ],
+    [
+     "胃炎",
+     "奥美拉唑",
+     "腹泻"
+    ]
+   ],
+   "gold_answers": [
+    "头痛",
+    "腹泻"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2b_胃炎",
+   "dataset": "medical",
+   "template": "T2b",
+   "text": "胃炎患者可能并发的疾病，一般应该挂哪个科？",
+   "topic": "胃炎",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "胃炎",
+     "胃溃疡",
+     "消化内科"
+    ]
+   ],
+   "gold_answers": [
+    "消化内科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2b_心房颤动",
+   "dataset": "medical",
+   "template": "T2b",
+   "text": "心房颤动患者可能并发的疾病，一般应该挂哪个科？",
+   "topic": "心房颤动",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心房颤动",
+     "脑卒中",
+     "神经内科"
+    ]
+   ],
+   "gold_answers": [
+    "神经内科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2b_慢性阻塞性肺疾病",
+   "dataset": "medical",
+   "template": "T2b",
+   "text": "慢性阻塞性肺疾病患者可能并发的疾病，一般应该挂哪个科？",
+   "topic": "慢性阻塞性肺疾病",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2b_甲状腺功能亢进",
+   "dataset": "medical",
+   "template": "T2b",
+   "text": "甲状腺功能亢进患者可能并发的疾病，一般应该挂哪个科？",
+   "topic": "甲状腺功能亢进",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2b_类风湿关节炎",
+   "dataset": "medical",
+   "template": "T2b",
+   "text": "类风湿关节炎患者可能并发的疾病，一般应该挂哪个科？",
+   "topic": "类风湿关节炎",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "类风湿关节炎",
+     "骨质疏松",
+     "内分泌科"
+    ]
+   ],
+   "gold_answers": [
+    "内分泌科"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2b_痛风",
+   "dataset": "medical",
+   "template": "T2b",
+   "text": "痛风患者可能并发的疾病，一般应该挂哪个科？",
+   "topic": "痛风",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "痛风",
+     "慢性肾炎",
+     "肾内科"
+    ]
+   ],
+   "gold_answers": [
+    "肾内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2b_支气管哮喘",
+   "dataset": "medical",
+   "template": "T2b",
+   "text": "支气管哮喘患者可能并发的疾病，一般应该挂哪个科？",
+   "topic": "支气管哮喘",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "支气管哮喘",
+     "慢性阻塞性肺疾病",
+     "呼吸内科"
+    ]
+   ],
+   "gold_answers": [
+    "呼吸内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2b_肾结石",
+   "dataset": "medical",
+   "template": "T2b",
+   "text": "肾结石患者可能并发的疾病，一般应该挂哪个科？",
+   "topic": "肾结石",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "肾结石",
+     "尿路感染",
+     "肾内科"
+    ]
+   ],
+   "gold_answers": [
+    "肾内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2b_冠心病",
+   "dataset": "medical",
+   "template": "T2b",
+   "text": "冠心病患者可能并发的疾病，一般应该挂哪个科？",
+   "topic": "冠心病",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "冠心病",
+     "心力衰竭",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2c_痛风",
+   "dataset": "medical",
+   "template": "T2c",
+   "text": "痛风的一线药物对哪种疾病禁用？",
+   "topic": "痛风",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "痛风",
+     "秋水仙碱",
+     "慢性肾炎"
+    ]
+   ],
+   "gold_answers": [
+    "慢性肾炎"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2c_冠心病",
+   "dataset": "medical",
+   "template": "T2c",
+   "text": "冠心病的一线药物对哪种疾病禁用？",
+   "topic": "冠心病",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "冠心病",
+     "硝酸甘油",
+     "青光眼"
+    ],
+    [
+     "冠心病",
+     "阿司匹林",
+     "胃溃疡"
+    ]
+   ],
+   "gold_answers": [
+    "胃溃疡",
+    "青光眼"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2c_心房颤动",
+   "dataset": "medical",
+   "template": "T2c",
+   "text": "心房颤动的一线药物对哪种疾病禁用？",
+   "topic": "心房颤动",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心房颤动",
+     "华法林",
+     "胃溃疡"
+    ]
+   ],
+   "gold_answers": [
+    "胃溃疡"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2c_糖尿病",
+   "dataset": "medical",
+   "template": "T2c",
+   "text": "糖尿病的一线药物对哪种疾病禁用？",
+   "topic": "糖尿病",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "糖尿病",
+     "二甲双胍",
+     "心力衰竭"
+    ]
+   ],
+   "gold_answers": [
+    "心力衰竭"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2c_偏头痛",
+   "dataset": "medical",
+   "template": "T2c",
+   "text": "偏头痛的一线药物对哪种疾病禁用？",
+   "topic": "偏头痛",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "偏头痛",
+     "阿司匹林",
+     "胃溃疡"
+    ]
+   ],
+   "gold_answers": [
+    "胃溃疡"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2c_支气管哮喘",
+   "dataset": "medical",
+   "template": "T2c",
+   "text": "支气管哮喘的一线药物对哪种疾病禁用？",
+   "topic": "支气管哮喘",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "支气管哮喘",
+     "布地奈德",
+     "肺结核"
+    ]
+   ],
+   "gold_answers": [
+    "肺结核"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2c_脑卒中",
+   "dataset": "medical",
+   "template": "T2c",
+   "text": "脑卒中的一线药物对哪种疾病禁用？",
+   "topic": "脑卒中",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "脑卒中",
+     "华法林",
+     "胃溃疡"
+    ],
+    [
+     "脑卒中",
+     "阿司匹林",
+     "胃溃疡"
+    ]
+   ],
+   "gold_answers": [
+    "胃溃疡"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2d_心力衰竭",
+   "dataset": "medical",
+   "template": "T2d",
+   "text": "心力衰竭的一线药物还可以用来治疗哪些疾病？",
+   "topic": "心力衰竭",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心力衰竭",
+     "卡托普利",
+     "高血压"
+    ]
+   ],
+   "gold_answers": [
+    "高血压"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2d_胃溃疡",
+   "dataset": "medical",
+   "template": "T2d",
+   "text": "胃溃疡的一线药物还可以用来治疗哪些疾病？",
+   "topic": "胃溃疡",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "胃溃疡",
+     "奥美拉唑",
+     "胃炎"
+    ],
+    [
+     "胃溃疡",
+     "奥美拉唑",
+     "胃食管反流病"
+    ],
+    [
+     "胃溃疡",
+     "枸橼酸铋钾",
+     "胃炎"
+    ]
+   ],
+   "gold_answers": [
+    "胃炎",
+    "胃食管反流病"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2d_肾结石",
+   "dataset": "medical",
+   "template": "T2d",
+   "text": "肾结石的一线药物还可以用来治疗哪些疾病？",
+   "topic": "肾结石",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "肾结石",
+     "别嘌醇",
+     "痛风"
+    ]
+   ],
+   "gold_answers": [
+    "痛风"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2d_支气管哮喘",
+   "dataset": "medical",
+   "template": "T2d",
+   "text": "支气管哮喘的一线药物还可以用来治疗哪些疾病？",
+   "topic": "支气管哮喘",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "支气管哮喘",
+     "沙美特罗替卡松",
+     "慢性阻塞性肺疾病"
+    ]
+   ],
+   "gold_answers": [
+    "慢性阻塞性肺疾病"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2d_冠心病",
+   "dataset": "medical",
+   "template": "T2d",
+   "text": "冠心病的一线药物还可以用来治疗哪些疾病？",
+   "topic": "冠心病",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "冠心病",
+     "阿司匹林",
+     "脑卒中"
+    ]
+   ],
+   "gold_answers": [
+    "脑卒中"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2d_肺炎",
+   "dataset": "medical",
+   "template": "T2d",
+   "text": "肺炎的一线药物还可以用来治疗哪些疾病？",
+   "topic": "肺炎",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "肺炎",
+     "阿莫西林",
+     "尿路感染"
+    ]
+   ],
+   "gold_answers": [
+    "尿路感染"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2d_慢性阻塞性肺疾病",
+   "dataset": "medical",
+   "template": "T2d",
+   "text": "慢性阻塞性肺疾病的一线药物还可以用来治疗哪些疾病？",
+   "topic": "慢性阻塞性肺疾病",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "慢性阻塞性肺疾病",
+     "沙美特罗替卡松",
+     "支气管哮喘"
+    ]
+   ],
+   "gold_answers": [
+    "支气管哮喘"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2d_尿路感染",
+   "dataset": "medical",
+   "template": "T2d",
+   "text": "尿路感染的一线药物还可以用来治疗哪些疾病？",
+   "topic": "尿路感染",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "尿路感染",
+     "阿莫西林",
+     "肺炎"
+    ]
+   ],
+   "gold_answers": [
+    "肺炎"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2d_心房颤动",
+   "dataset": "medical",
+   "template": "T2d",
+   "text": "心房颤动的一线药物还可以用来治疗哪些疾病？",
+   "topic": "心房颤动",
+   "hops": 2,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心房颤动",
+     "华法林",
+     "脑卒中"
+    ]
+   ],
+   "gold_answers": [
+    "脑卒中"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2e_缺铁性贫血",
+   "dataset": "medical",
+   "template": "T2e",
+   "text": "缺铁性贫血的典型检查一般在哪个科室做？",
+   "topic": "缺铁性贫血",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "缺铁性贫血",
+     "血常规",
+     "血液科"
+    ]
+   ],
+   "gold_answers": [
+    "血液科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2e_糖尿病视网膜病变",
+   "dataset": "medical",
+   "template": "T2e",
+   "text": "糖尿病视网膜病变的典型检查一般在哪个科室做？",
+   "topic": "糖尿病视网膜病变",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "糖尿病视网膜病变",
+     "眼底检查",
+     "眼科"
+    ]
+   ],
+   "gold_answers": [
+    "眼科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2e_偏头痛",
+   "dataset": "medical",
+   "template": "T2e",
+   "text": "偏头痛的典型检查一般在哪个科室做？",
+   "topic": "偏头痛",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "偏头痛",
+     "头颅CT",
+     "神经内科"
+    ]
+   ],
+   "gold_answers": [
+    "神经内科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2e_慢性阻塞性肺疾病",
+   "dataset": "medical",
+   "template": "T2e",
+   "text": "慢性阻塞性肺疾病的典型检查一般在哪个科室做？",
+   "topic": "慢性阻塞性肺疾病",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "慢性阻塞性肺疾病",
+     "肺功能检查",
+     "呼吸内科"
+    ],
+    [
+     "慢性阻塞性肺疾病",
+     "胸部X线",
+     "呼吸内科"
+    ]
+   ],
+   "gold_answers": [
+    "呼吸内科"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2e_胃溃疡",
+   "dataset": "medical",
+   "template": "T2e",
+   "text": "胃溃疡的典型检查一般在哪个科室做？",
+   "topic": "胃溃疡",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "胃溃疡",
+     "胃镜",
+     "消化内科"
+    ]
+   ],
+   "gold_answers": [
+    "消化内科"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2e_心房颤动",
+   "dataset": "medical",
+   "template": "T2e",
+   "text": "心房颤动的典型检查一般在哪个科室做？",
+   "topic": "心房颤动",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心房颤动",
+     "心电图",
+     "心内科"
+    ],
+    [
+     "心房颤动",
+     "心脏彩超",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2e_糖尿病",
+   "dataset": "medical",
+   "template": "T2e",
+   "text": "糖尿病的典型检查一般在哪个科室做？",
+   "topic": "糖尿病",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "糖尿病",
+     "空腹血糖",
+     "内分泌科"
+    ],
+    [
+     "糖尿病",
+     "糖化血红蛋白",
+     "内分泌科"
+    ]
+   ],
+   "gold_answers": [
+    "内分泌科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2e_骨质疏松",
+   "dataset": "medical",
+   "template": "T2e",
+   "text": "骨质疏松的典型检查一般在哪个科室做？",
+   "topic": "骨质疏松",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "骨质疏松",
+     "骨密度检测",
+     "内分泌科"
+    ]
+   ],
+   "gold_answers": [
+    "内分泌科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2e_脑卒中",
+   "dataset": "medical",
+   "template": "T2e",
+   "text": "脑卒中的典型检查一般在哪个科室做？",
+   "topic": "脑卒中",
+   "hops": 2,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "脑卒中",
+     "头颅CT",
+     "神经内科"
+    ]
+   ],
+   "gold_answers": [
+    "神经内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2f_腰痛",
+   "dataset": "medical",
+   "template": "T2f",
+   "text": "腰痛是哪种疾病的典型症状？这种疾病常用的一线药物是什么？",
+   "topic": "腰痛",
+   "hops": 2,
+   "answer_type": "药物",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "腰痛",
+     "肾结石",
+     "别嘌醇"
+    ]
+   ],
+   "gold_answers": [
+    "别嘌醇"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2f_怕热多汗",
+   "dataset": "medical",
+   "template": "T2f",
+   "text": "怕热多汗是哪种疾病的典型症状？这种疾病常用的一线药物是什么？",
+   "topic": "怕热多汗",
+   "hops": 2,
+   "answer_type": "药物",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "怕热多汗",
+     "甲状腺功能亢进",
+     "甲巯咪唑"
+    ]
+   ],
+   "gold_answers": [
+    "甲巯咪唑"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2f_手抖",
+   "dataset": "medical",
+   "template": "T2f",
+   "text": "手抖是哪种疾病的典型症状？这种疾病常用的一线药物是什么？",
+   "topic": "手抖",
+   "hops": 2,
+   "answer_type": "药物",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "手抖",
+     "甲状腺功能亢进",
+     "甲巯咪唑"
+    ]
+   ],
+   "gold_answers": [
+    "甲巯咪唑"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2f_打喷嚏",
+   "dataset": "medical",
+   "template": "T2f",
+   "text": "打喷嚏是哪种疾病的典型症状？这种疾病常用的一线药物是什么？",
+   "topic": "打喷嚏",
+   "hops": 2,
+   "answer_type": "药物",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "打喷嚏",
+     "过敏性鼻炎",
+     "氯雷他定"
+    ]
+   ],
+   "gold_answers": [
+    "氯雷他定"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2f_腹胀",
+   "dataset": "medical",
+   "template": "T2f",
+   "text": "腹胀是哪种疾病的典型症状？这种疾病常用的一线药物是什么？",
+   "topic": "腹胀",
+   "hops": 2,
+   "answer_type": "药物",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "腹胀",
+     "胃炎",
+     "奥美拉唑"
+    ]
+   ],
+   "gold_answers": [
+    "奥美拉唑"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2f_眼胀痛",
+   "dataset": "medical",
+   "template": "T2f",
+   "text": "眼胀痛是哪种疾病的典型症状？这种疾病常用的一线药物是什么？",
+   "topic": "眼胀痛",
+   "hops": 2,
+   "answer_type": "药物",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "眼胀痛",
+     "青光眼",
+     "拉坦前列素"
+    ]
+   ],
+   "gold_answers": [
+    "拉坦前列素"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2f_鼻塞流涕",
+   "dataset": "medical",
+   "template": "T2f",
+   "text": "鼻塞流涕是哪种疾病的典型症状？这种疾病常用的一线药物是什么？",
+   "topic": "鼻塞流涕",
+   "hops": 2,
+   "answer_type": "药物",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "鼻塞流涕",
+     "过敏性鼻炎",
+     "氯雷他定"
+    ]
+   ],
+   "gold_answers": [
+    "氯雷他定"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2f_便秘",
+   "dataset": "medical",
+   "template": "T2f",
+   "text": "便秘是哪种疾病的典型症状？这种疾病常用的一线药物是什么？",
+   "topic": "便秘",
+   "hops": 2,
+   "answer_type": "药物",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "便秘",
+     "甲状腺功能减退",
+     "左甲状腺素"
+    ]
+   ],
+   "gold_answers": [
+    "左甲状腺素"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2f_尿频尿急",
+   "dataset": "medical",
+   "template": "T2f",
+   "text": "尿频尿急是哪种疾病的典型症状？这种疾病常用的一线药物是什么？",
+   "topic": "尿频尿急",
+   "hops": 2,
+   "answer_type": "药物",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "尿频尿急",
+     "尿路感染",
+     "阿莫西林"
+    ]
+   ],
+   "gold_answers": [
+    "阿莫西林"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2g_肾结石",
+   "dataset": "medical",
+   "template": "T2g",
+   "text": "肾结石可能并发的疾病有哪些典型症状？",
+   "topic": "肾结石",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型症状",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "肾结石",
+     "尿路感染",
+     "发热"
+    ],
+    [
+     "肾结石",
+     "尿路感染",
+     "尿频尿急"
+    ],
+    [
+     "肾结石",
+     "尿路感染",
+     "血尿"
+    ]
+   ],
+   "gold_answers": [
+    "发热",
+    "尿频尿急",
+    "血尿"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2g_心房颤动",
+   "dataset": "medical",
+   "template": "T2g",
+   "text": "心房颤动可能并发的疾病有哪些典型症状？",
+   "topic": "心房颤动",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型症状",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心房颤动",
+     "脑卒中",
+     "头晕"
+    ],
+    [
+     "心房颤动",
+     "脑卒中",
+     "头痛"
+    ],
+    [
+     "心房颤动",
+     "脑卒中",
+     "视野缺损"
+    ]
+   ],
+   "gold_answers": [
+    "头晕",
+    "头痛",
+    "视野缺损"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2g_冠心病",
+   "dataset": "medical",
+   "template": "T2g",
+   "text": "冠心病可能并发的疾病有哪些典型症状？",
+   "topic": "冠心病",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型症状",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "冠心病",
+     "心力衰竭",
+     "下肢水肿"
+    ],
+    [
+     "冠心病",
+     "心力衰竭",
+     "乏力"
+    ],
+    [
+     "冠心病",
+     "心力衰竭",
+     "呼吸困难"
+    ],
+    [
+     "冠心病",
+     "心力衰竭",
+     "胸闷"
+    ]
+   ],
+   "gold_answers": [
+    "下肢水肿",
+    "乏力",
+    "呼吸困难",
+    "胸闷"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T2g_痛风",
+   "dataset": "medical",
+   "template": "T2g",
+   "text": "痛风可能并发的疾病有哪些典型症状？",
+   "topic": "痛风",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型症状",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "痛风",
+     "慢性肾炎",
+     "下肢水肿"
+    ],
+    [
+     "痛风",
+     "慢性肾炎",
+     "乏力"
+    ],
+    [
+     "痛风",
+     "慢性肾炎",
+     "血尿"
+    ]
+   ],
+   "gold_answers": [
+    "下肢水肿",
+    "乏力",
+    "血尿"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2g_支气管哮喘",
+   "dataset": "medical",
+   "template": "T2g",
+   "text": "支气管哮喘可能并发的疾病有哪些典型症状？",
+   "topic": "支气管哮喘",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型症状",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "支气管哮喘",
+     "慢性阻塞性肺疾病",
+     "呼吸困难"
+    ],
+    [
+     "支气管哮喘",
+     "慢性阻塞性肺疾病",
+     "咳嗽"
+    ],
+    [
+     "支气管哮喘",
+     "慢性阻塞性肺疾病",
+     "咳痰"
+    ]
+   ],
+   "gold_answers": [
+    "呼吸困难",
+    "咳嗽",
+    "咳痰"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T2g_慢性阻塞性肺疾病",
+   "dataset": "medical",
+   "template": "T2g",
+   "text": "慢性阻塞性肺疾病可能并发的疾病有哪些典型症状？",
+   "topic": "慢性阻塞性肺疾病",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型症状",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "下肢水肿"
+    ],
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "乏力"
+    ],
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "呼吸困难"
+    ],
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "胸闷"
+    ]
+   ],
+   "gold_answers": [
+    "下肢水肿",
+    "乏力",
+    "呼吸困难",
+    "胸闷"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2g_类风湿关节炎",
+   "dataset": "medical",
+   "template": "T2g",
+   "text": "类风湿关节炎可能并发的疾病有哪些典型症状？",
+   "topic": "类风湿关节炎",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型症状",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "类风湿关节炎",
+     "骨质疏松",
+     "腰痛"
+    ]
+   ],
+   "gold_answers": [
+    "腰痛"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2g_胃炎",
+   "dataset": "medical",
+   "template": "T2g",
+   "text": "胃炎可能并发的疾病有哪些典型症状？",
+   "topic": "胃炎",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型症状",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "胃炎",
+     "胃溃疡",
+     "上腹痛"
+    ],
+    [
+     "胃炎",
+     "胃溃疡",
+     "反酸烧心"
+    ],
+    [
+     "胃炎",
+     "胃溃疡",
+     "恶心呕吐"
+    ]
+   ],
+   "gold_answers": [
+    "上腹痛",
+    "反酸烧心",
+    "恶心呕吐"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T2g_甲状腺功能亢进",
+   "dataset": "medical",
+   "template": "T2g",
+   "text": "甲状腺功能亢进可能并发的疾病有哪些典型症状？",
+   "topic": "甲状腺功能亢进",
+   "hops": 2,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型症状",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "头晕"
+    ],
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "心悸"
+    ],
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "胸闷"
+    ]
+   ],
+   "gold_answers": [
+    "头晕",
+    "心悸",
+    "胸闷"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3a_糖尿病",
+   "dataset": "medical",
+   "template": "T3a",
+   "text": "糖尿病患者可能并发的疾病，常用的一线药物会引起什么不良反应？",
+   "topic": "糖尿病",
+   "hops": 3,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "糖尿病",
+     "冠心病",
+     "硝酸甘油",
+     "头晕"
+    ],
+    [
+     "糖尿病",
+     "冠心病",
+     "硝酸甘油",
+     "头痛"
+    ],
+    [
+     "糖尿病",
+     "冠心病",
+     "阿司匹林",
+     "上腹痛"
+    ],
+    [
+     "糖尿病",
+     "冠心病",
+     "阿司匹林",
+     "恶心呕吐"
+    ],
+    [
+     "糖尿病",
+     "慢性肾炎",
+     "卡托普利",
+     "咳嗽"
+    ],
+    [
+     "糖尿病",
+     "慢性肾炎",
+     "卡托普利",
+     "头晕"
+    ]
+   ],
+   "gold_answers": [
+    "上腹痛",
+    "咳嗽",
+    "头晕",
+    "头痛",
+    "恶心呕吐"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3a_甲状腺功能亢进",
+   "dataset": "medical",
+   "template": "T3a",
+   "text": "甲状腺功能亢进患者可能并发的疾病，常用的一线药物会引起什么不良反应？",
+   "topic": "甲状腺功能亢进",
+   "hops": 3,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "华法林",
+     "皮疹"
+    ]
+   ],
+   "gold_answers": [
+    "皮疹"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3a_肾结石",
+   "dataset": "medical",
+   "template": "T3a",
+   "text": "肾结石患者可能并发的疾病，常用的一线药物会引起什么不良反应？",
+   "topic": "肾结石",
+   "hops": 3,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "肾结石",
+     "尿路感染",
+     "阿莫西林",
+     "恶心呕吐"
+    ],
+    [
+     "肾结石",
+     "尿路感染",
+     "阿莫西林",
+     "皮疹"
+    ]
+   ],
+   "gold_answers": [
+    "恶心呕吐",
+    "皮疹"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3a_痛风",
+   "dataset": "medical",
+   "template": "T3a",
+   "text": "痛风患者可能并发的疾病，常用的一线药物会引起什么不良反应？",
+   "topic": "痛风",
+   "hops": 3,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "痛风",
+     "慢性肾炎",
+     "卡托普利",
+     "咳嗽"
+    ],
+    [
+     "痛风",
+     "慢性肾炎",
+     "卡托普利",
+     "头晕"
+    ]
+   ],
+   "gold_answers": [
+    "咳嗽",
+    "头晕"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T3a_慢性阻塞性肺疾病",
+   "dataset": "medical",
+   "template": "T3a",
+   "text": "慢性阻塞性肺疾病患者可能并发的疾病，常用的一线药物会引起什么不良反应？",
+   "topic": "慢性阻塞性肺疾病",
+   "hops": 3,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "卡托普利",
+     "咳嗽"
+    ],
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "卡托普利",
+     "头晕"
+    ]
+   ],
+   "gold_answers": [
+    "咳嗽",
+    "头晕"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T3a_冠心病",
+   "dataset": "medical",
+   "template": "T3a",
+   "text": "冠心病患者可能并发的疾病，常用的一线药物会引起什么不良反应？",
+   "topic": "冠心病",
+   "hops": 3,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "冠心病",
+     "心力衰竭",
+     "卡托普利",
+     "咳嗽"
+    ],
+    [
+     "冠心病",
+     "心力衰竭",
+     "卡托普利",
+     "头晕"
+    ]
+   ],
+   "gold_answers": [
+    "咳嗽",
+    "头晕"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3a_心房颤动",
+   "dataset": "medical",
+   "template": "T3a",
+   "text": "心房颤动患者可能并发的疾病，常用的一线药物会引起什么不良反应？",
+   "topic": "心房颤动",
+   "hops": 3,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心房颤动",
+     "脑卒中",
+     "华法林",
+     "皮疹"
+    ],
+    [
+     "心房颤动",
+     "脑卒中",
+     "阿司匹林",
+     "上腹痛"
+    ],
+    [
+     "心房颤动",
+     "脑卒中",
+     "阿司匹林",
+     "恶心呕吐"
+    ]
+   ],
+   "gold_answers": [
+    "上腹痛",
+    "恶心呕吐",
+    "皮疹"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3a_胃炎",
+   "dataset": "medical",
+   "template": "T3a",
+   "text": "胃炎患者可能并发的疾病，常用的一线药物会引起什么不良反应？",
+   "topic": "胃炎",
+   "hops": 3,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "胃炎",
+     "胃溃疡",
+     "奥美拉唑",
+     "头痛"
+    ],
+    [
+     "胃炎",
+     "胃溃疡",
+     "奥美拉唑",
+     "腹泻"
+    ],
+    [
+     "胃炎",
+     "胃溃疡",
+     "枸橼酸铋钾",
+     "便秘"
+    ]
+   ],
+   "gold_answers": [
+    "便秘",
+    "头痛",
+    "腹泻"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3a_支气管哮喘",
+   "dataset": "medical",
+   "template": "T3a",
+   "text": "支气管哮喘患者可能并发的疾病，常用的一线药物会引起什么不良反应？",
+   "topic": "支气管哮喘",
+   "hops": 3,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "支气管哮喘",
+     "慢性阻塞性肺疾病",
+     "沙美特罗替卡松",
+     "心悸"
+    ],
+    [
+     "支气管哮喘",
+     "慢性阻塞性肺疾病",
+     "沙美特罗替卡松",
+     "手抖"
+    ]
+   ],
+   "gold_answers": [
+    "心悸",
+    "手抖"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3b_甲状腺功能亢进",
+   "dataset": "medical",
+   "template": "T3b",
+   "text": "甲状腺功能亢进可能并发的疾病，其典型检查在哪个科室做？",
+   "topic": "甲状腺功能亢进",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "心电图",
+     "心内科"
+    ],
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "心脏彩超",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3b_痛风",
+   "dataset": "medical",
+   "template": "T3b",
+   "text": "痛风可能并发的疾病，其典型检查在哪个科室做？",
+   "topic": "痛风",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "痛风",
+     "慢性肾炎",
+     "24小时尿蛋白定量",
+     "肾内科"
+    ],
+    [
+     "痛风",
+     "慢性肾炎",
+     "尿常规",
+     "肾内科"
+    ],
+    [
+     "痛风",
+     "慢性肾炎",
+     "肾功能检查",
+     "肾内科"
+    ]
+   ],
+   "gold_answers": [
+    "肾内科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3b_肾结石",
+   "dataset": "medical",
+   "template": "T3b",
+   "text": "肾结石可能并发的疾病，其典型检查在哪个科室做？",
+   "topic": "肾结石",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "肾结石",
+     "尿路感染",
+     "尿常规",
+     "肾内科"
+    ]
+   ],
+   "gold_answers": [
+    "肾内科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3b_慢性阻塞性肺疾病",
+   "dataset": "medical",
+   "template": "T3b",
+   "text": "慢性阻塞性肺疾病可能并发的疾病，其典型检查在哪个科室做？",
+   "topic": "慢性阻塞性肺疾病",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "心电图",
+     "心内科"
+    ],
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "心脏彩超",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T3b_类风湿关节炎",
+   "dataset": "medical",
+   "template": "T3b",
+   "text": "类风湿关节炎可能并发的疾病，其典型检查在哪个科室做？",
+   "topic": "类风湿关节炎",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "类风湿关节炎",
+     "骨质疏松",
+     "骨密度检测",
+     "内分泌科"
+    ]
+   ],
+   "gold_answers": [
+    "内分泌科"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T3b_支气管哮喘",
+   "dataset": "medical",
+   "template": "T3b",
+   "text": "支气管哮喘可能并发的疾病，其典型检查在哪个科室做？",
+   "topic": "支气管哮喘",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "支气管哮喘",
+     "慢性阻塞性肺疾病",
+     "肺功能检查",
+     "呼吸内科"
+    ],
+    [
+     "支气管哮喘",
+     "慢性阻塞性肺疾病",
+     "胸部X线",
+     "呼吸内科"
+    ]
+   ],
+   "gold_answers": [
+    "呼吸内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3b_冠心病",
+   "dataset": "medical",
+   "template": "T3b",
+   "text": "冠心病可能并发的疾病，其典型检查在哪个科室做？",
+   "topic": "冠心病",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "冠心病",
+     "心力衰竭",
+     "心电图",
+     "心内科"
+    ],
+    [
+     "冠心病",
+     "心力衰竭",
+     "心脏彩超",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3b_心房颤动",
+   "dataset": "medical",
+   "template": "T3b",
+   "text": "心房颤动可能并发的疾病，其典型检查在哪个科室做？",
+   "topic": "心房颤动",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心房颤动",
+     "脑卒中",
+     "头颅CT",
+     "神经内科"
+    ]
+   ],
+   "gold_answers": [
+    "神经内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3b_胃炎",
+   "dataset": "medical",
+   "template": "T3b",
+   "text": "胃炎可能并发的疾病，其典型检查在哪个科室做？",
+   "topic": "胃炎",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "胃炎",
+     "胃溃疡",
+     "胃镜",
+     "消化内科"
+    ]
+   ],
+   "gold_answers": [
+    "消化内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3c_腰痛",
+   "dataset": "medical",
+   "template": "T3c",
+   "text": "腰痛是哪种疾病的典型症状？这种疾病可能继发的疾病应该挂哪个科？",
+   "topic": "腰痛",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "腰痛",
+     "肾结石",
+     "尿路感染",
+     "肾内科"
+    ]
+   ],
+   "gold_answers": [
+    "肾内科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3c_手抖",
+   "dataset": "medical",
+   "template": "T3c",
+   "text": "手抖是哪种疾病的典型症状？这种疾病可能继发的疾病应该挂哪个科？",
+   "topic": "手抖",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "手抖",
+     "甲状腺功能亢进",
+     "心房颤动",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3c_怕热多汗",
+   "dataset": "medical",
+   "template": "T3c",
+   "text": "怕热多汗是哪种疾病的典型症状？这种疾病可能继发的疾病应该挂哪个科？",
+   "topic": "怕热多汗",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "怕热多汗",
+     "甲状腺功能亢进",
+     "心房颤动",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3c_上腹痛",
+   "dataset": "medical",
+   "template": "T3c",
+   "text": "上腹痛是哪种疾病的典型症状？这种疾病可能继发的疾病应该挂哪个科？",
+   "topic": "上腹痛",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "上腹痛",
+     "胃炎",
+     "胃溃疡",
+     "消化内科"
+    ]
+   ],
+   "gold_answers": [
+    "消化内科"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T3c_晨僵",
+   "dataset": "medical",
+   "template": "T3c",
+   "text": "晨僵是哪种疾病的典型症状？这种疾病可能继发的疾病应该挂哪个科？",
+   "topic": "晨僵",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "晨僵",
+     "类风湿关节炎",
+     "骨质疏松",
+     "内分泌科"
+    ]
+   ],
+   "gold_answers": [
+    "内分泌科"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T3c_腹胀",
+   "dataset": "medical",
+   "template": "T3c",
+   "text": "腹胀是哪种疾病的典型症状？这种疾病可能继发的疾病应该挂哪个科？",
+   "topic": "腹胀",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "腹胀",
+     "胃炎",
+     "胃溃疡",
+     "消化内科"
+    ]
+   ],
+   "gold_answers": [
+    "消化内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3c_咳痰",
+   "dataset": "medical",
+   "template": "T3c",
+   "text": "咳痰是哪种疾病的典型症状？这种疾病可能继发的疾病应该挂哪个科？",
+   "topic": "咳痰",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "咳痰",
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3c_胸痛",
+   "dataset": "medical",
+   "template": "T3c",
+   "text": "胸痛是哪种疾病的典型症状？这种疾病可能继发的疾病应该挂哪个科？",
+   "topic": "胸痛",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "胸痛",
+     "冠心病",
+     "心力衰竭",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3c_血尿",
+   "dataset": "medical",
+   "template": "T3c",
+   "text": "血尿是哪种疾病的典型症状？这种疾病可能继发的疾病应该挂哪个科？",
+   "topic": "血尿",
+   "hops": 3,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "血尿",
+     "肾结石",
+     "尿路感染",
+     "肾内科"
+    ]
+   ],
+   "gold_answers": [
+    "肾内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3d_视野缺损",
+   "dataset": "medical",
+   "template": "T3d",
+   "text": "视野缺损是哪种疾病的典型症状？这种疾病的一线药物还能治疗哪些疾病？",
+   "topic": "视野缺损",
+   "hops": 3,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "视野缺损",
+     "脑卒中",
+     "华法林",
+     "心房颤动"
+    ],
+    [
+     "视野缺损",
+     "脑卒中",
+     "阿司匹林",
+     "冠心病"
+    ]
+   ],
+   "gold_answers": [
+    "冠心病",
+    "心房颤动"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3d_腹胀",
+   "dataset": "medical",
+   "template": "T3d",
+   "text": "腹胀是哪种疾病的典型症状？这种疾病的一线药物还能治疗哪些疾病？",
+   "topic": "腹胀",
+   "hops": 3,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "腹胀",
+     "胃炎",
+     "奥美拉唑",
+     "胃溃疡"
+    ],
+    [
+     "腹胀",
+     "胃炎",
+     "奥美拉唑",
+     "胃食管反流病"
+    ]
+   ],
+   "gold_answers": [
+    "胃溃疡",
+    "胃食管反流病"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3d_下肢水肿",
+   "dataset": "medical",
+   "template": "T3d",
+   "text": "下肢水肿是哪种疾病的典型症状？这种疾病的一线药物还能治疗哪些疾病？",
+   "topic": "下肢水肿",
+   "hops": 3,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "下肢水肿",
+     "心力衰竭",
+     "卡托普利",
+     "高血压"
+    ],
+    [
+     "下肢水肿",
+     "慢性肾炎",
+     "卡托普利",
+     "心力衰竭"
+    ],
+    [
+     "下肢水肿",
+     "慢性肾炎",
+     "卡托普利",
+     "高血压"
+    ]
+   ],
+   "gold_answers": [
+    "心力衰竭",
+    "高血压"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3d_心悸",
+   "dataset": "medical",
+   "template": "T3d",
+   "text": "心悸是哪种疾病的典型症状？这种疾病的一线药物还能治疗哪些疾病？",
+   "topic": "心悸",
+   "hops": 3,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心悸",
+     "冠心病",
+     "阿司匹林",
+     "脑卒中"
+    ],
+    [
+     "心悸",
+     "心房颤动",
+     "华法林",
+     "脑卒中"
+    ],
+    [
+     "心悸",
+     "高血压",
+     "卡托普利",
+     "心力衰竭"
+    ],
+    [
+     "心悸",
+     "高血压",
+     "硝苯地平",
+     "冠心病"
+    ]
+   ],
+   "gold_answers": [
+    "冠心病",
+    "心力衰竭",
+    "脑卒中"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T3d_腰痛",
+   "dataset": "medical",
+   "template": "T3d",
+   "text": "腰痛是哪种疾病的典型症状？这种疾病的一线药物还能治疗哪些疾病？",
+   "topic": "腰痛",
+   "hops": 3,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "腰痛",
+     "肾结石",
+     "别嘌醇",
+     "痛风"
+    ]
+   ],
+   "gold_answers": [
+    "痛风"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T3d_咳痰",
+   "dataset": "medical",
+   "template": "T3d",
+   "text": "咳痰是哪种疾病的典型症状？这种疾病的一线药物还能治疗哪些疾病？",
+   "topic": "咳痰",
+   "hops": 3,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "咳痰",
+     "慢性阻塞性肺疾病",
+     "沙美特罗替卡松",
+     "支气管哮喘"
+    ],
+    [
+     "咳痰",
+     "肺炎",
+     "阿莫西林",
+     "尿路感染"
+    ]
+   ],
+   "gold_answers": [
+    "尿路感染",
+    "支气管哮喘"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3d_尿频尿急",
+   "dataset": "medical",
+   "template": "T3d",
+   "text": "尿频尿急是哪种疾病的典型症状？这种疾病的一线药物还能治疗哪些疾病？",
+   "topic": "尿频尿急",
+   "hops": 3,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "尿频尿急",
+     "尿路感染",
+     "阿莫西林",
+     "肺炎"
+    ]
+   ],
+   "gold_answers": [
+    "肺炎"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3d_发热",
+   "dataset": "medical",
+   "template": "T3d",
+   "text": "发热是哪种疾病的典型症状？这种疾病的一线药物还能治疗哪些疾病？",
+   "topic": "发热",
+   "hops": 3,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "发热",
+     "尿路感染",
+     "阿莫西林",
+     "肺炎"
+    ],
+    [
+     "发热",
+     "肺炎",
+     "阿莫西林",
+     "尿路感染"
+    ]
+   ],
+   "gold_answers": [
+    "尿路感染",
+    "肺炎"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3d_乏力",
+   "dataset": "medical",
+   "template": "T3d",
+   "text": "乏力是哪种疾病的典型症状？这种疾病的一线药物还能治疗哪些疾病？",
+   "topic": "乏力",
+   "hops": 3,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "可用于治疗",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "乏力",
+     "心力衰竭",
+     "卡托普利",
+     "高血压"
+    ],
+    [
+     "乏力",
+     "慢性肾炎",
+     "卡托普利",
+     "心力衰竭"
+    ],
+    [
+     "乏力",
+     "慢性肾炎",
+     "卡托普利",
+     "高血压"
+    ]
+   ],
+   "gold_answers": [
+    "心力衰竭",
+    "高血压"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3e_甲状腺功能亢进",
+   "dataset": "medical",
+   "template": "T3e",
+   "text": "甲状腺功能亢进可能并发的疾病常用的一线药物，对哪种疾病禁用？",
+   "topic": "甲状腺功能亢进",
+   "hops": 3,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "华法林",
+     "胃溃疡"
+    ]
+   ],
+   "gold_answers": [
+    "胃溃疡"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3e_糖尿病",
+   "dataset": "medical",
+   "template": "T3e",
+   "text": "糖尿病可能并发的疾病常用的一线药物，对哪种疾病禁用？",
+   "topic": "糖尿病",
+   "hops": 3,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "糖尿病",
+     "冠心病",
+     "硝酸甘油",
+     "青光眼"
+    ],
+    [
+     "糖尿病",
+     "冠心病",
+     "阿司匹林",
+     "胃溃疡"
+    ]
+   ],
+   "gold_answers": [
+    "胃溃疡",
+    "青光眼"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T3e_心房颤动",
+   "dataset": "medical",
+   "template": "T3e",
+   "text": "心房颤动可能并发的疾病常用的一线药物，对哪种疾病禁用？",
+   "topic": "心房颤动",
+   "hops": 3,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心房颤动",
+     "脑卒中",
+     "华法林",
+     "胃溃疡"
+    ],
+    [
+     "心房颤动",
+     "脑卒中",
+     "阿司匹林",
+     "胃溃疡"
+    ]
+   ],
+   "gold_answers": [
+    "胃溃疡"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3e_高血压",
+   "dataset": "medical",
+   "template": "T3e",
+   "text": "高血压可能并发的疾病常用的一线药物，对哪种疾病禁用？",
+   "topic": "高血压",
+   "hops": 3,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "高血压",
+     "冠心病",
+     "硝酸甘油",
+     "青光眼"
+    ],
+    [
+     "高血压",
+     "冠心病",
+     "阿司匹林",
+     "胃溃疡"
+    ],
+    [
+     "高血压",
+     "脑卒中",
+     "华法林",
+     "胃溃疡"
+    ],
+    [
+     "高血压",
+     "脑卒中",
+     "阿司匹林",
+     "胃溃疡"
+    ]
+   ],
+   "gold_answers": [
+    "胃溃疡",
+    "青光眼"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3f_心房颤动",
+   "dataset": "medical",
+   "template": "T3f",
+   "text": "心房颤动的一线药物对哪种疾病禁用？被禁用疾病的典型检查是什么？",
+   "topic": "心房颤动",
+   "hops": 3,
+   "answer_type": "检查",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心房颤动",
+     "华法林",
+     "胃溃疡",
+     "胃镜"
+    ]
+   ],
+   "gold_answers": [
+    "胃镜"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3f_冠心病",
+   "dataset": "medical",
+   "template": "T3f",
+   "text": "冠心病的一线药物对哪种疾病禁用？被禁用疾病的典型检查是什么？",
+   "topic": "冠心病",
+   "hops": 3,
+   "answer_type": "检查",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "冠心病",
+     "硝酸甘油",
+     "青光眼",
+     "眼压测量"
+    ],
+    [
+     "冠心病",
+     "硝酸甘油",
+     "青光眼",
+     "眼底检查"
+    ],
+    [
+     "冠心病",
+     "阿司匹林",
+     "胃溃疡",
+     "胃镜"
+    ]
+   ],
+   "gold_answers": [
+    "眼压测量",
+    "眼底检查",
+    "胃镜"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T3f_痛风",
+   "dataset": "medical",
+   "template": "T3f",
+   "text": "痛风的一线药物对哪种疾病禁用？被禁用疾病的典型检查是什么？",
+   "topic": "痛风",
+   "hops": 3,
+   "answer_type": "检查",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "痛风",
+     "秋水仙碱",
+     "慢性肾炎",
+     "24小时尿蛋白定量"
+    ],
+    [
+     "痛风",
+     "秋水仙碱",
+     "慢性肾炎",
+     "尿常规"
+    ],
+    [
+     "痛风",
+     "秋水仙碱",
+     "慢性肾炎",
+     "肾功能检查"
+    ]
+   ],
+   "gold_answers": [
+    "24小时尿蛋白定量",
+    "尿常规",
+    "肾功能检查"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T3f_偏头痛",
+   "dataset": "medical",
+   "template": "T3f",
+   "text": "偏头痛的一线药物对哪种疾病禁用？被禁用疾病的典型检查是什么？",
+   "topic": "偏头痛",
+   "hops": 3,
+   "answer_type": "检查",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "偏头痛",
+     "阿司匹林",
+     "胃溃疡",
+     "胃镜"
+    ]
+   ],
+   "gold_answers": [
+    "胃镜"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T3f_脑卒中",
+   "dataset": "medical",
+   "template": "T3f",
+   "text": "脑卒中的一线药物对哪种疾病禁用？被禁用疾病的典型检查是什么？",
+   "topic": "脑卒中",
+   "hops": 3,
+   "answer_type": "检查",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "脑卒中",
+     "华法林",
+     "胃溃疡",
+     "胃镜"
+    ],
+    [
+     "脑卒中",
+     "阿司匹林",
+     "胃溃疡",
+     "胃镜"
+    ]
+   ],
+   "gold_answers": [
+    "胃镜"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3f_支气管哮喘",
+   "dataset": "medical",
+   "template": "T3f",
+   "text": "支气管哮喘的一线药物对哪种疾病禁用？被禁用疾病的典型检查是什么？",
+   "topic": "支气管哮喘",
+   "hops": 3,
+   "answer_type": "检查",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "支气管哮喘",
+     "布地奈德",
+     "肺结核",
+     "痰涂片抗酸染色"
+    ],
+    [
+     "支气管哮喘",
+     "布地奈德",
+     "肺结核",
+     "胸部X线"
+    ]
+   ],
+   "gold_answers": [
+    "痰涂片抗酸染色",
+    "胸部X线"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T3f_糖尿病",
+   "dataset": "medical",
+   "template": "T3f",
+   "text": "糖尿病的一线药物对哪种疾病禁用？被禁用疾病的典型检查是什么？",
+   "topic": "糖尿病",
+   "hops": 3,
+   "answer_type": "检查",
+   "gold_rel_path": [
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "糖尿病",
+     "二甲双胍",
+     "心力衰竭",
+     "心电图"
+    ],
+    [
+     "糖尿病",
+     "二甲双胍",
+     "心力衰竭",
+     "心脏彩超"
+    ]
+   ],
+   "gold_answers": [
+    "心电图",
+    "心脏彩超"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4a_腹胀",
+   "dataset": "medical",
+   "template": "T4a",
+   "text": "腹胀是哪种疾病的典型症状？这种疾病可能并发的疾病常用的一线药物，会引起什么不良反应？",
+   "topic": "腹胀",
+   "hops": 4,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "腹胀",
+     "胃炎",
+     "胃溃疡",
+     "奥美拉唑",
+     "头痛"
+    ],
+    [
+     "腹胀",
+     "胃炎",
+     "胃溃疡",
+     "奥美拉唑",
+     "腹泻"
+    ],
+    [
+     "腹胀",
+     "胃炎",
+     "胃溃疡",
+     "枸橼酸铋钾",
+     "便秘"
+    ]
+   ],
+   "gold_answers": [
+    "便秘",
+    "头痛",
+    "腹泻"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T4a_咳痰",
+   "dataset": "medical",
+   "template": "T4a",
+   "text": "咳痰是哪种疾病的典型症状？这种疾病可能并发的疾病常用的一线药物，会引起什么不良反应？",
+   "topic": "咳痰",
+   "hops": 4,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "咳痰",
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "卡托普利",
+     "咳嗽"
+    ],
+    [
+     "咳痰",
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "卡托普利",
+     "头晕"
+    ]
+   ],
+   "gold_answers": [
+    "咳嗽",
+    "头晕"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T4a_关节肿痛",
+   "dataset": "medical",
+   "template": "T4a",
+   "text": "关节肿痛是哪种疾病的典型症状？这种疾病可能并发的疾病常用的一线药物，会引起什么不良反应？",
+   "topic": "关节肿痛",
+   "hops": 4,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "关节肿痛",
+     "痛风",
+     "慢性肾炎",
+     "卡托普利",
+     "咳嗽"
+    ],
+    [
+     "关节肿痛",
+     "痛风",
+     "慢性肾炎",
+     "卡托普利",
+     "头晕"
+    ]
+   ],
+   "gold_answers": [
+    "咳嗽",
+    "头晕"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T4a_腰痛",
+   "dataset": "medical",
+   "template": "T4a",
+   "text": "腰痛是哪种疾病的典型症状？这种疾病可能并发的疾病常用的一线药物，会引起什么不良反应？",
+   "topic": "腰痛",
+   "hops": 4,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "腰痛",
+     "肾结石",
+     "尿路感染",
+     "阿莫西林",
+     "恶心呕吐"
+    ],
+    [
+     "腰痛",
+     "肾结石",
+     "尿路感染",
+     "阿莫西林",
+     "皮疹"
+    ]
+   ],
+   "gold_answers": [
+    "恶心呕吐",
+    "皮疹"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T4a_血尿",
+   "dataset": "medical",
+   "template": "T4a",
+   "text": "血尿是哪种疾病的典型症状？这种疾病可能并发的疾病常用的一线药物，会引起什么不良反应？",
+   "topic": "血尿",
+   "hops": 4,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "血尿",
+     "肾结石",
+     "尿路感染",
+     "阿莫西林",
+     "恶心呕吐"
+    ],
+    [
+     "血尿",
+     "肾结石",
+     "尿路感染",
+     "阿莫西林",
+     "皮疹"
+    ]
+   ],
+   "gold_answers": [
+    "恶心呕吐",
+    "皮疹"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T4a_怕热多汗",
+   "dataset": "medical",
+   "template": "T4a",
+   "text": "怕热多汗是哪种疾病的典型症状？这种疾病可能并发的疾病常用的一线药物，会引起什么不良反应？",
+   "topic": "怕热多汗",
+   "hops": 4,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "怕热多汗",
+     "甲状腺功能亢进",
+     "心房颤动",
+     "华法林",
+     "皮疹"
+    ]
+   ],
+   "gold_answers": [
+    "皮疹"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4a_上腹痛",
+   "dataset": "medical",
+   "template": "T4a",
+   "text": "上腹痛是哪种疾病的典型症状？这种疾病可能并发的疾病常用的一线药物，会引起什么不良反应？",
+   "topic": "上腹痛",
+   "hops": 4,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "上腹痛",
+     "胃炎",
+     "胃溃疡",
+     "奥美拉唑",
+     "头痛"
+    ],
+    [
+     "上腹痛",
+     "胃炎",
+     "胃溃疡",
+     "奥美拉唑",
+     "腹泻"
+    ],
+    [
+     "上腹痛",
+     "胃炎",
+     "胃溃疡",
+     "枸橼酸铋钾",
+     "便秘"
+    ]
+   ],
+   "gold_answers": [
+    "便秘",
+    "头痛",
+    "腹泻"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4a_胸痛",
+   "dataset": "medical",
+   "template": "T4a",
+   "text": "胸痛是哪种疾病的典型症状？这种疾病可能并发的疾病常用的一线药物，会引起什么不良反应？",
+   "topic": "胸痛",
+   "hops": 4,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "胸痛",
+     "冠心病",
+     "心力衰竭",
+     "卡托普利",
+     "咳嗽"
+    ],
+    [
+     "胸痛",
+     "冠心病",
+     "心力衰竭",
+     "卡托普利",
+     "头晕"
+    ]
+   ],
+   "gold_answers": [
+    "咳嗽",
+    "头晕"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4a_手抖",
+   "dataset": "medical",
+   "template": "T4a",
+   "text": "手抖是哪种疾病的典型症状？这种疾病可能并发的疾病常用的一线药物，会引起什么不良反应？",
+   "topic": "手抖",
+   "hops": 4,
+   "answer_type": "症状",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "副作用",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "手抖",
+     "甲状腺功能亢进",
+     "心房颤动",
+     "华法林",
+     "皮疹"
+    ]
+   ],
+   "gold_answers": [
+    "皮疹"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4b_心房颤动",
+   "dataset": "medical",
+   "template": "T4b",
+   "text": "心房颤动可能并发的疾病常用的一线药物，对哪种疾病禁用？被禁用疾病需要做什么检查？",
+   "topic": "心房颤动",
+   "hops": 4,
+   "answer_type": "检查",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心房颤动",
+     "脑卒中",
+     "华法林",
+     "胃溃疡",
+     "胃镜"
+    ],
+    [
+     "心房颤动",
+     "脑卒中",
+     "阿司匹林",
+     "胃溃疡",
+     "胃镜"
+    ]
+   ],
+   "gold_answers": [
+    "胃镜"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T4b_甲状腺功能亢进",
+   "dataset": "medical",
+   "template": "T4b",
+   "text": "甲状腺功能亢进可能并发的疾病常用的一线药物，对哪种疾病禁用？被禁用疾病需要做什么检查？",
+   "topic": "甲状腺功能亢进",
+   "hops": 4,
+   "answer_type": "检查",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "华法林",
+     "胃溃疡",
+     "胃镜"
+    ]
+   ],
+   "gold_answers": [
+    "胃镜"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T4b_高血压",
+   "dataset": "medical",
+   "template": "T4b",
+   "text": "高血压可能并发的疾病常用的一线药物，对哪种疾病禁用？被禁用疾病需要做什么检查？",
+   "topic": "高血压",
+   "hops": 4,
+   "answer_type": "检查",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "高血压",
+     "冠心病",
+     "硝酸甘油",
+     "青光眼",
+     "眼压测量"
+    ],
+    [
+     "高血压",
+     "冠心病",
+     "硝酸甘油",
+     "青光眼",
+     "眼底检查"
+    ],
+    [
+     "高血压",
+     "冠心病",
+     "阿司匹林",
+     "胃溃疡",
+     "胃镜"
+    ],
+    [
+     "高血压",
+     "脑卒中",
+     "华法林",
+     "胃溃疡",
+     "胃镜"
+    ],
+    [
+     "高血压",
+     "脑卒中",
+     "阿司匹林",
+     "胃溃疡",
+     "胃镜"
+    ]
+   ],
+   "gold_answers": [
+    "眼压测量",
+    "眼底检查",
+    "胃镜"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4b_糖尿病",
+   "dataset": "medical",
+   "template": "T4b",
+   "text": "糖尿病可能并发的疾病常用的一线药物，对哪种疾病禁用？被禁用疾病需要做什么检查？",
+   "topic": "糖尿病",
+   "hops": 4,
+   "answer_type": "检查",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "糖尿病",
+     "冠心病",
+     "硝酸甘油",
+     "青光眼",
+     "眼压测量"
+    ],
+    [
+     "糖尿病",
+     "冠心病",
+     "硝酸甘油",
+     "青光眼",
+     "眼底检查"
+    ],
+    [
+     "糖尿病",
+     "冠心病",
+     "阿司匹林",
+     "胃溃疡",
+     "胃镜"
+    ]
+   ],
+   "gold_answers": [
+    "眼压测量",
+    "眼底检查",
+    "胃镜"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4c_多饮多尿",
+   "dataset": "medical",
+   "template": "T4c",
+   "text": "多饮多尿是哪种疾病的典型症状？这种疾病的一线药物对哪种疾病禁用？被禁用的疾病应该挂哪个科？",
+   "topic": "多饮多尿",
+   "hops": 4,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "多饮多尿",
+     "糖尿病",
+     "二甲双胍",
+     "心力衰竭",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T4c_恶心呕吐",
+   "dataset": "medical",
+   "template": "T4c",
+   "text": "恶心呕吐是哪种疾病的典型症状？这种疾病的一线药物对哪种疾病禁用？被禁用的疾病应该挂哪个科？",
+   "topic": "恶心呕吐",
+   "hops": 4,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "恶心呕吐",
+     "偏头痛",
+     "阿司匹林",
+     "胃溃疡",
+     "消化内科"
+    ]
+   ],
+   "gold_answers": [
+    "消化内科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T4c_视野缺损",
+   "dataset": "medical",
+   "template": "T4c",
+   "text": "视野缺损是哪种疾病的典型症状？这种疾病的一线药物对哪种疾病禁用？被禁用的疾病应该挂哪个科？",
+   "topic": "视野缺损",
+   "hops": 4,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "视野缺损",
+     "脑卒中",
+     "华法林",
+     "胃溃疡",
+     "消化内科"
+    ],
+    [
+     "视野缺损",
+     "脑卒中",
+     "阿司匹林",
+     "胃溃疡",
+     "消化内科"
+    ]
+   ],
+   "gold_answers": [
+    "消化内科"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T4c_头晕",
+   "dataset": "medical",
+   "template": "T4c",
+   "text": "头晕是哪种疾病的典型症状？这种疾病的一线药物对哪种疾病禁用？被禁用的疾病应该挂哪个科？",
+   "topic": "头晕",
+   "hops": 4,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "头晕",
+     "心房颤动",
+     "华法林",
+     "胃溃疡",
+     "消化内科"
+    ],
+    [
+     "头晕",
+     "脑卒中",
+     "华法林",
+     "胃溃疡",
+     "消化内科"
+    ],
+    [
+     "头晕",
+     "脑卒中",
+     "阿司匹林",
+     "胃溃疡",
+     "消化内科"
+    ]
+   ],
+   "gold_answers": [
+    "消化内科"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T4c_乏力",
+   "dataset": "medical",
+   "template": "T4c",
+   "text": "乏力是哪种疾病的典型症状？这种疾病的一线药物对哪种疾病禁用？被禁用的疾病应该挂哪个科？",
+   "topic": "乏力",
+   "hops": 4,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "乏力",
+     "糖尿病",
+     "二甲双胍",
+     "心力衰竭",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T4c_头痛",
+   "dataset": "medical",
+   "template": "T4c",
+   "text": "头痛是哪种疾病的典型症状？这种疾病的一线药物对哪种疾病禁用？被禁用的疾病应该挂哪个科？",
+   "topic": "头痛",
+   "hops": 4,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "头痛",
+     "偏头痛",
+     "阿司匹林",
+     "胃溃疡",
+     "消化内科"
+    ],
+    [
+     "头痛",
+     "脑卒中",
+     "华法林",
+     "胃溃疡",
+     "消化内科"
+    ],
+    [
+     "头痛",
+     "脑卒中",
+     "阿司匹林",
+     "胃溃疡",
+     "消化内科"
+    ]
+   ],
+   "gold_answers": [
+    "消化内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4c_体重下降",
+   "dataset": "medical",
+   "template": "T4c",
+   "text": "体重下降是哪种疾病的典型症状？这种疾病的一线药物对哪种疾病禁用？被禁用的疾病应该挂哪个科？",
+   "topic": "体重下降",
+   "hops": 4,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "体重下降",
+     "糖尿病",
+     "二甲双胍",
+     "心力衰竭",
+     "心内科"
+    ]
+   ],
+   "gold_answers": [
+    "心内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4c_呼吸困难",
+   "dataset": "medical",
+   "template": "T4c",
+   "text": "呼吸困难是哪种疾病的典型症状？这种疾病的一线药物对哪种疾病禁用？被禁用的疾病应该挂哪个科？",
+   "topic": "呼吸困难",
+   "hops": 4,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "呼吸困难",
+     "支气管哮喘",
+     "布地奈德",
+     "肺结核",
+     "感染科"
+    ]
+   ],
+   "gold_answers": [
+    "感染科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4c_关节肿痛",
+   "dataset": "medical",
+   "template": "T4c",
+   "text": "关节肿痛是哪种疾病的典型症状？这种疾病的一线药物对哪种疾病禁用？被禁用的疾病应该挂哪个科？",
+   "topic": "关节肿痛",
+   "hops": 4,
+   "answer_type": "科室",
+   "gold_rel_path": [
+    [
+     "典型症状",
+     "-"
+    ],
+    [
+     "一线药物",
+     "+"
+    ],
+    [
+     "用药禁忌",
+     "+"
+    ],
+    [
+     "所属科室",
+     "+"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "关节肿痛",
+     "痛风",
+     "秋水仙碱",
+     "慢性肾炎",
+     "肾内科"
+    ]
+   ],
+   "gold_answers": [
+    "肾内科"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4d_胃炎",
+   "dataset": "medical",
+   "template": "T4d",
+   "text": "胃炎可能并发的疾病，其典型检查在哪个科室做？这个科室还负责诊治哪些疾病？",
+   "topic": "胃炎",
+   "hops": 4,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ],
+    [
+     "所属科室",
+     "-"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "胃炎",
+     "胃溃疡",
+     "胃镜",
+     "消化内科",
+     "胃食管反流病"
+    ]
+   ],
+   "gold_answers": [
+    "胃食管反流病"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T4d_慢性阻塞性肺疾病",
+   "dataset": "medical",
+   "template": "T4d",
+   "text": "慢性阻塞性肺疾病可能并发的疾病，其典型检查在哪个科室做？这个科室还负责诊治哪些疾病？",
+   "topic": "慢性阻塞性肺疾病",
+   "hops": 4,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ],
+    [
+     "所属科室",
+     "-"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "心电图",
+     "心内科",
+     "冠心病"
+    ],
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "心电图",
+     "心内科",
+     "心房颤动"
+    ],
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "心电图",
+     "心内科",
+     "高血压"
+    ],
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "心脏彩超",
+     "心内科",
+     "冠心病"
+    ],
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "心脏彩超",
+     "心内科",
+     "心房颤动"
+    ],
+    [
+     "慢性阻塞性肺疾病",
+     "心力衰竭",
+     "心脏彩超",
+     "心内科",
+     "高血压"
+    ]
+   ],
+   "gold_answers": [
+    "冠心病",
+    "心房颤动",
+    "高血压"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T4d_痛风",
+   "dataset": "medical",
+   "template": "T4d",
+   "text": "痛风可能并发的疾病，其典型检查在哪个科室做？这个科室还负责诊治哪些疾病？",
+   "topic": "痛风",
+   "hops": 4,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ],
+    [
+     "所属科室",
+     "-"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "痛风",
+     "慢性肾炎",
+     "24小时尿蛋白定量",
+     "肾内科",
+     "尿路感染"
+    ],
+    [
+     "痛风",
+     "慢性肾炎",
+     "尿常规",
+     "肾内科",
+     "尿路感染"
+    ],
+    [
+     "痛风",
+     "慢性肾炎",
+     "肾功能检查",
+     "肾内科",
+     "尿路感染"
+    ]
+   ],
+   "gold_answers": [
+    "尿路感染"
+   ],
+   "path_rule": "simple",
+   "split": "train"
+  },
+  {
+   "id": "medical:T4d_类风湿关节炎",
+   "dataset": "medical",
+   "template": "T4d",
+   "text": "类风湿关节炎可能并发的疾病，其典型检查在哪个科室做？这个科室还负责诊治哪些疾病？",
+   "topic": "类风湿关节炎",
+   "hops": 4,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ],
+    [
+     "所属科室",
+     "-"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "类风湿关节炎",
+     "骨质疏松",
+     "骨密度检测",
+     "内分泌科",
+     "甲状腺功能亢进"
+    ],
+    [
+     "类风湿关节炎",
+     "骨质疏松",
+     "骨密度检测",
+     "内分泌科",
+     "甲状腺功能减退"
+    ],
+    [
+     "类风湿关节炎",
+     "骨质疏松",
+     "骨密度检测",
+     "内分泌科",
+     "糖尿病"
+    ]
+   ],
+   "gold_answers": [
+    "甲状腺功能亢进",
+    "甲状腺功能减退",
+    "糖尿病"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T4d_冠心病",
+   "dataset": "medical",
+   "template": "T4d",
+   "text": "冠心病可能并发的疾病，其典型检查在哪个科室做？这个科室还负责诊治哪些疾病？",
+   "topic": "冠心病",
+   "hops": 4,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ],
+    [
+     "所属科室",
+     "-"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "冠心病",
+     "心力衰竭",
+     "心电图",
+     "心内科",
+     "心房颤动"
+    ],
+    [
+     "冠心病",
+     "心力衰竭",
+     "心电图",
+     "心内科",
+     "高血压"
+    ],
+    [
+     "冠心病",
+     "心力衰竭",
+     "心脏彩超",
+     "心内科",
+     "心房颤动"
+    ],
+    [
+     "冠心病",
+     "心力衰竭",
+     "心脏彩超",
+     "心内科",
+     "高血压"
+    ]
+   ],
+   "gold_answers": [
+    "心房颤动",
+    "高血压"
+   ],
+   "path_rule": "simple",
+   "split": "val"
+  },
+  {
+   "id": "medical:T4d_支气管哮喘",
+   "dataset": "medical",
+   "template": "T4d",
+   "text": "支气管哮喘可能并发的疾病，其典型检查在哪个科室做？这个科室还负责诊治哪些疾病？",
+   "topic": "支气管哮喘",
+   "hops": 4,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ],
+    [
+     "所属科室",
+     "-"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "支气管哮喘",
+     "慢性阻塞性肺疾病",
+     "肺功能检查",
+     "呼吸内科",
+     "肺炎"
+    ],
+    [
+     "支气管哮喘",
+     "慢性阻塞性肺疾病",
+     "胸部X线",
+     "呼吸内科",
+     "肺炎"
+    ]
+   ],
+   "gold_answers": [
+    "肺炎"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4d_肾结石",
+   "dataset": "medical",
+   "template": "T4d",
+   "text": "肾结石可能并发的疾病，其典型检查在哪个科室做？这个科室还负责诊治哪些疾病？",
+   "topic": "肾结石",
+   "hops": 4,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ],
+    [
+     "所属科室",
+     "-"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "肾结石",
+     "尿路感染",
+     "尿常规",
+     "肾内科",
+     "慢性肾炎"
+    ]
+   ],
+   "gold_answers": [
+    "慢性肾炎"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4d_心房颤动",
+   "dataset": "medical",
+   "template": "T4d",
+   "text": "心房颤动可能并发的疾病，其典型检查在哪个科室做？这个科室还负责诊治哪些疾病？",
+   "topic": "心房颤动",
+   "hops": 4,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ],
+    [
+     "所属科室",
+     "-"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "心房颤动",
+     "脑卒中",
+     "头颅CT",
+     "神经内科",
+     "偏头痛"
+    ]
+   ],
+   "gold_answers": [
+    "偏头痛"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  },
+  {
+   "id": "medical:T4d_甲状腺功能亢进",
+   "dataset": "medical",
+   "template": "T4d",
+   "text": "甲状腺功能亢进可能并发的疾病，其典型检查在哪个科室做？这个科室还负责诊治哪些疾病？",
+   "topic": "甲状腺功能亢进",
+   "hops": 4,
+   "answer_type": "疾病",
+   "gold_rel_path": [
+    [
+     "并发",
+     "+"
+    ],
+    [
+     "典型检查",
+     "+"
+    ],
+    [
+     "检查归属科室",
+     "+"
+    ],
+    [
+     "所属科室",
+     "-"
+    ]
+   ],
+   "gold_paths": [
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "心电图",
+     "心内科",
+     "冠心病"
+    ],
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "心电图",
+     "心内科",
+     "心力衰竭"
+    ],
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "心电图",
+     "心内科",
+     "高血压"
+    ],
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "心脏彩超",
+     "心内科",
+     "冠心病"
+    ],
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "心脏彩超",
+     "心内科",
+     "心力衰竭"
+    ],
+    [
+     "甲状腺功能亢进",
+     "心房颤动",
+     "心脏彩超",
+     "心内科",
+     "高血压"
+    ]
+   ],
+   "gold_answers": [
+    "冠心病",
+    "心力衰竭",
+    "高血压"
+   ],
+   "path_rule": "simple",
+   "split": "test"
+  }
+ ]
+}

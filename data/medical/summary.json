@@ -1,0 +1,65 @@
+{
+  "kg": {
+    "n_entities": 140,
+    "n_triples": 339,
+    "n_relations": 10,
+    "entities_by_type": {
+      "检查": 25,
+      "疾病": 28,
+      "病因": 14,
+      "症状": 37,
+      "科室": 13,
+      "药物": 23
+    },
+    "triples_by_relation": {
+      "一线药物": 33,
+      "典型检查": 40,
+      "典型症状": 80,
+      "副作用": 36,
+      "可用于治疗": 32,
+      "并发": 15,
+      "所属科室": 28,
+      "检查归属科室": 25,
+      "用药禁忌": 6,
+      "病因": 44
+    },
+    "type_conflicts": 0
+  },
+  "n_questions": 139,
+  "by_split": {
+    "test": 62,
+    "train": 45,
+    "val": 32
+  },
+  "by_split_hop": {
+    "test_2hop": 27,
+    "test_3hop": 21,
+    "test_4hop": 14,
+    "train_2hop": 20,
+    "train_3hop": 15,
+    "train_4hop": 10,
+    "val_2hop": 14,
+    "val_3hop": 11,
+    "val_4hop": 7
+  },
+  "by_template": {
+    "T2a": 9,
+    "T2b": 9,
+    "T2c": 7,
+    "T2d": 9,
+    "T2e": 9,
+    "T2f": 9,
+    "T2g": 9,
+    "T3a": 9,
+    "T3b": 9,
+    "T3c": 9,
+    "T3d": 9,
+    "T3e": 4,
+    "T3f": 7,
+    "T4a": 9,
+    "T4b": 4,
+    "T4c": 9,
+    "T4d": 9
+  },
+  "n_multi_answer": 48
+}

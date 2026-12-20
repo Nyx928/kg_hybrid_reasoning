@@ -1,0 +1,476 @@
+{
+  "kb": {
+    "n_entities": 43234,
+    "n_triples": 134741,
+    "n_relations": 9,
+    "entities_by_type": {
+      "genre": 23,
+      "language": 97,
+      "movie": 16402,
+      "person": 21715,
+      "rating": 3,
+      "tag": 4887,
+      "votes": 3,
+      "year": 104
+    },
+    "triples_by_relation": {
+      "directed_by": 15966,
+      "has_genre": 15895,
+      "has_imdb_rating": 328,
+      "has_imdb_votes": 122,
+      "has_tags": 28944,
+      "in_language": 3482,
+      "release_year": 16726,
+      "starred_actors": 33735,
+      "written_by": 19543
+    },
+    "type_conflicts": 266
+  },
+  "kb_bad_lines": 0,
+  "official_counts": {
+    "1-hop_train": 96106,
+    "1-hop_val": 9992,
+    "1-hop_test": 9947,
+    "2-hop_train": 118980,
+    "2-hop_val": 14872,
+    "2-hop_test": 14872,
+    "3-hop_train": 114196,
+    "3-hop_val": 14274,
+    "3-hop_test": 14274
+  },
+  "line_counts_ok": true,
+  "sample_seed": 20261220,
+  "sample_sizes": {
+    "train": 150,
+    "val": 100,
+    "test": 200
+  },
+  "per_hop": {
+    "1-hop": {
+      "train": {
+        "n_file": 96106,
+        "n_resolved": 96106,
+        "dropped": {
+          "topic_missing": 0,
+          "answer_missing": 0,
+          "bad_qtype": 0
+        },
+        "line_counts_ok": true,
+        "n_sampled": 150,
+        "n_qtypes_in_sample": 11,
+        "chain_consistent_in_sample": 143,
+        "chain_mismatch_examples": [
+          {
+            "text": "which topics is [A Nightmare on Elm Street] about",
+            "gold": [
+              "dreams",
+              "franchise",
+              "freddy krueger",
+              "horror",
+              "johnny depp",
+              "robert englund",
+              "slasher",
+              "wes craven"
+            ],
+            "chain": [
+              "dreams",
+              "franchise",
+              "freddy krueger",
+              "horror",
+              "jackie earle haley",
+              "johnny depp",
+              "kyle gallner",
+              "nightmare",
+              "remake",
+              "robert englund",
+              "slasher",
+              "wes craven"
+            ]
+          },
+          {
+            "text": "what was the release year of the movie [Carrie]",
+            "gold": [
+              "1976"
+            ],
+            "chain": [
+              "1952",
+              "1976",
+              "2013"
+            ]
+          },
+          {
+            "text": "[The Verdict], when was it released",
+            "gold": [
+              "1946"
+            ],
+            "chain": [
+              "1946",
+              "1982"
+            ]
+          },
+          {
+            "text": "when was the film [A Midsummer Night's Dream] released",
+            "gold": [
+              "1968"
+            ],
+            "chain": [
+              "1935",
+              "1968",
+              "1999"
+            ]
+          },
+          {
+            "text": "the movie [King Solomon's Mines] starred who",
+            "gold": [
+              "Deborah Kerr",
+              "Richard Carlson",
+              "Stewart Granger"
+            ],
+            "chain": [
+              "Alison Doody",
+              "Anna Lee",
+              "Cedric Hardwicke",
+              "Deborah Kerr",
+              "Herbert Lom",
+              "Patrick Swayze",
+              "Paul Robeson",
+              "Richard Carlson",
+              "Richard Chamberlain",
+              "Roland Young",
+              "Sharon Stone",
+              "Stewart Granger"
+            ]
+          }
+        ],
+        "lexicon_covers_all_gold_relations": 143,
+        "chain_consistency_probe": {
+          "n": 300,
+          "ok": 283
+        },
+        "gold_level_size_median": {
+          "0": 1.0,
+          "1": 1.0
+        },
+        "topic_degree_median": 7.0
+      },
+      "val": {
+        "n_file": 9992,
+        "n_resolved": 9992,
+        "dropped": {
+          "topic_missing": 0,
+          "answer_missing": 0,
+          "bad_qtype": 0
+        },
+        "line_counts_ok": true,
+        "n_sampled": 100,
+        "n_qtypes_in_sample": 11,
+        "chain_consistent_in_sample": 92,
+        "chain_mismatch_examples": [
+          {
+            "text": "who is the director that directed [Planet of the Apes]",
+            "gold": [
+              "Franklin J. Schaffner"
+            ],
+            "chain": [
+              "Franklin J. Schaffner",
+              "Tim Burton"
+            ]
+          },
+          {
+            "text": "what type of film is [Safe]",
+            "gold": [
+              "Crime",
+              "Thriller"
+            ],
+            "chain": [
+              "Crime",
+              "Drama",
+              "Thriller"
+            ]
+          },
+          {
+            "text": "what genre of film is [Ski Patrol]",
+            "gold": [
+              "War"
+            ],
+            "chain": [
+              "Comedy",
+              "War"
+            ]
+          },
+          {
+            "text": "[Anna Karenina] is a film written by this person",
+            "gold": [
+              "Bernard Rose",
+              "Leo Tolstoy"
+            ],
+            "chain": [
+              "Bernard Rose",
+              "Leo Tolstoy",
+              "Tom Stoppard"
+            ]
+          },
+          {
+            "text": "who was the writer of [The Body]",
+            "gold": [
+              "Richard Sapir"
+            ],
+            "chain": [
+              "Oriol Paulo",
+              "Richard Sapir"
+            ]
+          }
+        ],
+        "lexicon_covers_all_gold_relations": 93,
+        "chain_consistency_probe": {
+          "n": 300,
+          "ok": 277
+        },
+        "gold_level_size_median": {
+          "0": 1.0,
+          "1": 1.0
+        },
+        "topic_degree_median": 6.0
+      },
+      "test": {
+        "n_file": 9947,
+        "n_resolved": 9947,
+        "dropped": {
+          "topic_missing": 0,
+          "answer_missing": 0,
+          "bad_qtype": 0
+        },
+        "line_counts_ok": true,
+        "n_sampled": 200,
+        "n_qtypes_in_sample": 11,
+        "chain_consistent_in_sample": 192,
+        "chain_mismatch_examples": [
+          {
+            "text": "who's the director of [Lolita]",
+            "gold": [
+              "Stanley Kubrick"
+            ],
+            "chain": [
+              "Adrian Lyne",
+              "Stanley Kubrick"
+            ]
+          },
+          {
+            "text": "what is the genre of [Boy Meets Girl]",
+            "gold": [
+              "Drama",
+              "Romance"
+            ],
+            "chain": [
+              "Comedy",
+              "Drama",
+              "Romance"
+            ]
+          },
+          {
+            "text": "what is the primary language in the film [Godzilla]",
+            "gold": [
+              "Japanese"
+            ],
+            "chain": [
+              "French",
+              "Japanese"
+            ]
+          },
+          {
+            "text": "what language is [Hamlet] in",
+            "gold": [
+              "English"
+            ],
+            "chain": [
+              "English",
+              "Russian"
+            ]
+          },
+          {
+            "text": "can you give a few words describing what [Dr. Jekyll and Mr. Hyde] is about",
+            "gold": [
+              "bd-r",
+              "robert louis stevenson"
+            ],
+            "chain": [
+              "bd-r",
+              "fredric march",
+              "ingrid bergman",
+              "robert louis stevenson",
+              "rouben mamoulian"
+            ]
+          }
+        ],
+        "lexicon_covers_all_gold_relations": 187,
+        "chain_consistency_probe": {
+          "n": 300,
+          "ok": 286
+        },
+        "gold_level_size_median": {
+          "0": 1.0,
+          "1": 1.0
+        },
+        "topic_degree_median": 7.0
+      }
+    },
+    "2-hop": {
+      "train": {
+        "n_file": 118980,
+        "n_resolved": 118980,
+        "dropped": {
+          "topic_missing": 0,
+          "answer_missing": 0,
+          "bad_qtype": 0
+        },
+        "line_counts_ok": true,
+        "n_sampled": 150,
+        "n_qtypes_in_sample": 21,
+        "chain_consistent_in_sample": 150,
+        "chain_mismatch_examples": [],
+        "lexicon_covers_all_gold_relations": 149,
+        "chain_consistency_probe": {
+          "n": 300,
+          "ok": 298
+        },
+        "gold_level_size_median": {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 2.0
+        },
+        "topic_degree_median": 3.0
+      },
+      "val": {
+        "n_file": 14872,
+        "n_resolved": 14872,
+        "dropped": {
+          "topic_missing": 0,
+          "answer_missing": 0,
+          "bad_qtype": 0
+        },
+        "line_counts_ok": true,
+        "n_sampled": 100,
+        "n_qtypes_in_sample": 21,
+        "chain_consistent_in_sample": 100,
+        "chain_mismatch_examples": [],
+        "lexicon_covers_all_gold_relations": 100,
+        "chain_consistency_probe": {
+          "n": 300,
+          "ok": 300
+        },
+        "gold_level_size_median": {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 2.0
+        },
+        "topic_degree_median": 2.5
+      },
+      "test": {
+        "n_file": 14872,
+        "n_resolved": 14872,
+        "dropped": {
+          "topic_missing": 0,
+          "answer_missing": 0,
+          "bad_qtype": 0
+        },
+        "line_counts_ok": true,
+        "n_sampled": 200,
+        "n_qtypes_in_sample": 21,
+        "chain_consistent_in_sample": 200,
+        "chain_mismatch_examples": [],
+        "lexicon_covers_all_gold_relations": 199,
+        "chain_consistency_probe": {
+          "n": 300,
+          "ok": 300
+        },
+        "gold_level_size_median": {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 2.0
+        },
+        "topic_degree_median": 3.0
+      }
+    },
+    "3-hop": {
+      "train": {
+        "n_file": 114196,
+        "n_resolved": 114196,
+        "dropped": {
+          "topic_missing": 0,
+          "answer_missing": 0,
+          "bad_qtype": 0
+        },
+        "line_counts_ok": true,
+        "n_sampled": 150,
+        "n_qtypes_in_sample": 15,
+        "chain_consistent_in_sample": 150,
+        "chain_mismatch_examples": [],
+        "lexicon_covers_all_gold_relations": 150,
+        "chain_consistency_probe": {
+          "n": 300,
+          "ok": 300
+        },
+        "gold_level_size_median": {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 9.0,
+          "3": 6.0
+        },
+        "topic_degree_median": 8.0
+      },
+      "val": {
+        "n_file": 14274,
+        "n_resolved": 14274,
+        "dropped": {
+          "topic_missing": 0,
+          "answer_missing": 0,
+          "bad_qtype": 0
+        },
+        "line_counts_ok": true,
+        "n_sampled": 100,
+        "n_qtypes_in_sample": 15,
+        "chain_consistent_in_sample": 100,
+        "chain_mismatch_examples": [],
+        "lexicon_covers_all_gold_relations": 100,
+        "chain_consistency_probe": {
+          "n": 300,
+          "ok": 300
+        },
+        "gold_level_size_median": {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 9.0,
+          "3": 6.5
+        },
+        "topic_degree_median": 8.0
+      },
+      "test": {
+        "n_file": 14274,
+        "n_resolved": 14274,
+        "dropped": {
+          "topic_missing": 0,
+          "answer_missing": 0,
+          "bad_qtype": 0
+        },
+        "line_counts_ok": true,
+        "n_sampled": 200,
+        "n_qtypes_in_sample": 15,
+        "chain_consistent_in_sample": 200,
+        "chain_mismatch_examples": [],
+        "lexicon_covers_all_gold_relations": 200,
+        "chain_consistency_probe": {
+          "n": 300,
+          "ok": 300
+        },
+        "gold_level_size_median": {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 10.0,
+          "3": 6.0
+        },
+        "topic_degree_median": 8.0
+      }
+    }
+  },
+  "n_sampled_total": 1350
+}

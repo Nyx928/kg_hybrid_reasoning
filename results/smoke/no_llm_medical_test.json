@@ -1,0 +1,5313 @@
+{
+ "dataset": "medical",
+ "split": "test",
+ "n": 62,
+ "budget": 3000,
+ "mcts_iters": 100,
+ "theta": {
+  "rel_sim": 0.8,
+  "dist": -1.0,
+  "mention": 0.6,
+  "hub": 0.4,
+  "reverse": -0.4,
+  "repeat": -0.9,
+  "llm": 0.0,
+  "contrast": 0.0
+ },
+ "BFS": {
+  "agg": {
+   "n": 62,
+   "accuracy": 0.532258064516129,
+   "avg_expanded": 47.54838709677419,
+   "avg_steps": 2.7903225806451615,
+   "redundant_ratio": 0.8144401666567194,
+   "not_found": 0,
+   "avg_time_s": 0.00019838709677419354
+  },
+  "by_hop": {
+   "2": {
+    "n": 27,
+    "accuracy": 0.7407407407407407,
+    "avg_expanded": 12.555555555555555
+   },
+   "3": {
+    "n": 21,
+    "accuracy": 0.47619047619047616,
+    "avg_expanded": 48.523809523809526
+   },
+   "4": {
+    "n": 14,
+    "accuracy": 0.21428571428571427,
+    "avg_expanded": 113.57142857142857
+   }
+  },
+  "rows": [
+   {
+    "qid": "medical:T2a_肺炎",
+    "hops": 2,
+    "found": true,
+    "answer": "恶心呕吐",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "副作用",
+      "+",
+      "恶心呕吐"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 22,
+    "redundant": 0.7272727272727273,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2a_心房颤动",
+    "hops": 2,
+    "found": true,
+    "answer": "皮疹",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "副作用",
+      "+",
+      "皮疹"
+     ]
+    ],
+    "expanded": 13,
+    "generated": 50,
+    "redundant": 0.7692307692307692,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2a_肺结核",
+    "hops": 2,
+    "found": true,
+    "answer": "恶心呕吐",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "利福平"
+     ],
+     [
+      "副作用",
+      "+",
+      "恶心呕吐"
+     ]
+    ],
+    "expanded": 13,
+    "generated": 32,
+    "redundant": 0.6923076923076923,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2a_胃炎",
+    "hops": 2,
+    "found": true,
+    "answer": "头痛",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "奥美拉唑"
+     ],
+     [
+      "副作用",
+      "+",
+      "头痛"
+     ]
+    ],
+    "expanded": 15,
+    "generated": 42,
+    "redundant": 0.8,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2b_痛风",
+    "hops": 2,
+    "found": true,
+    "answer": "风湿免疫科",
+    "correct": false,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "血尿酸检测"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "风湿免疫科"
+     ]
+    ],
+    "expanded": 16,
+    "generated": 36,
+    "redundant": 0.875,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2b_支气管哮喘",
+    "hops": 2,
+    "found": true,
+    "answer": "呼吸内科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "肺功能检查"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "呼吸内科"
+     ]
+    ],
+    "expanded": 17,
+    "generated": 39,
+    "redundant": 0.8235294117647058,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2b_肾结石",
+    "hops": 2,
+    "found": true,
+    "answer": "肾内科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "尿常规"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "肾内科"
+     ]
+    ],
+    "expanded": 16,
+    "generated": 35,
+    "redundant": 0.8125,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2b_冠心病",
+    "hops": 2,
+    "found": true,
+    "answer": "心内科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "冠脉造影"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 25,
+    "generated": 64,
+    "redundant": 0.88,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2c_偏头痛",
+    "hops": 2,
+    "found": true,
+    "answer": "冠心病",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿司匹林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "冠心病"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 36,
+    "redundant": 0.75,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2c_支气管哮喘",
+    "hops": 2,
+    "found": true,
+    "answer": "肺结核",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "布地奈德"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "肺结核"
+     ]
+    ],
+    "expanded": 13,
+    "generated": 39,
+    "redundant": 0.7692307692307692,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2c_脑卒中",
+    "hops": 2,
+    "found": true,
+    "answer": "心房颤动",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "心房颤动"
+     ]
+    ],
+    "expanded": 13,
+    "generated": 47,
+    "redundant": 0.7692307692307692,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2d_肺炎",
+    "hops": 2,
+    "found": true,
+    "answer": "尿路感染",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "尿路感染"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 22,
+    "redundant": 0.7,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2d_慢性阻塞性肺疾病",
+    "hops": 2,
+    "found": true,
+    "answer": "支气管哮喘",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "沙美特罗替卡松"
+     ],
+     [
+      "一线药物",
+      "-",
+      "支气管哮喘"
+     ]
+    ],
+    "expanded": 12,
+    "generated": 39,
+    "redundant": 0.75,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2d_尿路感染",
+    "hops": 2,
+    "found": true,
+    "answer": "肺炎",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "肺炎"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 25,
+    "redundant": 0.7,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2d_心房颤动",
+    "hops": 2,
+    "found": true,
+    "answer": "脑卒中",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "脑卒中"
+     ]
+    ],
+    "expanded": 12,
+    "generated": 50,
+    "redundant": 0.75,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2e_心房颤动",
+    "hops": 2,
+    "found": true,
+    "answer": "心内科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "心电图"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 19,
+    "generated": 50,
+    "redundant": 0.7894736842105263,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2e_糖尿病",
+    "hops": 2,
+    "found": true,
+    "answer": "内分泌科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "空腹血糖"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "内分泌科"
+     ]
+    ],
+    "expanded": 21,
+    "generated": 69,
+    "redundant": 0.8095238095238095,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2e_骨质疏松",
+    "hops": 2,
+    "found": true,
+    "answer": "内分泌科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "骨密度检测"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "内分泌科"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 23,
+    "redundant": 0.625,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2e_脑卒中",
+    "hops": 2,
+    "found": true,
+    "answer": "神经内科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "头颅CT"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "神经内科"
+     ]
+    ],
+    "expanded": 20,
+    "generated": 47,
+    "redundant": 0.85,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2f_眼胀痛",
+    "hops": 2,
+    "found": true,
+    "answer": "拉坦前列素",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "青光眼"
+     ],
+     [
+      "一线药物",
+      "+",
+      "拉坦前列素"
+     ]
+    ],
+    "expanded": 4,
+    "generated": 11,
+    "redundant": 0.25,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2f_鼻塞流涕",
+    "hops": 2,
+    "found": true,
+    "answer": "氯雷他定",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "过敏性鼻炎"
+     ],
+     [
+      "一线药物",
+      "+",
+      "氯雷他定"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 6,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2f_便秘",
+    "hops": 2,
+    "found": true,
+    "answer": "左甲状腺素",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "甲状腺功能减退"
+     ],
+     [
+      "一线药物",
+      "+",
+      "左甲状腺素"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 14,
+    "redundant": 0.4,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2f_尿频尿急",
+    "hops": 2,
+    "found": true,
+    "answer": "阿莫西林",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "尿路感染"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 8,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2g_慢性阻塞性肺疾病",
+    "hops": 2,
+    "found": true,
+    "answer": "心悸",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "沙美特罗替卡松"
+     ],
+     [
+      "副作用",
+      "+",
+      "心悸"
+     ]
+    ],
+    "expanded": 13,
+    "generated": 39,
+    "redundant": 0.8461538461538461,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2g_类风湿关节炎",
+    "hops": 2,
+    "found": true,
+    "answer": "乏力",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "甲氨蝶呤"
+     ],
+     [
+      "副作用",
+      "+",
+      "乏力"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 38,
+    "redundant": 0.8181818181818181,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2g_胃炎",
+    "hops": 2,
+    "found": true,
+    "answer": "头痛",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "奥美拉唑"
+     ],
+     [
+      "副作用",
+      "+",
+      "头痛"
+     ]
+    ],
+    "expanded": 15,
+    "generated": 42,
+    "redundant": 0.8666666666666667,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2g_甲状腺功能亢进",
+    "hops": 2,
+    "found": true,
+    "answer": "皮疹",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "甲巯咪唑"
+     ],
+     [
+      "副作用",
+      "+",
+      "皮疹"
+     ]
+    ],
+    "expanded": 13,
+    "generated": 43,
+    "redundant": 0.8461538461538461,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3a_冠心病",
+    "hops": 3,
+    "found": true,
+    "answer": "头痛",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "硝酸甘油"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "青光眼"
+     ],
+     [
+      "典型症状",
+      "+",
+      "头痛"
+     ]
+    ],
+    "expanded": 79,
+    "generated": 170,
+    "redundant": 0.9620253164556962,
+    "time_s": 0.0007,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3a_心房颤动",
+    "hops": 3,
+    "found": true,
+    "answer": "头晕",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "脑卒中"
+     ],
+     [
+      "典型症状",
+      "+",
+      "头晕"
+     ]
+    ],
+    "expanded": 54,
+    "generated": 136,
+    "redundant": 0.9259259259259259,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3a_胃炎",
+    "hops": 3,
+    "found": true,
+    "answer": "上腹痛",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "奥美拉唑"
+     ],
+     [
+      "一线药物",
+      "-",
+      "胃溃疡"
+     ],
+     [
+      "典型症状",
+      "+",
+      "上腹痛"
+     ]
+    ],
+    "expanded": 46,
+    "generated": 116,
+    "redundant": 0.9130434782608696,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3a_支气管哮喘",
+    "hops": 3,
+    "found": true,
+    "answer": "乏力",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "布地奈德"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "肺结核"
+     ],
+     [
+      "典型症状",
+      "+",
+      "乏力"
+     ]
+    ],
+    "expanded": 50,
+    "generated": 137,
+    "redundant": 0.94,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3b_支气管哮喘",
+    "hops": 3,
+    "found": true,
+    "answer": "感染科",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "布地奈德"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "肺结核"
+     ],
+     [
+      "所属科室",
+      "+",
+      "感染科"
+     ]
+    ],
+    "expanded": 55,
+    "generated": 137,
+    "redundant": 0.9272727272727272,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3b_冠心病",
+    "hops": 3,
+    "found": true,
+    "answer": "眼科",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "硝酸甘油"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "青光眼"
+     ],
+     [
+      "所属科室",
+      "+",
+      "眼科"
+     ]
+    ],
+    "expanded": 82,
+    "generated": 170,
+    "redundant": 0.9512195121951219,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3b_心房颤动",
+    "hops": 3,
+    "found": true,
+    "answer": "神经内科",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "脑卒中"
+     ],
+     [
+      "所属科室",
+      "+",
+      "神经内科"
+     ]
+    ],
+    "expanded": 58,
+    "generated": 136,
+    "redundant": 0.9310344827586207,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3b_胃炎",
+    "hops": 3,
+    "found": true,
+    "answer": "消化内科",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "奥美拉唑"
+     ],
+     [
+      "一线药物",
+      "-",
+      "胃溃疡"
+     ],
+     [
+      "所属科室",
+      "+",
+      "消化内科"
+     ]
+    ],
+    "expanded": 49,
+    "generated": 116,
+    "redundant": 0.9183673469387755,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3c_腹胀",
+    "hops": 3,
+    "found": true,
+    "answer": "消化内科",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "胃炎"
+     ],
+     [
+      "典型检查",
+      "+",
+      "幽门螺杆菌呼气试验"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "消化内科"
+     ]
+    ],
+    "expanded": 17,
+    "generated": 42,
+    "redundant": 0.7647058823529411,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3c_咳痰",
+    "hops": 3,
+    "found": true,
+    "answer": "呼吸内科",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "慢性阻塞性肺疾病"
+     ],
+     [
+      "典型检查",
+      "+",
+      "肺功能检查"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "呼吸内科"
+     ]
+    ],
+    "expanded": 20,
+    "generated": 48,
+    "redundant": 0.85,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3c_胸痛",
+    "hops": 3,
+    "found": true,
+    "answer": "心内科",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "冠心病"
+     ],
+     [
+      "典型检查",
+      "+",
+      "冠脉造影"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 39,
+    "generated": 91,
+    "redundant": 0.8974358974358975,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3c_血尿",
+    "hops": 3,
+    "found": true,
+    "answer": "肾内科",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "尿路感染"
+     ],
+     [
+      "典型检查",
+      "+",
+      "尿常规"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "肾内科"
+     ]
+    ],
+    "expanded": 33,
+    "generated": 92,
+    "redundant": 0.8787878787878788,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3d_咳痰",
+    "hops": 3,
+    "found": true,
+    "answer": "支气管哮喘",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "慢性阻塞性肺疾病"
+     ],
+     [
+      "一线药物",
+      "+",
+      "沙美特罗替卡松"
+     ],
+     [
+      "一线药物",
+      "-",
+      "支气管哮喘"
+     ]
+    ],
+    "expanded": 17,
+    "generated": 48,
+    "redundant": 0.6470588235294117,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3d_尿频尿急",
+    "hops": 3,
+    "found": true,
+    "answer": "肺炎",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "尿路感染"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "肺炎"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 25,
+    "redundant": 0.6,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3d_发热",
+    "hops": 3,
+    "found": true,
+    "answer": "肺炎",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "尿路感染"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "肺炎"
+     ]
+    ],
+    "expanded": 26,
+    "generated": 61,
+    "redundant": 0.8076923076923077,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3d_乏力",
+    "hops": 3,
+    "found": true,
+    "answer": "慢性肾炎",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "心力衰竭"
+     ],
+     [
+      "一线药物",
+      "+",
+      "卡托普利"
+     ],
+     [
+      "一线药物",
+      "-",
+      "慢性肾炎"
+     ]
+    ],
+    "expanded": 75,
+    "generated": 174,
+    "redundant": 0.9466666666666667,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3e_心房颤动",
+    "hops": 3,
+    "found": true,
+    "answer": "高血压",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "脑卒中"
+     ],
+     [
+      "并发",
+      "-",
+      "高血压"
+     ]
+    ],
+    "expanded": 57,
+    "generated": 136,
+    "redundant": 0.9298245614035088,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3e_高血压",
+    "hops": 3,
+    "found": true,
+    "answer": "冠心病",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "卡托普利"
+     ],
+     [
+      "一线药物",
+      "-",
+      "心力衰竭"
+     ],
+     [
+      "并发",
+      "-",
+      "冠心病"
+     ]
+    ],
+    "expanded": 70,
+    "generated": 168,
+    "redundant": 0.9142857142857143,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3f_脑卒中",
+    "hops": 3,
+    "found": true,
+    "answer": "心电图",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "心房颤动"
+     ],
+     [
+      "典型检查",
+      "+",
+      "心电图"
+     ]
+    ],
+    "expanded": 49,
+    "generated": 141,
+    "redundant": 0.9183673469387755,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3f_支气管哮喘",
+    "hops": 3,
+    "found": true,
+    "answer": "痰涂片抗酸染色",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "布地奈德"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "肺结核"
+     ],
+     [
+      "典型检查",
+      "+",
+      "痰涂片抗酸染色"
+     ]
+    ],
+    "expanded": 48,
+    "generated": 137,
+    "redundant": 0.9166666666666666,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3f_糖尿病",
+    "hops": 3,
+    "found": true,
+    "answer": "心电图",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "二甲双胍"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "心力衰竭"
+     ],
+     [
+      "典型检查",
+      "+",
+      "心电图"
+     ]
+    ],
+    "expanded": 85,
+    "generated": 182,
+    "redundant": 0.9529411764705882,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4a_怕热多汗",
+    "hops": 4,
+    "found": true,
+    "answer": "心悸",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "甲状腺功能亢进"
+     ],
+     [
+      "典型检查",
+      "+",
+      "心电图"
+     ],
+     [
+      "典型检查",
+      "-",
+      "冠心病"
+     ],
+     [
+      "典型症状",
+      "+",
+      "心悸"
+     ]
+    ],
+    "expanded": 53,
+    "generated": 135,
+    "redundant": 0.9245283018867925,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4a_上腹痛",
+    "hops": 4,
+    "found": true,
+    "answer": "恶心呕吐",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "胃溃疡"
+     ],
+     [
+      "一线药物",
+      "+",
+      "奥美拉唑"
+     ],
+     [
+      "一线药物",
+      "-",
+      "胃炎"
+     ],
+     [
+      "典型症状",
+      "+",
+      "恶心呕吐"
+     ]
+    ],
+    "expanded": 76,
+    "generated": 168,
+    "redundant": 0.9342105263157895,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4a_胸痛",
+    "hops": 4,
+    "found": true,
+    "answer": "头痛",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "冠心病"
+     ],
+     [
+      "一线药物",
+      "+",
+      "硝酸甘油"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "青光眼"
+     ],
+     [
+      "典型症状",
+      "+",
+      "头痛"
+     ]
+    ],
+    "expanded": 106,
+    "generated": 209,
+    "redundant": 0.9622641509433962,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4a_手抖",
+    "hops": 4,
+    "found": true,
+    "answer": "心悸",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "甲状腺功能亢进"
+     ],
+     [
+      "典型检查",
+      "+",
+      "心电图"
+     ],
+     [
+      "典型检查",
+      "-",
+      "冠心病"
+     ],
+     [
+      "典型症状",
+      "+",
+      "心悸"
+     ]
+    ],
+    "expanded": 66,
+    "generated": 156,
+    "redundant": 0.9393939393939394,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4b_高血压",
+    "hops": 4,
+    "found": true,
+    "answer": "冠脉造影",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "卡托普利"
+     ],
+     [
+      "一线药物",
+      "-",
+      "心力衰竭"
+     ],
+     [
+      "并发",
+      "-",
+      "冠心病"
+     ],
+     [
+      "典型检查",
+      "+",
+      "冠脉造影"
+     ]
+    ],
+    "expanded": 187,
+    "generated": 299,
+    "redundant": 0.9572192513368984,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4b_糖尿病",
+    "hops": 4,
+    "found": true,
+    "answer": "头颅CT",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "二甲双胍"
+     ],
+     [
+      "副作用",
+      "+",
+      "恶心呕吐"
+     ],
+     [
+      "典型症状",
+      "-",
+      "偏头痛"
+     ],
+     [
+      "典型检查",
+      "+",
+      "头颅CT"
+     ]
+    ],
+    "expanded": 185,
+    "generated": 313,
+    "redundant": 0.9675675675675676,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4c_头痛",
+    "hops": 4,
+    "found": true,
+    "answer": "心内科",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "偏头痛"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿司匹林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "冠心病"
+     ],
+     [
+      "所属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 132,
+    "generated": 250,
+    "redundant": 0.9545454545454546,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4c_体重下降",
+    "hops": 4,
+    "found": true,
+    "answer": "心内科",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "甲状腺功能亢进"
+     ],
+     [
+      "典型检查",
+      "+",
+      "心电图"
+     ],
+     [
+      "典型检查",
+      "-",
+      "冠心病"
+     ],
+     [
+      "所属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 105,
+    "generated": 209,
+    "redundant": 0.9523809523809523,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4c_呼吸困难",
+    "hops": 4,
+    "found": true,
+    "answer": "肾内科",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "心力衰竭"
+     ],
+     [
+      "一线药物",
+      "+",
+      "卡托普利"
+     ],
+     [
+      "一线药物",
+      "-",
+      "慢性肾炎"
+     ],
+     [
+      "所属科室",
+      "+",
+      "肾内科"
+     ]
+    ],
+    "expanded": 91,
+    "generated": 204,
+    "redundant": 0.9560439560439561,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4c_关节肿痛",
+    "hops": 4,
+    "found": true,
+    "answer": "泌尿外科",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "痛风"
+     ],
+     [
+      "一线药物",
+      "+",
+      "别嘌醇"
+     ],
+     [
+      "一线药物",
+      "-",
+      "肾结石"
+     ],
+     [
+      "所属科室",
+      "+",
+      "泌尿外科"
+     ]
+    ],
+    "expanded": 70,
+    "generated": 185,
+    "redundant": 0.9428571428571428,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4d_支气管哮喘",
+    "hops": 4,
+    "found": true,
+    "answer": "心力衰竭",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "布地奈德"
+     ],
+     [
+      "副作用",
+      "+",
+      "咳嗽"
+     ],
+     [
+      "典型症状",
+      "-",
+      "慢性阻塞性肺疾病"
+     ],
+     [
+      "并发",
+      "+",
+      "心力衰竭"
+     ]
+    ],
+    "expanded": 144,
+    "generated": 256,
+    "redundant": 0.9652777777777778,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4d_肾结石",
+    "hops": 4,
+    "found": true,
+    "answer": "慢性肾炎",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "别嘌醇"
+     ],
+     [
+      "一线药物",
+      "-",
+      "痛风"
+     ],
+     [
+      "一线药物",
+      "+",
+      "秋水仙碱"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "慢性肾炎"
+     ]
+    ],
+    "expanded": 96,
+    "generated": 206,
+    "redundant": 0.9479166666666666,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4d_心房颤动",
+    "hops": 4,
+    "found": true,
+    "answer": "偏头痛",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "脑卒中"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿司匹林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "偏头痛"
+     ]
+    ],
+    "expanded": 138,
+    "generated": 262,
+    "redundant": 0.9637681159420289,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4d_甲状腺功能亢进",
+    "hops": 4,
+    "found": true,
+    "answer": "肺结核",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "甲巯咪唑"
+     ],
+     [
+      "副作用",
+      "+",
+      "皮疹"
+     ],
+     [
+      "副作用",
+      "-",
+      "利福平"
+     ],
+     [
+      "一线药物",
+      "-",
+      "肺结核"
+     ]
+    ],
+    "expanded": 141,
+    "generated": 256,
+    "redundant": 0.9645390070921985,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   }
+  ]
+ },
+ "A*-hand": {
+  "agg": {
+   "n": 62,
+   "accuracy": 0.7258064516129032,
+   "avg_expanded": 31.241935483870968,
+   "avg_steps": 2.7903225806451615,
+   "redundant_ratio": 0.6966754958948098,
+   "not_found": 0,
+   "avg_time_s": 0.0004951612903225806
+  },
+  "by_hop": {
+   "2": {
+    "n": 27,
+    "accuracy": 0.9259259259259259,
+    "avg_expanded": 8.074074074074074
+   },
+   "3": {
+    "n": 21,
+    "accuracy": 0.6666666666666666,
+    "avg_expanded": 30.142857142857142
+   },
+   "4": {
+    "n": 14,
+    "accuracy": 0.42857142857142855,
+    "avg_expanded": 77.57142857142857
+   }
+  },
+  "rows": [
+   {
+    "qid": "medical:T2a_肺炎",
+    "hops": 2,
+    "found": true,
+    "answer": "皮疹",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "副作用",
+      "+",
+      "皮疹"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 25,
+    "redundant": 0.625,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2a_心房颤动",
+    "hops": 2,
+    "found": true,
+    "answer": "皮疹",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "副作用",
+      "+",
+      "皮疹"
+     ]
+    ],
+    "expanded": 7,
+    "generated": 41,
+    "redundant": 0.5714285714285714,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2a_肺结核",
+    "hops": 2,
+    "found": true,
+    "answer": "皮疹",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "利福平"
+     ],
+     [
+      "副作用",
+      "+",
+      "皮疹"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 34,
+    "redundant": 0.6363636363636364,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2a_胃炎",
+    "hops": 2,
+    "found": true,
+    "answer": "腹泻",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "奥美拉唑"
+     ],
+     [
+      "副作用",
+      "+",
+      "腹泻"
+     ]
+    ],
+    "expanded": 7,
+    "generated": 45,
+    "redundant": 0.5714285714285714,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2b_痛风",
+    "hops": 2,
+    "found": true,
+    "answer": "肾内科",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "慢性肾炎"
+     ],
+     [
+      "所属科室",
+      "+",
+      "肾内科"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 26,
+    "redundant": 0.4,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2b_支气管哮喘",
+    "hops": 2,
+    "found": true,
+    "answer": "呼吸内科",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "慢性阻塞性肺疾病"
+     ],
+     [
+      "所属科室",
+      "+",
+      "呼吸内科"
+     ]
+    ],
+    "expanded": 5,
+    "generated": 28,
+    "redundant": 0.4,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2b_肾结石",
+    "hops": 2,
+    "found": true,
+    "answer": "肾内科",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "尿路感染"
+     ],
+     [
+      "所属科室",
+      "+",
+      "肾内科"
+     ]
+    ],
+    "expanded": 6,
+    "generated": 23,
+    "redundant": 0.5,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2b_冠心病",
+    "hops": 2,
+    "found": true,
+    "answer": "心内科",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "心力衰竭"
+     ],
+     [
+      "所属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 75,
+    "redundant": 0.625,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2c_偏头痛",
+    "hops": 2,
+    "found": true,
+    "answer": "胃溃疡",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿司匹林"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "胃溃疡"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 44,
+    "redundant": 0.625,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2c_支气管哮喘",
+    "hops": 2,
+    "found": true,
+    "answer": "肺结核",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "布地奈德"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "肺结核"
+     ]
+    ],
+    "expanded": 12,
+    "generated": 58,
+    "redundant": 0.75,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2c_脑卒中",
+    "hops": 2,
+    "found": true,
+    "answer": "胃溃疡",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "胃溃疡"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 47,
+    "redundant": 0.6363636363636364,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2d_肺炎",
+    "hops": 2,
+    "found": true,
+    "answer": "尿路感染",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "尿路感染"
+     ]
+    ],
+    "expanded": 11,
+    "generated": 36,
+    "redundant": 0.6363636363636364,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2d_慢性阻塞性肺疾病",
+    "hops": 2,
+    "found": true,
+    "answer": "支气管哮喘",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "沙美特罗替卡松"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "支气管哮喘"
+     ]
+    ],
+    "expanded": 12,
+    "generated": 54,
+    "redundant": 0.6666666666666667,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2d_尿路感染",
+    "hops": 2,
+    "found": true,
+    "answer": "肺炎",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "肺炎"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 29,
+    "redundant": 0.6,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2d_心房颤动",
+    "hops": 2,
+    "found": true,
+    "answer": "脑卒中",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "脑卒中"
+     ]
+    ],
+    "expanded": 12,
+    "generated": 64,
+    "redundant": 0.6666666666666667,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2e_心房颤动",
+    "hops": 2,
+    "found": true,
+    "answer": "神经内科",
+    "correct": false,
+    "path": [
+     [
+      "并发",
+      "+",
+      "脑卒中"
+     ],
+     [
+      "所属科室",
+      "+",
+      "神经内科"
+     ]
+    ],
+    "expanded": 9,
+    "generated": 51,
+    "redundant": 0.6666666666666667,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2e_糖尿病",
+    "hops": 2,
+    "found": true,
+    "answer": "眼科",
+    "correct": false,
+    "path": [
+     [
+      "并发",
+      "+",
+      "糖尿病视网膜病变"
+     ],
+     [
+      "所属科室",
+      "+",
+      "眼科"
+     ]
+    ],
+    "expanded": 13,
+    "generated": 69,
+    "redundant": 0.7692307692307692,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2e_骨质疏松",
+    "hops": 2,
+    "found": true,
+    "answer": "内分泌科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "骨密度检测"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "内分泌科"
+     ]
+    ],
+    "expanded": 7,
+    "generated": 16,
+    "redundant": 0.5714285714285714,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2e_脑卒中",
+    "hops": 2,
+    "found": true,
+    "answer": "神经内科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "头颅CT"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "神经内科"
+     ]
+    ],
+    "expanded": 7,
+    "generated": 31,
+    "redundant": 0.5714285714285714,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2f_眼胀痛",
+    "hops": 2,
+    "found": true,
+    "answer": "拉坦前列素",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "青光眼"
+     ],
+     [
+      "一线药物",
+      "+",
+      "拉坦前列素"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 11,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2f_鼻塞流涕",
+    "hops": 2,
+    "found": true,
+    "answer": "氯雷他定",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "过敏性鼻炎"
+     ],
+     [
+      "一线药物",
+      "+",
+      "氯雷他定"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 7,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2f_便秘",
+    "hops": 2,
+    "found": true,
+    "answer": "左甲状腺素",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "甲状腺功能减退"
+     ],
+     [
+      "一线药物",
+      "+",
+      "左甲状腺素"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 11,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2f_尿频尿急",
+    "hops": 2,
+    "found": true,
+    "answer": "阿莫西林",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "尿路感染"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ]
+    ],
+    "expanded": 3,
+    "generated": 9,
+    "redundant": 0.0,
+    "time_s": 0.0,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2g_慢性阻塞性肺疾病",
+    "hops": 2,
+    "found": true,
+    "answer": "呼吸困难",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "心力衰竭"
+     ],
+     [
+      "典型症状",
+      "+",
+      "呼吸困难"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 53,
+    "redundant": 0.7,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2g_类风湿关节炎",
+    "hops": 2,
+    "found": true,
+    "answer": "腰痛",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "骨质疏松"
+     ],
+     [
+      "典型症状",
+      "+",
+      "腰痛"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 27,
+    "redundant": 0.625,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2g_胃炎",
+    "hops": 2,
+    "found": true,
+    "answer": "反酸烧心",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "胃溃疡"
+     ],
+     [
+      "典型症状",
+      "+",
+      "反酸烧心"
+     ]
+    ],
+    "expanded": 9,
+    "generated": 49,
+    "redundant": 0.6666666666666667,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2g_甲状腺功能亢进",
+    "hops": 2,
+    "found": true,
+    "answer": "胸闷",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "心房颤动"
+     ],
+     [
+      "典型症状",
+      "+",
+      "胸闷"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 38,
+    "redundant": 0.7,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3a_冠心病",
+    "hops": 3,
+    "found": true,
+    "answer": "腹泻",
+    "correct": false,
+    "path": [
+     [
+      "并发",
+      "-",
+      "糖尿病"
+     ],
+     [
+      "一线药物",
+      "+",
+      "二甲双胍"
+     ],
+     [
+      "副作用",
+      "+",
+      "腹泻"
+     ]
+    ],
+    "expanded": 54,
+    "generated": 267,
+    "redundant": 0.9444444444444444,
+    "time_s": 0.0008,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3a_心房颤动",
+    "hops": 3,
+    "found": true,
+    "answer": "皮肤瘙痒",
+    "correct": false,
+    "path": [
+     [
+      "并发",
+      "-",
+      "甲状腺功能亢进"
+     ],
+     [
+      "一线药物",
+      "+",
+      "甲巯咪唑"
+     ],
+     [
+      "副作用",
+      "+",
+      "皮肤瘙痒"
+     ]
+    ],
+    "expanded": 31,
+    "generated": 133,
+    "redundant": 0.8709677419354839,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3a_胃炎",
+    "hops": 3,
+    "found": true,
+    "answer": "便秘",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "胃溃疡"
+     ],
+     [
+      "一线药物",
+      "+",
+      "枸橼酸铋钾"
+     ],
+     [
+      "副作用",
+      "+",
+      "便秘"
+     ]
+    ],
+    "expanded": 37,
+    "generated": 165,
+    "redundant": 0.8648648648648649,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3a_支气管哮喘",
+    "hops": 3,
+    "found": true,
+    "answer": "手抖",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "慢性阻塞性肺疾病"
+     ],
+     [
+      "一线药物",
+      "+",
+      "沙美特罗替卡松"
+     ],
+     [
+      "副作用",
+      "+",
+      "手抖"
+     ]
+    ],
+    "expanded": 25,
+    "generated": 102,
+    "redundant": 0.84,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3b_支气管哮喘",
+    "hops": 3,
+    "found": true,
+    "answer": "感染科",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "布地奈德"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "肺结核"
+     ],
+     [
+      "所属科室",
+      "+",
+      "感染科"
+     ]
+    ],
+    "expanded": 24,
+    "generated": 100,
+    "redundant": 0.75,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3b_冠心病",
+    "hops": 3,
+    "found": true,
+    "answer": "神经内科",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿司匹林"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "脑卒中"
+     ],
+     [
+      "所属科室",
+      "+",
+      "神经内科"
+     ]
+    ],
+    "expanded": 44,
+    "generated": 211,
+    "redundant": 0.8636363636363636,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3b_心房颤动",
+    "hops": 3,
+    "found": true,
+    "answer": "神经内科",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "脑卒中"
+     ],
+     [
+      "典型检查",
+      "+",
+      "头颅CT"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "神经内科"
+     ]
+    ],
+    "expanded": 32,
+    "generated": 147,
+    "redundant": 0.875,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3b_胃炎",
+    "hops": 3,
+    "found": true,
+    "answer": "消化内科",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "胃溃疡"
+     ],
+     [
+      "典型检查",
+      "+",
+      "胃镜"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "消化内科"
+     ]
+    ],
+    "expanded": 26,
+    "generated": 112,
+    "redundant": 0.8076923076923077,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3c_腹胀",
+    "hops": 3,
+    "found": true,
+    "answer": "消化内科",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "胃炎"
+     ],
+     [
+      "并发",
+      "+",
+      "胃溃疡"
+     ],
+     [
+      "所属科室",
+      "+",
+      "消化内科"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 35,
+    "redundant": 0.5,
+    "time_s": 0.0001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3c_咳痰",
+    "hops": 3,
+    "found": true,
+    "answer": "呼吸内科",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "慢性阻塞性肺疾病"
+     ],
+     [
+      "并发",
+      "-",
+      "支气管哮喘"
+     ],
+     [
+      "所属科室",
+      "+",
+      "呼吸内科"
+     ]
+    ],
+    "expanded": 9,
+    "generated": 53,
+    "redundant": 0.6666666666666667,
+    "time_s": 0.0002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3c_胸痛",
+    "hops": 3,
+    "found": true,
+    "answer": "心内科",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "冠心病"
+     ],
+     [
+      "并发",
+      "+",
+      "心力衰竭"
+     ],
+     [
+      "所属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 16,
+    "generated": 109,
+    "redundant": 0.75,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3c_血尿",
+    "hops": 3,
+    "found": true,
+    "answer": "泌尿外科",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "尿路感染"
+     ],
+     [
+      "并发",
+      "-",
+      "肾结石"
+     ],
+     [
+      "所属科室",
+      "+",
+      "泌尿外科"
+     ]
+    ],
+    "expanded": 15,
+    "generated": 84,
+    "redundant": 0.8,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3d_咳痰",
+    "hops": 3,
+    "found": true,
+    "answer": "尿路感染",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "肺炎"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "尿路感染"
+     ]
+    ],
+    "expanded": 17,
+    "generated": 69,
+    "redundant": 0.5294117647058824,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3d_尿频尿急",
+    "hops": 3,
+    "found": true,
+    "answer": "肺炎",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "尿路感染"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "肺炎"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 29,
+    "redundant": 0.5,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3d_发热",
+    "hops": 3,
+    "found": true,
+    "answer": "肺炎",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "尿路感染"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "肺炎"
+     ]
+    ],
+    "expanded": 25,
+    "generated": 68,
+    "redundant": 0.76,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3d_乏力",
+    "hops": 3,
+    "found": true,
+    "answer": "心力衰竭",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "慢性肾炎"
+     ],
+     [
+      "一线药物",
+      "+",
+      "卡托普利"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "心力衰竭"
+     ]
+    ],
+    "expanded": 78,
+    "generated": 268,
+    "redundant": 0.9230769230769231,
+    "time_s": 0.0014,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3e_心房颤动",
+    "hops": 3,
+    "found": true,
+    "answer": "胃溃疡",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "脑卒中"
+     ],
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "胃溃疡"
+     ]
+    ],
+    "expanded": 36,
+    "generated": 171,
+    "redundant": 0.8611111111111112,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3e_高血压",
+    "hops": 3,
+    "found": true,
+    "answer": "青光眼",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "冠心病"
+     ],
+     [
+      "一线药物",
+      "+",
+      "硝酸甘油"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "青光眼"
+     ]
+    ],
+    "expanded": 49,
+    "generated": 260,
+    "redundant": 0.8571428571428572,
+    "time_s": 0.0012,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3f_脑卒中",
+    "hops": 3,
+    "found": true,
+    "answer": "冠脉造影",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿司匹林"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "冠心病"
+     ],
+     [
+      "典型检查",
+      "+",
+      "冠脉造影"
+     ]
+    ],
+    "expanded": 28,
+    "generated": 148,
+    "redundant": 0.7857142857142857,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3f_支气管哮喘",
+    "hops": 3,
+    "found": true,
+    "answer": "痰涂片抗酸染色",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "布地奈德"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "肺结核"
+     ],
+     [
+      "典型检查",
+      "+",
+      "痰涂片抗酸染色"
+     ]
+    ],
+    "expanded": 24,
+    "generated": 99,
+    "redundant": 0.7916666666666666,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3f_糖尿病",
+    "hops": 3,
+    "found": true,
+    "answer": "心脏彩超",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "二甲双胍"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "心力衰竭"
+     ],
+     [
+      "典型检查",
+      "+",
+      "心脏彩超"
+     ]
+    ],
+    "expanded": 45,
+    "generated": 183,
+    "redundant": 0.8888888888888888,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4a_怕热多汗",
+    "hops": 4,
+    "found": true,
+    "answer": "皮疹",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "甲状腺功能亢进"
+     ],
+     [
+      "并发",
+      "+",
+      "心房颤动"
+     ],
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "副作用",
+      "+",
+      "皮疹"
+     ]
+    ],
+    "expanded": 25,
+    "generated": 97,
+    "redundant": 0.8,
+    "time_s": 0.0003,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4a_上腹痛",
+    "hops": 4,
+    "found": true,
+    "answer": "多饮多尿",
+    "correct": false,
+    "path": [
+     [
+      "副作用",
+      "-",
+      "阿司匹林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "冠心病"
+     ],
+     [
+      "并发",
+      "-",
+      "糖尿病"
+     ],
+     [
+      "典型症状",
+      "+",
+      "多饮多尿"
+     ]
+    ],
+    "expanded": 61,
+    "generated": 417,
+    "redundant": 0.9016393442622951,
+    "time_s": 0.0012,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4a_胸痛",
+    "hops": 4,
+    "found": true,
+    "answer": "腹泻",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "冠心病"
+     ],
+     [
+      "并发",
+      "-",
+      "糖尿病"
+     ],
+     [
+      "一线药物",
+      "+",
+      "二甲双胍"
+     ],
+     [
+      "副作用",
+      "+",
+      "腹泻"
+     ]
+    ],
+    "expanded": 78,
+    "generated": 383,
+    "redundant": 0.9358974358974359,
+    "time_s": 0.0013,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4a_手抖",
+    "hops": 4,
+    "found": true,
+    "answer": "咳痰",
+    "correct": false,
+    "path": [
+     [
+      "副作用",
+      "-",
+      "沙美特罗替卡松"
+     ],
+     [
+      "一线药物",
+      "-",
+      "支气管哮喘"
+     ],
+     [
+      "并发",
+      "+",
+      "慢性阻塞性肺疾病"
+     ],
+     [
+      "典型症状",
+      "+",
+      "咳痰"
+     ]
+    ],
+    "expanded": 43,
+    "generated": 246,
+    "redundant": 0.9069767441860466,
+    "time_s": 0.0007,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4b_高血压",
+    "hops": 4,
+    "found": true,
+    "answer": "眼压测量",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "冠心病"
+     ],
+     [
+      "一线药物",
+      "+",
+      "硝酸甘油"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "青光眼"
+     ],
+     [
+      "典型检查",
+      "+",
+      "眼压测量"
+     ]
+    ],
+    "expanded": 137,
+    "generated": 860,
+    "redundant": 0.8905109489051095,
+    "time_s": 0.0026,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4b_糖尿病",
+    "hops": 4,
+    "found": true,
+    "answer": "眼压测量",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "冠心病"
+     ],
+     [
+      "一线药物",
+      "+",
+      "硝酸甘油"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "青光眼"
+     ],
+     [
+      "典型检查",
+      "+",
+      "眼压测量"
+     ]
+    ],
+    "expanded": 95,
+    "generated": 491,
+    "redundant": 0.9052631578947369,
+    "time_s": 0.0014,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4c_头痛",
+    "hops": 4,
+    "found": true,
+    "answer": "血液科",
+    "correct": false,
+    "path": [
+     [
+      "副作用",
+      "-",
+      "氯雷他定"
+     ],
+     [
+      "副作用",
+      "+",
+      "乏力"
+     ],
+     [
+      "典型症状",
+      "-",
+      "缺铁性贫血"
+     ],
+     [
+      "所属科室",
+      "+",
+      "血液科"
+     ]
+    ],
+    "expanded": 111,
+    "generated": 663,
+    "redundant": 0.9189189189189189,
+    "time_s": 0.002,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4c_体重下降",
+    "hops": 4,
+    "found": true,
+    "answer": "心内科",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "糖尿病"
+     ],
+     [
+      "一线药物",
+      "+",
+      "二甲双胍"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "心力衰竭"
+     ],
+     [
+      "所属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 48,
+    "generated": 207,
+    "redundant": 0.875,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4c_呼吸困难",
+    "hops": 4,
+    "found": true,
+    "answer": "感染科",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "支气管哮喘"
+     ],
+     [
+      "一线药物",
+      "+",
+      "布地奈德"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "肺结核"
+     ],
+     [
+      "所属科室",
+      "+",
+      "感染科"
+     ]
+    ],
+    "expanded": 54,
+    "generated": 318,
+    "redundant": 0.8888888888888888,
+    "time_s": 0.0009,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4c_关节肿痛",
+    "hops": 4,
+    "found": true,
+    "answer": "肾内科",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "痛风"
+     ],
+     [
+      "一线药物",
+      "+",
+      "秋水仙碱"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "慢性肾炎"
+     ],
+     [
+      "所属科室",
+      "+",
+      "肾内科"
+     ]
+    ],
+    "expanded": 33,
+    "generated": 124,
+    "redundant": 0.8181818181818181,
+    "time_s": 0.0004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4d_支气管哮喘",
+    "hops": 4,
+    "found": true,
+    "answer": "脑卒中",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "+",
+      "咳嗽"
+     ],
+     [
+      "副作用",
+      "-",
+      "卡托普利"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "高血压"
+     ],
+     [
+      "并发",
+      "+",
+      "脑卒中"
+     ]
+    ],
+    "expanded": 78,
+    "generated": 346,
+    "redundant": 0.8974358974358975,
+    "time_s": 0.001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4d_肾结石",
+    "hops": 4,
+    "found": true,
+    "answer": "骨质疏松",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "+",
+      "恶心呕吐"
+     ],
+     [
+      "副作用",
+      "-",
+      "甲氨蝶呤"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "类风湿关节炎"
+     ],
+     [
+      "并发",
+      "+",
+      "骨质疏松"
+     ]
+    ],
+    "expanded": 77,
+    "generated": 375,
+    "redundant": 0.935064935064935,
+    "time_s": 0.0011,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4d_心房颤动",
+    "hops": 4,
+    "found": true,
+    "answer": "慢性阻塞性肺疾病",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "+",
+      "心悸"
+     ],
+     [
+      "副作用",
+      "-",
+      "沙美特罗替卡松"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "支气管哮喘"
+     ],
+     [
+      "并发",
+      "+",
+      "慢性阻塞性肺疾病"
+     ]
+    ],
+    "expanded": 134,
+    "generated": 786,
+    "redundant": 0.9626865671641791,
+    "time_s": 0.0022,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4d_甲状腺功能亢进",
+    "hops": 4,
+    "found": true,
+    "answer": "糖尿病视网膜病变",
+    "correct": false,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "甲状腺功能五项"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "内分泌科"
+     ],
+     [
+      "所属科室",
+      "-",
+      "糖尿病"
+     ],
+     [
+      "并发",
+      "+",
+      "糖尿病视网膜病变"
+     ]
+    ],
+    "expanded": 112,
+    "generated": 581,
+    "redundant": 0.9464285714285714,
+    "time_s": 0.0017,
+    "judge_stats": {}
+   }
+  ]
+ },
+ "MCTS-hand": {
+  "acc_by_seed": [
+   0.6935483870967742,
+   0.7096774193548387,
+   0.7258064516129032,
+   0.6774193548387096,
+   0.7258064516129032
+  ],
+  "acc_mean": 0.7064516129032258,
+  "acc_std": 0.02102968517807308,
+  "agg_mean": {
+   "accuracy": 0.7064516129032258,
+   "avg_expanded": 62.332258064516125,
+   "redundant_ratio": 0.8760357612835978,
+   "not_found": 0.0,
+   "avg_time_s": 0.003035161290322581
+  },
+  "by_hop_last_seed": {
+   "2": {
+    "n": 27,
+    "accuracy": 1.0,
+    "avg_expanded": 38.7037037037037
+   },
+   "3": {
+    "n": 21,
+    "accuracy": 0.6666666666666666,
+    "avg_expanded": 75.28571428571429
+   },
+   "4": {
+    "n": 14,
+    "accuracy": 0.2857142857142857,
+    "avg_expanded": 88.92857142857143
+   }
+  },
+  "rows_last_seed": [
+   {
+    "qid": "medical:T2a_肺炎",
+    "hops": 2,
+    "found": true,
+    "answer": "皮疹",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "副作用",
+      "+",
+      "皮疹"
+     ]
+    ],
+    "expanded": 37,
+    "generated": 36,
+    "redundant": 0.8108108108108107,
+    "time_s": 0.0009,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2a_心房颤动",
+    "hops": 2,
+    "found": true,
+    "answer": "皮疹",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "副作用",
+      "+",
+      "皮疹"
+     ]
+    ],
+    "expanded": 51,
+    "generated": 75,
+    "redundant": 0.9215686274509804,
+    "time_s": 0.0011,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2a_肺结核",
+    "hops": 2,
+    "found": true,
+    "answer": "恶心呕吐",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "异烟肼"
+     ],
+     [
+      "副作用",
+      "+",
+      "恶心呕吐"
+     ]
+    ],
+    "expanded": 32,
+    "generated": 43,
+    "redundant": 0.65625,
+    "time_s": 0.0009,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2a_胃炎",
+    "hops": 2,
+    "found": true,
+    "answer": "腹泻",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "奥美拉唑"
+     ],
+     [
+      "副作用",
+      "+",
+      "腹泻"
+     ]
+    ],
+    "expanded": 45,
+    "generated": 69,
+    "redundant": 0.8888888888888888,
+    "time_s": 0.001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2b_痛风",
+    "hops": 2,
+    "found": true,
+    "answer": "肾内科",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "慢性肾炎"
+     ],
+     [
+      "所属科室",
+      "+",
+      "肾内科"
+     ]
+    ],
+    "expanded": 44,
+    "generated": 47,
+    "redundant": 0.9318181818181819,
+    "time_s": 0.0009,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2b_支气管哮喘",
+    "hops": 2,
+    "found": true,
+    "answer": "呼吸内科",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "慢性阻塞性肺疾病"
+     ],
+     [
+      "所属科室",
+      "+",
+      "呼吸内科"
+     ]
+    ],
+    "expanded": 52,
+    "generated": 64,
+    "redundant": 0.9230769230769231,
+    "time_s": 0.001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2b_肾结石",
+    "hops": 2,
+    "found": true,
+    "answer": "肾内科",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "尿路感染"
+     ],
+     [
+      "所属科室",
+      "+",
+      "肾内科"
+     ]
+    ],
+    "expanded": 35,
+    "generated": 43,
+    "redundant": 0.8857142857142857,
+    "time_s": 0.0009,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2b_冠心病",
+    "hops": 2,
+    "found": true,
+    "answer": "心内科",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "心力衰竭"
+     ],
+     [
+      "所属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 75,
+    "generated": 117,
+    "redundant": 0.9466666666666667,
+    "time_s": 0.0015,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2c_偏头痛",
+    "hops": 2,
+    "found": true,
+    "answer": "胃溃疡",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿司匹林"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "胃溃疡"
+     ]
+    ],
+    "expanded": 38,
+    "generated": 44,
+    "redundant": 0.8947368421052632,
+    "time_s": 0.001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2c_支气管哮喘",
+    "hops": 2,
+    "found": true,
+    "answer": "肺结核",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "布地奈德"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "肺结核"
+     ]
+    ],
+    "expanded": 47,
+    "generated": 64,
+    "redundant": 0.8723404255319149,
+    "time_s": 0.0012,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2c_脑卒中",
+    "hops": 2,
+    "found": true,
+    "answer": "胃溃疡",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "胃溃疡"
+     ]
+    ],
+    "expanded": 45,
+    "generated": 82,
+    "redundant": 0.8444444444444444,
+    "time_s": 0.0012,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2d_肺炎",
+    "hops": 2,
+    "found": true,
+    "answer": "尿路感染",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "尿路感染"
+     ]
+    ],
+    "expanded": 36,
+    "generated": 36,
+    "redundant": 0.7777777777777778,
+    "time_s": 0.0009,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2d_慢性阻塞性肺疾病",
+    "hops": 2,
+    "found": true,
+    "answer": "支气管哮喘",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "沙美特罗替卡松"
+     ],
+     [
+      "一线药物",
+      "-",
+      "支气管哮喘"
+     ]
+    ],
+    "expanded": 48,
+    "generated": 65,
+    "redundant": 0.75,
+    "time_s": 0.001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2d_尿路感染",
+    "hops": 2,
+    "found": true,
+    "answer": "肺炎",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "肺炎"
+     ]
+    ],
+    "expanded": 34,
+    "generated": 38,
+    "redundant": 0.7647058823529411,
+    "time_s": 0.0008,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2d_心房颤动",
+    "hops": 2,
+    "found": true,
+    "answer": "脑卒中",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "脑卒中"
+     ]
+    ],
+    "expanded": 55,
+    "generated": 75,
+    "redundant": 0.8545454545454545,
+    "time_s": 0.0011,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2e_心房颤动",
+    "hops": 2,
+    "found": true,
+    "answer": "心内科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "心脏彩超"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 42,
+    "generated": 75,
+    "redundant": 0.8809523809523809,
+    "time_s": 0.0011,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2e_糖尿病",
+    "hops": 2,
+    "found": true,
+    "answer": "内分泌科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "糖化血红蛋白"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "内分泌科"
+     ]
+    ],
+    "expanded": 39,
+    "generated": 89,
+    "redundant": 0.8717948717948718,
+    "time_s": 0.0015,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2e_骨质疏松",
+    "hops": 2,
+    "found": true,
+    "answer": "内分泌科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "骨密度检测"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "内分泌科"
+     ]
+    ],
+    "expanded": 20,
+    "generated": 25,
+    "redundant": 0.85,
+    "time_s": 0.0007,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2e_脑卒中",
+    "hops": 2,
+    "found": true,
+    "answer": "神经内科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "头颅CT"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "神经内科"
+     ]
+    ],
+    "expanded": 40,
+    "generated": 82,
+    "redundant": 0.925,
+    "time_s": 0.0011,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2f_眼胀痛",
+    "hops": 2,
+    "found": true,
+    "answer": "拉坦前列素",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "青光眼"
+     ],
+     [
+      "一线药物",
+      "+",
+      "拉坦前列素"
+     ]
+    ],
+    "expanded": 14,
+    "generated": 13,
+    "redundant": 0.7142857142857143,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2f_鼻塞流涕",
+    "hops": 2,
+    "found": true,
+    "answer": "氯雷他定",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "过敏性鼻炎"
+     ],
+     [
+      "一线药物",
+      "+",
+      "氯雷他定"
+     ]
+    ],
+    "expanded": 8,
+    "generated": 7,
+    "redundant": 0.5,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2f_便秘",
+    "hops": 2,
+    "found": true,
+    "answer": "左甲状腺素",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "甲状腺功能减退"
+     ],
+     [
+      "一线药物",
+      "+",
+      "左甲状腺素"
+     ]
+    ],
+    "expanded": 18,
+    "generated": 17,
+    "redundant": 0.7777777777777778,
+    "time_s": 0.0006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2f_尿频尿急",
+    "hops": 2,
+    "found": true,
+    "answer": "阿莫西林",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "尿路感染"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ]
+    ],
+    "expanded": 10,
+    "generated": 9,
+    "redundant": 0.6,
+    "time_s": 0.0005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2g_慢性阻塞性肺疾病",
+    "hops": 2,
+    "found": true,
+    "answer": "呼吸困难",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "心力衰竭"
+     ],
+     [
+      "典型症状",
+      "+",
+      "呼吸困难"
+     ]
+    ],
+    "expanded": 52,
+    "generated": 65,
+    "redundant": 0.8846153846153846,
+    "time_s": 0.001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2g_类风湿关节炎",
+    "hops": 2,
+    "found": true,
+    "answer": "腰痛",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "骨质疏松"
+     ],
+     [
+      "典型症状",
+      "+",
+      "腰痛"
+     ]
+    ],
+    "expanded": 36,
+    "generated": 45,
+    "redundant": 0.9166666666666666,
+    "time_s": 0.0009,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2g_胃炎",
+    "hops": 2,
+    "found": true,
+    "answer": "反酸烧心",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "胃溃疡"
+     ],
+     [
+      "典型症状",
+      "+",
+      "反酸烧心"
+     ]
+    ],
+    "expanded": 52,
+    "generated": 69,
+    "redundant": 0.9038461538461539,
+    "time_s": 0.001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T2g_甲状腺功能亢进",
+    "hops": 2,
+    "found": true,
+    "answer": "胸闷",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "心房颤动"
+     ],
+     [
+      "典型症状",
+      "+",
+      "胸闷"
+     ]
+    ],
+    "expanded": 40,
+    "generated": 57,
+    "redundant": 0.875,
+    "time_s": 0.001,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3a_冠心病",
+    "hops": 3,
+    "found": true,
+    "answer": "咳嗽",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "+",
+      "胸痛"
+     ],
+     [
+      "典型症状",
+      "-",
+      "肺炎"
+     ],
+     [
+      "典型症状",
+      "+",
+      "咳嗽"
+     ]
+    ],
+    "expanded": 94,
+    "generated": 559,
+    "redundant": 0.9468085106382979,
+    "time_s": 0.0056,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3a_心房颤动",
+    "hops": 3,
+    "found": true,
+    "answer": "皮疹",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "脑卒中"
+     ],
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "副作用",
+      "+",
+      "皮疹"
+     ]
+    ],
+    "expanded": 91,
+    "generated": 495,
+    "redundant": 0.9230769230769231,
+    "time_s": 0.005,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3a_胃炎",
+    "hops": 3,
+    "found": true,
+    "answer": "便秘",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "胃溃疡"
+     ],
+     [
+      "一线药物",
+      "+",
+      "枸橼酸铋钾"
+     ],
+     [
+      "副作用",
+      "+",
+      "便秘"
+     ]
+    ],
+    "expanded": 82,
+    "generated": 350,
+    "redundant": 0.9024390243902439,
+    "time_s": 0.0036,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3a_支气管哮喘",
+    "hops": 3,
+    "found": true,
+    "answer": "手抖",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "慢性阻塞性肺疾病"
+     ],
+     [
+      "一线药物",
+      "+",
+      "沙美特罗替卡松"
+     ],
+     [
+      "副作用",
+      "+",
+      "手抖"
+     ]
+    ],
+    "expanded": 78,
+    "generated": 364,
+    "redundant": 0.9230769230769231,
+    "time_s": 0.0037,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3b_支气管哮喘",
+    "hops": 3,
+    "found": true,
+    "answer": "呼吸内科",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "慢性阻塞性肺疾病"
+     ],
+     [
+      "典型检查",
+      "+",
+      "肺功能检查"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "呼吸内科"
+     ]
+    ],
+    "expanded": 62,
+    "generated": 294,
+    "redundant": 0.8709677419354839,
+    "time_s": 0.0032,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3b_冠心病",
+    "hops": 3,
+    "found": true,
+    "answer": "心内科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "心电图"
+     ],
+     [
+      "典型检查",
+      "-",
+      "高血压"
+     ],
+     [
+      "所属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 76,
+    "generated": 454,
+    "redundant": 0.9473684210526316,
+    "time_s": 0.0045,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3b_心房颤动",
+    "hops": 3,
+    "found": true,
+    "answer": "心内科",
+    "correct": false,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "心脏彩超"
+     ],
+     [
+      "典型检查",
+      "-",
+      "心力衰竭"
+     ],
+     [
+      "所属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 75,
+    "generated": 408,
+    "redundant": 0.96,
+    "time_s": 0.0039,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3b_胃炎",
+    "hops": 3,
+    "found": true,
+    "answer": "消化内科",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "胃镜"
+     ],
+     [
+      "典型检查",
+      "-",
+      "胃溃疡"
+     ],
+     [
+      "所属科室",
+      "+",
+      "消化内科"
+     ]
+    ],
+    "expanded": 52,
+    "generated": 245,
+    "redundant": 0.9423076923076923,
+    "time_s": 0.0039,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3c_腹胀",
+    "hops": 3,
+    "found": true,
+    "answer": "消化内科",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "胃炎"
+     ],
+     [
+      "典型检查",
+      "+",
+      "幽门螺杆菌呼气试验"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "消化内科"
+     ]
+    ],
+    "expanded": 52,
+    "generated": 69,
+    "redundant": 0.8846153846153846,
+    "time_s": 0.0014,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3c_咳痰",
+    "hops": 3,
+    "found": true,
+    "answer": "呼吸内科",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "肺炎"
+     ],
+     [
+      "典型检查",
+      "+",
+      "胸部X线"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "呼吸内科"
+     ]
+    ],
+    "expanded": 72,
+    "generated": 99,
+    "redundant": 0.9583333333333334,
+    "time_s": 0.0015,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3c_胸痛",
+    "hops": 3,
+    "found": true,
+    "answer": "心内科",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "冠心病"
+     ],
+     [
+      "典型检查",
+      "+",
+      "冠脉造影"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 85,
+    "generated": 194,
+    "redundant": 0.9529411764705882,
+    "time_s": 0.0027,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3c_血尿",
+    "hops": 3,
+    "found": true,
+    "answer": "泌尿外科",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "肾结石"
+     ],
+     [
+      "典型检查",
+      "+",
+      "腹部B超"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "泌尿外科"
+     ]
+    ],
+    "expanded": 77,
+    "generated": 153,
+    "redundant": 0.935064935064935,
+    "time_s": 0.0021,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3d_咳痰",
+    "hops": 3,
+    "found": true,
+    "answer": "尿路感染",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "肺炎"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "尿路感染"
+     ]
+    ],
+    "expanded": 67,
+    "generated": 99,
+    "redundant": 0.6865671641791045,
+    "time_s": 0.0015,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3d_尿频尿急",
+    "hops": 3,
+    "found": true,
+    "answer": "肺炎",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "尿路感染"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "肺炎"
+     ]
+    ],
+    "expanded": 35,
+    "generated": 38,
+    "redundant": 0.7428571428571429,
+    "time_s": 0.0009,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3d_发热",
+    "hops": 3,
+    "found": true,
+    "answer": "肺炎",
+    "correct": true,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "尿路感染"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "肺炎"
+     ]
+    ],
+    "expanded": 75,
+    "generated": 111,
+    "redundant": 0.8,
+    "time_s": 0.0017,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3d_乏力",
+    "hops": 3,
+    "found": true,
+    "answer": "甲状腺功能亢进",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "甲状腺功能减退"
+     ],
+     [
+      "典型检查",
+      "+",
+      "甲状腺功能五项"
+     ],
+     [
+      "典型检查",
+      "-",
+      "甲状腺功能亢进"
+     ]
+    ],
+    "expanded": 93,
+    "generated": 374,
+    "redundant": 0.967741935483871,
+    "time_s": 0.0044,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3e_心房颤动",
+    "hops": 3,
+    "found": true,
+    "answer": "胃溃疡",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "脑卒中"
+     ],
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "胃溃疡"
+     ]
+    ],
+    "expanded": 96,
+    "generated": 472,
+    "redundant": 0.9270833333333334,
+    "time_s": 0.0046,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3e_高血压",
+    "hops": 3,
+    "found": true,
+    "answer": "甲状腺功能减退",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "硝苯地平"
+     ],
+     [
+      "副作用",
+      "+",
+      "下肢水肿"
+     ],
+     [
+      "典型症状",
+      "-",
+      "甲状腺功能减退"
+     ]
+    ],
+    "expanded": 100,
+    "generated": 580,
+    "redundant": 0.91,
+    "time_s": 0.006,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3f_脑卒中",
+    "hops": 3,
+    "found": true,
+    "answer": "心脏彩超",
+    "correct": false,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "华法林"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "心房颤动"
+     ],
+     [
+      "典型检查",
+      "+",
+      "心脏彩超"
+     ]
+    ],
+    "expanded": 80,
+    "generated": 388,
+    "redundant": 0.9125,
+    "time_s": 0.0038,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3f_支气管哮喘",
+    "hops": 3,
+    "found": true,
+    "answer": "痰涂片抗酸染色",
+    "correct": true,
+    "path": [
+     [
+      "一线药物",
+      "+",
+      "布地奈德"
+     ],
+     [
+      "用药禁忌",
+      "+",
+      "肺结核"
+     ],
+     [
+      "典型检查",
+      "+",
+      "痰涂片抗酸染色"
+     ]
+    ],
+    "expanded": 79,
+    "generated": 350,
+    "redundant": 0.8860759493670887,
+    "time_s": 0.0035,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T3f_糖尿病",
+    "hops": 3,
+    "found": true,
+    "answer": "糖化血红蛋白",
+    "correct": false,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "空腹血糖"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "内分泌科"
+     ],
+     [
+      "检查归属科室",
+      "-",
+      "糖化血红蛋白"
+     ]
+    ],
+    "expanded": 60,
+    "generated": 261,
+    "redundant": 0.9166666666666666,
+    "time_s": 0.0029,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4a_怕热多汗",
+    "hops": 4,
+    "found": true,
+    "answer": "心悸",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "甲状腺功能亢进"
+     ],
+     [
+      "典型症状",
+      "+",
+      "手抖"
+     ],
+     [
+      "副作用",
+      "-",
+      "沙美特罗替卡松"
+     ],
+     [
+      "副作用",
+      "+",
+      "心悸"
+     ]
+    ],
+    "expanded": 72,
+    "generated": 333,
+    "redundant": 0.9305555555555556,
+    "time_s": 0.0035,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4a_上腹痛",
+    "hops": 4,
+    "found": true,
+    "answer": "头晕",
+    "correct": false,
+    "path": [
+     [
+      "副作用",
+      "-",
+      "阿司匹林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "冠心病"
+     ],
+     [
+      "可用于治疗",
+      "-",
+      "硝酸甘油"
+     ],
+     [
+      "副作用",
+      "+",
+      "头晕"
+     ]
+    ],
+    "expanded": 96,
+    "generated": 558,
+    "redundant": 0.90625,
+    "time_s": 0.0078,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4a_胸痛",
+    "hops": 4,
+    "found": true,
+    "answer": "尿频尿急",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "肺炎"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿莫西林"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "尿路感染"
+     ],
+     [
+      "典型症状",
+      "+",
+      "尿频尿急"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 660,
+    "redundant": 0.9603960396039604,
+    "time_s": 0.0073,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4a_手抖",
+    "hops": 4,
+    "found": true,
+    "answer": "咳嗽",
+    "correct": false,
+    "path": [
+     [
+      "副作用",
+      "-",
+      "沙美特罗替卡松"
+     ],
+     [
+      "一线药物",
+      "-",
+      "支气管哮喘"
+     ],
+     [
+      "可用于治疗",
+      "-",
+      "布地奈德"
+     ],
+     [
+      "副作用",
+      "+",
+      "咳嗽"
+     ]
+    ],
+    "expanded": 90,
+    "generated": 477,
+    "redundant": 0.9555555555555556,
+    "time_s": 0.0052,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4b_高血压",
+    "hops": 4,
+    "found": true,
+    "answer": "冠脉造影",
+    "correct": false,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "动态血压监测"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "心内科"
+     ],
+     [
+      "所属科室",
+      "-",
+      "冠心病"
+     ],
+     [
+      "典型检查",
+      "+",
+      "冠脉造影"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 713,
+    "redundant": 0.9207920792079208,
+    "time_s": 0.0088,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4b_糖尿病",
+    "hops": 4,
+    "found": true,
+    "answer": "眼压测量",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "糖尿病视网膜病变"
+     ],
+     [
+      "典型检查",
+      "+",
+      "眼底检查"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "眼科"
+     ],
+     [
+      "检查归属科室",
+      "-",
+      "眼压测量"
+     ]
+    ],
+    "expanded": 76,
+    "generated": 403,
+    "redundant": 0.9210526315789473,
+    "time_s": 0.0059,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4c_头痛",
+    "hops": 4,
+    "found": true,
+    "answer": "心内科",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "偏头痛"
+     ],
+     [
+      "一线药物",
+      "+",
+      "阿司匹林"
+     ],
+     [
+      "一线药物",
+      "-",
+      "冠心病"
+     ],
+     [
+      "所属科室",
+      "+",
+      "心内科"
+     ]
+    ],
+    "expanded": 95,
+    "generated": 584,
+    "redundant": 0.9157894736842105,
+    "time_s": 0.0069,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4c_体重下降",
+    "hops": 4,
+    "found": true,
+    "answer": "内分泌科",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "甲状腺功能亢进"
+     ],
+     [
+      "典型检查",
+      "+",
+      "甲状腺功能五项"
+     ],
+     [
+      "典型检查",
+      "-",
+      "甲状腺功能减退"
+     ],
+     [
+      "所属科室",
+      "+",
+      "内分泌科"
+     ]
+    ],
+    "expanded": 83,
+    "generated": 416,
+    "redundant": 0.927710843373494,
+    "time_s": 0.0048,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4c_呼吸困难",
+    "hops": 4,
+    "found": true,
+    "answer": "呼吸内科",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "慢性阻塞性肺疾病"
+     ],
+     [
+      "一线药物",
+      "+",
+      "沙美特罗替卡松"
+     ],
+     [
+      "可用于治疗",
+      "+",
+      "支气管哮喘"
+     ],
+     [
+      "所属科室",
+      "+",
+      "呼吸内科"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 621,
+    "redundant": 0.9405940594059405,
+    "time_s": 0.0066,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4c_关节肿痛",
+    "hops": 4,
+    "found": true,
+    "answer": "泌尿外科",
+    "correct": false,
+    "path": [
+     [
+      "典型症状",
+      "-",
+      "痛风"
+     ],
+     [
+      "一线药物",
+      "+",
+      "别嘌醇"
+     ],
+     [
+      "一线药物",
+      "-",
+      "肾结石"
+     ],
+     [
+      "所属科室",
+      "+",
+      "泌尿外科"
+     ]
+    ],
+    "expanded": 83,
+    "generated": 356,
+    "redundant": 0.9397590361445783,
+    "time_s": 0.004,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4d_支气管哮喘",
+    "hops": 4,
+    "found": true,
+    "answer": "肺炎",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "慢性阻塞性肺疾病"
+     ],
+     [
+      "典型检查",
+      "+",
+      "肺功能检查"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "呼吸内科"
+     ],
+     [
+      "所属科室",
+      "-",
+      "肺炎"
+     ]
+    ],
+    "expanded": 100,
+    "generated": 491,
+    "redundant": 0.9,
+    "time_s": 0.0061,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4d_肾结石",
+    "hops": 4,
+    "found": true,
+    "answer": "慢性肾炎",
+    "correct": true,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "尿常规"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "肾内科"
+     ],
+     [
+      "检查归属科室",
+      "-",
+      "肾功能检查"
+     ],
+     [
+      "典型检查",
+      "-",
+      "慢性肾炎"
+     ]
+    ],
+    "expanded": 51,
+    "generated": 224,
+    "redundant": 0.8823529411764706,
+    "time_s": 0.0034,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4d_心房颤动",
+    "hops": 4,
+    "found": true,
+    "answer": "偏头痛",
+    "correct": true,
+    "path": [
+     [
+      "并发",
+      "+",
+      "脑卒中"
+     ],
+     [
+      "所属科室",
+      "+",
+      "神经内科"
+     ],
+     [
+      "检查归属科室",
+      "-",
+      "头颅CT"
+     ],
+     [
+      "典型检查",
+      "-",
+      "偏头痛"
+     ]
+    ],
+    "expanded": 101,
+    "generated": 653,
+    "redundant": 0.9405940594059405,
+    "time_s": 0.0075,
+    "judge_stats": {}
+   },
+   {
+    "qid": "medical:T4d_甲状腺功能亢进",
+    "hops": 4,
+    "found": true,
+    "answer": "骨质疏松",
+    "correct": false,
+    "path": [
+     [
+      "典型检查",
+      "+",
+      "甲状腺功能五项"
+     ],
+     [
+      "检查归属科室",
+      "+",
+      "内分泌科"
+     ],
+     [
+      "检查归属科室",
+      "-",
+      "骨密度检测"
+     ],
+     [
+      "典型检查",
+      "-",
+      "骨质疏松"
+     ]
+    ],
+    "expanded": 95,
+    "generated": 531,
+    "redundant": 0.9578947368421052,
+    "time_s": 0.0063,
+    "judge_stats": {}
+   }
+  ]
+ }
+}
