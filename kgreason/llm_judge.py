@@ -13,6 +13,8 @@
   噪声扰动  noise_p > 0 时按固定种子随机翻转大模型的判断，只用于鲁棒性实验。
 
 计数全部按题统计，存在 counters 里。token 和延迟只统计真实发到接口的调用，由内容缓存直接答掉的请求只计入 cache_hits。
+每个状态的判断结果按（已走实体序列, 已走步骤）记住。MCTS 的模拟阶段只查缓存，查不到的状态留下的是"没有大模型信息"
+的记录；这个状态之后被真正展开时，会重新判断一次、向大模型发请求，不会沿用模拟阶段的空记录。
 """
 from __future__ import annotations
 
@@ -173,7 +175,8 @@ class QuestionJudge:
     def __init__(self, factory: JudgeFactory, question: dict) -> None:
         self.f = factory
         self.q = question
-        self.memo: dict[tuple, dict[Group, Verdict]] = {}
+        # 每个状态记 (判断结果, 是否已在可以发请求的情形下判断过)。第二项为 False 的只可能来自模拟阶段的缓存未命中
+        self.memo: dict[tuple, tuple[dict[Group, Verdict], bool]] = {}
         self.counters: Counter = Counter()
         seed = int(hashlib.sha256(f"{question['id']}|{factory.noise_p}".encode("utf-8")).hexdigest()[:12], 16)
         self.rng = np.random.default_rng(seed)
@@ -183,19 +186,21 @@ class QuestionJudge:
     def judge(self, state: State, groups: dict[Group, list[str]], allow_api: bool) -> dict[Group, Verdict]:
         key = (state.ents, state.steps)
         hit = self.memo.get(key)
-        if hit is not None:
+        if hit is not None and (hit[1] or not allow_api):
             self.counters["memo_hits"] += 1
-            return hit
-        v = self._judge(state, groups, allow_api)
-        self.memo[key] = v
+            return hit[0]
+        v, asked = self._judge(state, groups, allow_api)
+        self.memo[key] = (v, asked)
         self.counters["groups_judged"] += len(groups)
         return v
 
     # ---------- 内部流程 ----------
 
-    def _judge(self, state: State, groups: dict[Group, list[str]], allow_api: bool) -> dict[Group, Verdict]:
+    def _judge(self, state: State, groups: dict[Group, list[str]], allow_api: bool) -> tuple[dict[Group, Verdict], bool]:
+        """返回 (每个候选组的判断, 是否已在可以发请求的情形下判断过)。"""
         verdicts = {g: Verdict() for g in groups}
         keys = list(groups)
+        asked = True          # 至多一个候选组时没有可问的，也算判断过
 
         # 1) 检索证据
         contrast: dict[Group, float | None] = {g: None for g in keys}
@@ -221,11 +226,10 @@ class QuestionJudge:
             for g in to_ask:
                 verdicts[g].source = "none"
             self.counters["groups_skipped_single"] += len(to_ask)
-            return verdicts
+            return verdicts, asked
 
         # 3) 大模型判断
-        if to_ask:
-            self._ask(state, to_ask, groups, verdicts, allow_api)
+        asked = self._ask(state, to_ask, groups, verdicts, allow_api)
 
         # 4) 与检索证据交叉核对
         if self.f.retriever is not None and self.f.crosscheck:
@@ -241,10 +245,11 @@ class QuestionJudge:
                     v.rescued = True
                     v.legal = True
                     v.score = max(v.score, v.contrast)
-        return verdicts
+        return verdicts, asked
 
     def _ask(self, state: State, to_ask: list[Group], groups: dict[Group, list[str]],
-             verdicts: dict[Group, Verdict], allow_api: bool) -> None:
+             verdicts: dict[Group, Verdict], allow_api: bool) -> bool:
+        """向大模型问一次（allow_api=False 时只查内容缓存）。返回 False 表示因为不能发请求而没有问成。"""
         mentioned = set()
         text = self.q["text"]
         for g in to_ask:                                  # 问句里出现过的实体排在示例前面
@@ -264,26 +269,26 @@ class QuestionJudge:
         if content is None and allow_api:
             if self.counters["api_requests"] >= self.f.max_api_calls_per_question:
                 self.counters["calls_capped"] += 1
-                return
-            self.counters["api_requests"] += 1
-            if self.f.dry_run:                 # 干跑也按同样的上限计数，估出来的请求数才和真跑一致
-                self.f.dry_run_prompts.append(messages)
-                self.f.token_chars["prompt_chars"] += sum(len(m["content"]) for m in messages)
-                self.counters["dry_run_prompts"] += 1
-                return
-            res = self.f.client.chat(messages, max_tokens)   # 预算不够时抛 BudgetExceeded，由实验脚本处理
-            real = res.source == "api"
-            self.counters["api_calls" if real else "cache_hits"] += 1
-            if real:                                      # 内容缓存答掉的请求不再计 token 和延迟（它的 usage 是原次调用的）
-                for k in ("prompt_tokens", "completion_tokens"):
-                    self.counters["tokens_" + k] += int(res.usage.get(k, 0))
-                self.counters["tokens_cache_hit"] += cached_tokens(res.usage)
-                self.counters["latency_s"] += res.latency_s
-            content, source = res.content, res.source
+            else:
+                self.counters["api_requests"] += 1
+                if self.f.dry_run:             # 干跑也按同样的上限计数，估出来的请求数才和真跑一致
+                    self.f.dry_run_prompts.append(messages)
+                    self.f.token_chars["prompt_chars"] += sum(len(m["content"]) for m in messages)
+                    self.counters["dry_run_prompts"] += 1
+                else:
+                    res = self.f.client.chat(messages, max_tokens)   # 预算不够时抛 BudgetExceeded，由实验脚本处理
+                    real = res.source == "api"
+                    self.counters["api_calls" if real else "cache_hits"] += 1
+                    if real:                  # 内容缓存答掉的请求不再计 token 和延迟（它的 usage 是原次调用的）
+                        for k in ("prompt_tokens", "completion_tokens"):
+                            self.counters["tokens_" + k] += int(res.usage.get(k, 0))
+                        self.counters["tokens_cache_hit"] += cached_tokens(res.usage)
+                        self.counters["latency_s"] += res.latency_s
+                    content, source = res.content, res.source
 
         if content is None:
             self.counters["groups_unasked"] += len(to_ask)
-            return
+            return allow_api                  # 只查缓存的情形（模拟阶段）没有查到：这次没有问成，返回 False
         parsed = parse_verdicts(content, len(to_ask))
         if any(pv is None for pv in parsed):
             self.counters["parse_fail_requests"] += 1
@@ -302,3 +307,4 @@ class QuestionJudge:
                 self.counters["noise_flips"] += 1
             v.legal, v.score, v.has_llm = (legal if self.f.prune else True), score, True
             v.raw_legal, v.raw_score, v.source = legal, raw_score, source
+        return True
