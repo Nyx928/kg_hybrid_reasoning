@@ -1,5 +1,5 @@
 {
- "audited_at_bjt": "2026-12-20T21:50:49+08:00",
+ "audited_at_bjt": "2026-12-20T22:29:00+08:00",
  "runs": [
   {
    "run": "trial_01",
@@ -83,7 +83,7 @@
   }
  ],
  "secret_scan": {
-  "files_scanned": 49,
+  "files_scanned": 66,
   "files_containing_key": [],
   "files_with_key_like_pattern": []
  }
