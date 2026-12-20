@@ -9,6 +9,7 @@
 (关系, 方向) 组返回一个 Verdict，不合法的组不生成子节点。BFS 是盲搜，不调用判断器；
 MCTS 的模拟阶段只查缓存、不发请求。
 这里的代码不读任何金标信息，答对与否在 evaluate.py 里判定。大模型相关的计数按题单独统计。
+判断日志（judgments）只记展开节点时做的判断；MCTS 模拟阶段查缓存得到的结果不重复记。
 """
 from __future__ import annotations
 
@@ -74,6 +75,8 @@ class Searcher:
         if self.judge is None or not groups:
             return {g: Verdict() for g in groups}
         verdicts = self.judge(st, groups, allow_api)
+        if not allow_api:
+            return verdicts     # 模拟阶段只是查缓存，不算一次新的判断，不记进日志
         for g, v in verdicts.items():
             self.judgments.append({
                 "depth": st.depth, "entity": st.entity, "rel": g[0], "dir": g[1],

@@ -82,7 +82,8 @@ def score_row(row: dict, question: dict, kg: KnowledgeGraph) -> dict:
                 st["final_approve_nongold"] += 1
         if j["flagged"]:
             st["flags"] += 1
-            if raw is not None and raw != on_gold:
+            raw_j = j.get("raw_legal")
+            if raw_j is not None and raw_j != on_gold:
                 st["flags_true"] += 1
         if j["rescued"]:
             st["rescued"] += 1

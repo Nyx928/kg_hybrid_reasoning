@@ -12,7 +12,7 @@
             否定了证据支持的组就保留下来。
   噪声扰动  noise_p > 0 时按固定种子随机翻转大模型的判断，只用于鲁棒性实验。
 
-计数全部按题统计，存在 counters 里。
+计数全部按题统计，存在 counters 里。token 和延迟只统计真实发到接口的调用，由内容缓存直接答掉的请求只计入 cache_hits。
 """
 from __future__ import annotations
 
@@ -26,6 +26,7 @@ import numpy as np
 
 from .features import QuestionContext, Verdict
 from .graph import Group
+from .pricing import cached_tokens
 from .search import State
 
 DIR_TEXT = {"+": "正向", "-": "逆向"}
@@ -271,17 +272,21 @@ class QuestionJudge:
                 return
             self.counters["api_requests"] += 1
             res = self.f.client.chat(messages, max_tokens)   # 预算不够时抛 BudgetExceeded，由实验脚本处理
-            self.counters["api_calls" if res.source == "api" else "cache_hits"] += 1
-            for k in ("prompt_tokens", "completion_tokens"):
-                self.counters["tokens_" + k] += int(res.usage.get(k, 0))
-            self.counters["tokens_cache_hit"] += int(res.usage.get("prompt_cache_hit_tokens") or 0)
-            self.counters["latency_s"] += res.latency_s
+            real = res.source == "api"
+            self.counters["api_calls" if real else "cache_hits"] += 1
+            if real:                                      # 内容缓存答掉的请求不再计 token 和延迟（它的 usage 是原次调用的）
+                for k in ("prompt_tokens", "completion_tokens"):
+                    self.counters["tokens_" + k] += int(res.usage.get(k, 0))
+                self.counters["tokens_cache_hit"] += cached_tokens(res.usage)
+                self.counters["latency_s"] += res.latency_s
             content, source = res.content, res.source
 
         if content is None:
             self.counters["groups_unasked"] += len(to_ask)
             return
         parsed = parse_verdicts(content, len(to_ask))
+        if any(pv is None for pv in parsed):
+            self.counters["parse_fail_requests"] += 1
         for g, pv in zip(to_ask, parsed):
             v = verdicts[g]
             if pv is None:
