@@ -28,3 +28,6 @@ results/llm_cache.sqlite-*
 
 # 本机双击启动演示系统的脚本，不上传
 start_demo.bat
+
+# 论文文档（课程论文的 docx、PDF、正文.txt）带着封面信息，只留在本机，不上传
+results/paper/
