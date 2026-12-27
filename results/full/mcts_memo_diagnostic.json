@@ -1,0 +1,55 @@
+{
+ "note": "干跑模式（不发请求）。expand_hit_incomplete 是模拟阶段缓存未命中、展开时重新判断的节点数，也就是修复前会沿用空记录、不再问大模型的节点数；ratio 是它占全部展开节点的比例。",
+ "datasets": {
+  "medical": {
+   "MCTS-GA+LLM": {
+    "expanded_nodes": 1841,
+    "rejudged_at_expansion": 177,
+    "rejudged_with_multiple_groups": 177,
+    "ratio": 0.0961,
+    "by_depth": {
+     "2": 98,
+     "3": 79
+    },
+    "requests_before_fix": 1119,
+    "requests_after_fix": 1296
+   },
+   "MCTS-Hybrid": {
+    "expanded_nodes": 401,
+    "rejudged_at_expansion": 23,
+    "rejudged_with_multiple_groups": 23,
+    "ratio": 0.0574,
+    "by_depth": {
+     "2": 8,
+     "3": 15
+    },
+    "requests_before_fix": 256,
+    "requests_after_fix": 279
+   }
+  },
+  "metaqa": {
+   "MCTS-GA+LLM": {
+    "expanded_nodes": 11380,
+    "rejudged_at_expansion": 541,
+    "rejudged_with_multiple_groups": 541,
+    "ratio": 0.0475,
+    "by_depth": {
+     "2": 541
+    },
+    "requests_before_fix": 8873,
+    "requests_after_fix": 9414
+   },
+   "MCTS-Hybrid": {
+    "expanded_nodes": 6433,
+    "rejudged_at_expansion": 45,
+    "rejudged_with_multiple_groups": 45,
+    "ratio": 0.007,
+    "by_depth": {
+     "2": 45
+    },
+    "requests_before_fix": 5490,
+    "requests_after_fix": 5535
+   }
+  }
+ }
+}

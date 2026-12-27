@@ -19,6 +19,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
+from matplotlib.ticker import FixedFormatter, FixedLocator, NullLocator
 
 from kgreason.config import FIGURES_DIR, RESULTS_DIR
 
@@ -143,9 +144,10 @@ def fig_noise() -> str | None:
         ax.set_xlabel("大模型判断被随机翻转的概率 p")
         ax.set_ylim(0, 1.05)
         ax.set_title(f"{DS_NAME[ds]}（{n['n_questions']} 题）", fontsize=10)
-        ax.legend(fontsize=8, frameon=False)
     axes[0][0].set_ylabel("准确率")
-    fig.tight_layout()
+    handles, labels = axes[0][0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="lower center", ncol=3, fontsize=7.5, frameon=False, bbox_to_anchor=(0.5, -0.02))
+    fig.tight_layout(rect=(0, 0.1, 1, 1))
     return save(fig, "fig_noise_robustness")
 
 
@@ -162,8 +164,9 @@ def fig_curve() -> str | None:
         for k, y in zip(ns, ys):
             ax.annotate(f"{y:.3f}", (k, y), textcoords="offset points", xytext=(0, 6), ha="center", fontsize=8)
         ax.set_xscale("log")
-        ax.set_xticks(ns)
-        ax.set_xticklabels([str(k) for k in ns])
+        ax.xaxis.set_major_locator(FixedLocator(ns))
+        ax.xaxis.set_major_formatter(FixedFormatter([str(k) for k in ns]))
+        ax.xaxis.set_minor_locator(NullLocator())
         ax.set_xlabel("拟合校准器用的标注问题数 n（对数）")
         ax.set_ylim(min(ys) - 0.05 if ys else 0, 1.05)
         ax.set_title(f"{DS_NAME[ds]}（Hybrid，{c['n_questions']} 题）", fontsize=10)

@@ -145,10 +145,48 @@ def dataset_block(ds: str) -> dict:
     return b
 
 
+def retrieval_gold_stats() -> dict:
+    """对比检索在测试集起点处给金标组的支持度分布（案例库只用训练划分）。用来报告"检索筛子会不会筛掉金标组"。"""
+    import numpy as np
+
+    from kgreason.contrastive import ContrastiveRetriever
+    from kgreason.datasets import load_dataset, split
+    from kgreason.evaluate import gold_group_keys
+    from kgreason.search import start_state
+
+    out = {}
+    for ds in DATASETS:
+        kg, questions, rel_sim_fn, _glossary = load_dataset(ds)
+        train, _val, test = (split(questions, s) for s in ("train", "val", "test"))
+        theta = (read_json(FULL / ds / "ga.json") or {}).get("theta")
+        if theta is None:
+            continue
+        ret = ContrastiveRetriever(kg, list(kg.relations), rel_sim_fn)
+        ret.collect(train, theta, max_expanded=600)
+        sup, none = [], 0
+        for q in test:
+            st = start_state(q["topic"])
+            groups = {g: others for g, others in kg.neighbor_groups(st.entity).items()}
+            gold = {g for g in groups if (st.entity, g[0], g[1]) in gold_group_keys(q, kg)}
+            sc = ret.score(q, st, list(gold))
+            for g in gold:
+                if sc[g] is None:
+                    none += 1
+                else:
+                    sup.append(sc[g])
+        sup_a = np.array(sup) if sup else np.zeros(0)
+        out[ds] = {"n_gold_groups_at_root": len(sup) + none, "n_without_evidence": none,
+                   "frac_support_gt_0.8": round(float((sup_a > 0.8).mean()), 4) if len(sup_a) else None,
+                   "frac_support_lt_0.2": round(float((sup_a < 0.2).mean()), 4) if len(sup_a) else None}
+    return out
+
+
 def main() -> None:
     N: dict = {"datasets": {}, "sources": {}}
     for ds in DATASETS:
         N["datasets"][ds] = dataset_block(ds)
+    N["retrieval_root_gold"] = retrieval_gold_stats()
+    N["mcts_memo_diagnostic"] = read_json(FULL / "mcts_memo_diagnostic.json")
     # 数据集概况（来自 data/ 下的摘要文件，它们由 build_medical.py / prepare_metaqa.py 生成）
     med = read_json(DATA_DIR / "medical" / "summary.json")
     mq = read_json(DATA_DIR / "metaqa" / "summary.json")

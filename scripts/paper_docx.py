@@ -177,15 +177,19 @@ class Writer:
                    after=3, keep_next=True)
         t = self.doc.add_table(rows=1 + len(rows), cols=len(header))
         t.alignment = WD_TABLE_ALIGNMENT.CENTER
-        t.autofit = True
+        t.autofit = not bool(col_widths_cm)         # 给定列宽时用固定布局，否则 LibreOffice/Word 会按内容重新分配列宽
         self._append(t._element)
         _three_line_borders(t)
         for j, h in enumerate(header):
             cell = t.rows[0].cells[j]
             cell.text = ""
-            set_run_font(cell.paragraphs[0].add_run(h), size=font_pt, bold=True)
-            _fmt(cell.paragraphs[0], align=WD_ALIGN_PARAGRAPH.CENTER, line=1.0)
-        _repeat_header(t.rows[0])
+            lines = str(h).split("\n")
+            para = cell.paragraphs[0]
+            for k, line in enumerate(lines):
+                if k:
+                    para.add_run().add_break()
+                set_run_font(para.add_run(line), size=font_pt, bold=True)
+            _fmt(para, align=WD_ALIGN_PARAGRAPH.CENTER, line=1.0)
         for i, row in enumerate(rows, 1):
             for j, v in enumerate(row):
                 cell = t.rows[i].cells[j]
@@ -195,8 +199,14 @@ class Writer:
                 _fmt(cell.paragraphs[0], align=al, line=1.0)
         if col_widths_cm:
             for j, w in enumerate(col_widths_cm):
+                t.columns[j].width = Cm(w)
                 for r in t.rows:
                     r.cells[j].width = Cm(w)
+                # 列宽之外再写一遍网格列宽，LibreOffice 以 tblGrid 为准
+                grid_cols = t._element.tblGrid.findall(qn("w:gridCol"))
+                if j < len(grid_cols):
+                    grid_cols[j].set(qn("w:w"), str(int(w * 567)))
+        _row_layout(t)
         self._para("", size=SMALL_PT, line=1.0, after=6)
         return t
 
@@ -229,10 +239,16 @@ def _three_line_borders(t) -> None:
         tc_pr.append(b)
 
 
-def _repeat_header(row) -> None:
-    tr_pr = row._element.get_or_add_trPr()
-    el = OxmlElement("w:cantSplit")
-    tr_pr.append(el)
+def _row_layout(t) -> None:
+    """每一行都不跨页拆开；除最后一行外都“与下段同页”，让整张表尽量排在同一页。"""
+    for i, row in enumerate(t.rows):
+        tr_pr = row._element.get_or_add_trPr()
+        if tr_pr.find(qn("w:cantSplit")) is None:
+            tr_pr.append(OxmlElement("w:cantSplit"))
+        if i < len(t.rows) - 1:
+            for c in row.cells:
+                for p in c.paragraphs:
+                    p.paragraph_format.keep_with_next = True
 
 
 # ---------- 排版样例 ----------
